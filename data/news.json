@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.1",
   "feedId": "comexplora",
-  "updatedAt": "2026-11-30T01:20:25Z",
+  "updatedAt": "2026-11-30T13:39:17Z",
   "timezone": "America/Argentina/Buenos_Aires",
   "editorialNote": "Noticias relevadas y verificadas manualmente contra la fuente original. Los resúmenes y textos son redacción propia del sitio; los datos provienen de las fuentes enlazadas.",
   "indicators": [
@@ -142,7 +142,7 @@
       "obsDate": "2026-11-27",
       "change": "0,0% vs. día hábil anterior",
       "trend": "flat",
-      "checkedAt": "2026-11-30T01:21:32Z",
+      "checkedAt": "2026-11-30T13:40:15Z",
       "history": [
         [
           "2026-10-13",
@@ -267,33 +267,29 @@
       ],
       "frequency": "diaria",
       "maxAgeDays": 6,
-      "lastAttempt": "2026-11-30T01:21:32Z"
+      "lastAttempt": "2026-11-30T13:40:15Z"
     },
     {
       "id": "soja",
       "label": "Soja · precio pizarra Rosario",
-      "value": "$ 570.000/t",
-      "period": "Rosario · 26 nov 2026 · US$ 357,93/t",
+      "value": "$ 575.000/t",
+      "period": "Rosario · 27 nov 2026 · US$ 360,28/t",
       "source": "Bolsa de Comercio de Rosario",
       "url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
       "group": "Mercados",
-      "obsDate": "2026-11-26",
-      "change": "-0,8% vs. pizarra anterior",
-      "trend": "down",
+      "obsDate": "2026-11-27",
+      "change": "+0,9% vs. pizarra anterior",
+      "trend": "up",
       "_last": {
+        "date": "2026-11-27",
+        "ars": 575000.0
+      },
+      "checkedAt": "2026-11-30T13:40:15Z",
+      "_prev": {
         "date": "2026-11-26",
         "ars": 570000.0
       },
-      "checkedAt": "2026-11-30T01:21:32Z",
-      "_prev": {
-        "date": "2026-11-25",
-        "ars": 574700.0
-      },
       "history": [
-        [
-          "2026-10-09",
-          560000.0
-        ],
         [
           "2026-10-13",
           560000.0
@@ -409,11 +405,15 @@
         [
           "2026-11-26",
           570000.0
+        ],
+        [
+          "2026-11-27",
+          575000.0
         ]
       ],
       "frequency": "diaria",
       "maxAgeDays": 6,
-      "lastAttempt": "2026-11-30T01:21:32Z"
+      "lastAttempt": "2026-11-30T13:40:15Z"
     },
     {
       "id": "brent",
@@ -426,7 +426,7 @@
       "obsDate": "2026-11-24",
       "change": "+0,7% vs. día anterior",
       "trend": "up",
-      "checkedAt": "2026-11-30T01:21:34Z",
+      "checkedAt": "2026-11-30T13:40:17Z",
       "history": [
         [
           "2026-10-14",
@@ -551,33 +551,29 @@
       ],
       "frequency": "diaria",
       "maxAgeDays": 14,
-      "lastAttempt": "2026-11-30T01:21:34Z"
+      "lastAttempt": "2026-11-30T13:40:17Z"
     },
     {
       "id": "maiz",
       "label": "Maíz · precio pizarra Rosario",
-      "value": "$ 270.725/t",
+      "value": "$ 271.320/t",
       "group": "Mercados",
-      "period": "Rosario · 26 nov 2026 · US$ 170,00/t",
-      "obsDate": "2026-11-26",
-      "change": "-0,1% vs. pizarra anterior",
-      "trend": "down",
+      "period": "Rosario · 27 nov 2026 · US$ 170,00/t (estimado)",
+      "obsDate": "2026-11-27",
+      "change": "+0,2% vs. pizarra anterior",
+      "trend": "up",
       "source": "Bolsa de Comercio de Rosario",
       "url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
       "_last": {
+        "date": "2026-11-27",
+        "ars": 271320.0
+      },
+      "checkedAt": "2026-11-30T13:40:17Z",
+      "_prev": {
         "date": "2026-11-26",
         "ars": 270725.0
       },
-      "checkedAt": "2026-11-30T01:21:34Z",
-      "_prev": {
-        "date": "2026-11-25",
-        "ars": 271000.0
-      },
       "history": [
-        [
-          "2026-10-09",
-          292500.0
-        ],
         [
           "2026-10-13",
           287500.0
@@ -693,37 +689,37 @@
         [
           "2026-11-26",
           270725.0
+        ],
+        [
+          "2026-11-27",
+          271320.0
         ]
       ],
       "frequency": "diaria",
       "maxAgeDays": 6,
-      "lastAttempt": "2026-11-30T01:21:34Z"
+      "lastAttempt": "2026-11-30T13:40:17Z"
     },
     {
       "id": "trigo",
       "label": "Trigo · precio pizarra Rosario",
-      "value": "$ 297.000/t",
+      "value": "$ 295.000/t",
       "group": "Mercados",
-      "period": "Rosario · 26 nov 2026 · US$ 186,50/t",
-      "obsDate": "2026-11-26",
-      "change": "-2,0% vs. pizarra anterior",
+      "period": "Rosario · 27 nov 2026 · US$ 184,84/t",
+      "obsDate": "2026-11-27",
+      "change": "-0,7% vs. pizarra anterior",
       "trend": "down",
       "source": "Bolsa de Comercio de Rosario",
       "url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
       "_last": {
+        "date": "2026-11-27",
+        "ars": 295000.0
+      },
+      "checkedAt": "2026-11-30T13:40:17Z",
+      "_prev": {
         "date": "2026-11-26",
         "ars": 297000.0
       },
-      "checkedAt": "2026-11-30T01:21:34Z",
-      "_prev": {
-        "date": "2026-11-25",
-        "ars": 303000.0
-      },
       "history": [
-        [
-          "2026-10-09",
-          342000.0
-        ],
         [
           "2026-10-13",
           345805.0
@@ -839,14 +835,925 @@
         [
           "2026-11-26",
           297000.0
+        ],
+        [
+          "2026-11-27",
+          295000.0
         ]
       ],
       "frequency": "diaria",
       "maxAgeDays": 6,
-      "lastAttempt": "2026-11-30T01:21:34Z"
+      "lastAttempt": "2026-11-30T13:40:17Z"
     }
   ],
   "items": [
+    {
+      "id": "huties-de-yemen-aseguran-haber-atacado-al-puerto-saudi-de-yeda",
+      "datetime": "2026-11-30T13:30:40Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "Hutíes de Yemen aseguran haber atacado al puerto saudí de Yeda",
+      "summary": "Los hutíes de Yemen afirmaron haber atacado el puerto saudí de Yeda y dos instalaciones…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Puertos"
+      ],
+      "countries": [
+        "Arabia Saudita"
+      ],
+      "tags": [
+        "Puertos"
+      ],
+      "visual": "port",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "PortalPortuario",
+      "sources": [
+        {
+          "name": "PortalPortuario",
+          "type": "Medio especializado · Chile",
+          "url": "https://portalportuario.cl/huties-de-yemen-aseguran-haber-atacado-al-puerto-saudi-de-yeda/",
+          "primary": true,
+          "author": "Luis Alonso"
+        }
+      ]
+    },
+    {
+      "id": "la-ccbe-y-el-club-de-exportadores-analizan-el-acuerdo-ue-mercosur",
+      "datetime": "2026-11-30T13:16:18Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "La CCBE y el Club de Exportadores analizan el acuerdo UE-Mercosur",
+      "summary": "La Cámara de Comercio Brasil-España (CCBE) y el Club de Exportadores e Inversores Españoles celebraron el...",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Exportaciones",
+        "Tratados y acuerdos",
+        "Mercosur",
+        "Europa"
+      ],
+      "countries": [
+        "Unión Europea"
+      ],
+      "tags": [
+        "Mercosur",
+        "UE-Mercosur"
+      ],
+      "visual": "customs",
+      "impact": 1,
+      "affectsArgentina": true,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Mercosur",
+      "sources": [
+        {
+          "name": "Notimérica",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.notimerica.com/economia/noticia-ccbe-club-exportadores-analizan-acuerdo-ue-mercosur-20261130141618.html",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTWRuQnBrU0dkSzI3N092NXJvSEh5eTNOM2ZYUXhQTkgycEJ2Wmw1ZjFVM2U4T25sZzVjdmJyNGFuam1mX1pjSXc5eWlDamVuQkNsX0ItWkZ2MjRJd0RnV2JpSm5TWS0xc1U0NFJqY0FnWm1hTHNfdUJpSzB1VzhIT08xc1cxcVlIeUhBcU9kX1RlQkRhbG01Wk9yMjNlUWRrLVk2SG1KdjhfVDlhVFBZanNHek1mUQ?oc=5"
+    },
+    {
+      "id": "la-demanda-global-de-carga-aerea-crece-un-4-6-en-octubre-y-america-latina-lidera",
+      "datetime": "2026-11-30T13:13:50Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "La demanda global de carga aérea crece un 4,6% en octubre y América Latina lidera entre las regiones",
+      "summary": "La capacidad global subió apenas 0,3% y el factor de ocupación de carga llegó a 49,2%. IATA advirtió que la suba de los aranceles de Estados Unidos sumará presión sobre el comercio en plena temporada alta de fin de año.",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Transporte aéreo"
+      ],
+      "countries": [
+        "Global"
+      ],
+      "tags": [],
+      "visual": "plane",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Logística y fletes",
+      "sources": [
+        {
+          "name": "Aviacionline",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.aviacionline.com/espanol/carga-aerea/la-demanda-global-de-carga-aerea-crece-un-4-6-en-octubre-y-america-latina-lidera-entre-las-regiones_a6b0d7513c34cf90c9c138aa8",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNaExHTVJlMUdHZUFDdUZHZnNzQXR1XzAydGt3RjVkWkxQT202UFdadE16LU9iM2ZTa3ZKNzl2U1poeUxzOGY1VUQtTm5xNmZudk1tZ2U4UUwtanZPakl2cHhlNWlDUzZzVUQ4aWd1UDZwa2t4a2hpNExKMDBSYmlabTZ4UmxDQ3NENVYweFpWdkhOLXJEMVItNW1QbUtvV0dVQWU3SVlJOVRtd0N2aGxod242aGxERXpqd1h6S2VtM0pZeXNUOGpOVEM4MU1PbUJIMDdPcFJ5M0RQTGxETUYzN3poUGJYZmQ0VjBzSFpwSnI3YmVBanIxaXNBX2xIQ3hUT0c0Yw?oc=5"
+    },
+    {
+      "id": "china-extiende-por-5-anos-aranceles-de-hasta-un-46-8-al-pps-surcoreano-internaci",
+      "datetime": "2026-11-30T13:10:24Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "China extiende por 5 años aranceles de hasta un 46,8% al PPS surcoreano : Internacional : JKN",
+      "summary": "China extenderá durante cinco años, a partir del 1 de diciembre de 2026, los aranceles antidumping sobre el sulfuro de polifenileno (PPS) importado desde Corea del Sur, Estados Unidos, Japón y Malasia. El Ministerio de Comercio de China determinó que, de suspenderse estos aranceles, el dumping de dicho producto y los…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Aranceles",
+        "China",
+        "Asia"
+      ],
+      "countries": [
+        "China",
+        "Corea del Sur"
+      ],
+      "tags": [
+        "Aranceles",
+        "China"
+      ],
+      "visual": "customs",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Aranceles y comercio internacional",
+      "sources": [
+        {
+          "name": "재경일보",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://news.jkn.co.kr/editions/spanish/post/1134903",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NSHZHQnZrTTZqM3gtbEQxU0tzS2VJUTM1dHNLM3lGYmN4RjhrMUo4YTMySUtxNW9NYXNUTDlQZkFTeWlhTmNuWUFNeGpRVXJWaW83a2lzNnMyc3hUOWd4eFRn?oc=5"
+    },
+    {
+      "id": "actualizar-el-precio-del-diesel-cada-semana-obligaria-a-subir-pasajes-y-fletes-a",
+      "datetime": "2026-11-30T12:22:46Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "Actualizar el precio del diésel cada semana obligaría a subir pasajes y fletes “a diario”, dice dirigente de choferes",
+      "summary": "“Esta fórmula es totalmente atentatoria, porque cualquier rato puede subir, cualquier rato puede bajar, como indican las autoridades”, sostuvo Victor Tarqui,...",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Logística"
+      ],
+      "countries": [
+        "Global"
+      ],
+      "tags": [
+        "Fletes"
+      ],
+      "visual": "ship",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Logística y fletes",
+      "sources": [
+        {
+          "name": "unitel.bo",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://unitel.bo/noticias/economia/actualizar-el-precio-del-diesel-cada-semana-obligaria-a-subir-pasajes-y-fletes-a-diario-dice-dirigente-de-choferes-EB25179940",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd0dWeGxvXzVxdlVMRU5VYkxKXzQ1SExwbkRucFk4bDNqTDFMQV9YQXFtY0t6Wk1WQXZpUlJoa29ZcEJJQTljdGdkWkJRdkQwSldXYkdzRDJEWEpkbXdhcGxiXzNwa3lRLUVHVjNQbTUwSDd3WlVHdHZ1Umg0ckdPTGc4RHgzSDdyc0dQRHYtbkFVeW1GenVnalVuRmJGRXlSWDdKZHFDeWpQUWN1NEoyMU4telM4dVRiUGFLVW50NEJSc0czQ1NqZ19lV1J6bkliYzZGdkM1VS16U0kzLXEzVkdZVThvSzNMMFFuMjVJN2NOOG8?oc=5"
+    },
+    {
+      "id": "sesiones-extraordinarias-biocombustibles-cabotaje-acuerdo-comercial-con-eeuu-sup",
+      "datetime": "2026-11-30T12:14:39Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "Sesiones extraordinarias: biocombustibles, cabotaje, acuerdo comercial con EEUU, ‘Súper Rigi’ y Presupuesto 2027 en el temario",
+      "summary": "A través del Decreto 1433, el Poder Ejecutivo convocó al Congreso a sesiones extraordinarias entre el 1 y el 31 de diciembre con una agenda de 11 expedientes. (NAP) A través del Decreto 1433/2026 publicado este lunes 30 de noviembre en el Boletín Oficial, el Poder Ejecutivo convocó al Congreso Nacional a sesiones…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Tratados y acuerdos",
+        "Estados Unidos"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "tags": [
+        "Estados Unidos"
+      ],
+      "visual": "treaty",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Aranceles y comercio internacional",
+      "sources": [
+        {
+          "name": "Noticias AgroPecuarias",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.noticiasagropecuarias.com/2026/11/30/sesiones-extraordinarias-biocombustibles-cabotaje-acuerdo-comercial-con-eeuu-super-rigi-y-presupuesto-2027-en-el-temario-de-diciembre/",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZEhpbElZYmJkbDY3R0JrRDJKYXlxNFpRUkFSa3pVVU56ckVMMERMaFdfUXIya0RBS1lwbGZWOU14a3ZURXJXRWRaNUsySVVVZm1ydS14MmlUN0dXczJ3ZlNOWXJwMVBydk1VTG1jWDVMMnEzUndIa0M2b29WWGdGcFNHTU92NnkycVBXVHNmR3hYek5LN1lld0hJTktnUEp6MEU4Mmp4ZW5kS2VDQjcyOVFoYnJ2eVJhSU9zZk9yV2Y5WXloX3FWclBoTFZQZ0xiUkEwUml6UzNUMEE0dnQtRzl5UXN3eTVxOE5WRC0zR2diYTBvaFZaS0VYWUNtZ1FtOS1pYW1WdkVOVDgzbmtSNw?oc=5"
+    },
+    {
+      "id": "panama-enfrenta-una-crisis-logistica-mundial-que-amenaza-el-comercio-de-alimento",
+      "datetime": "2026-11-30T12:02:37Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "Panamá enfrenta una crisis logística mundial que amenaza el comercio de alimentos",
+      "summary": "La ONU prev un estancamiento del transporte martimo en 2026, con mayores costos logsticos y restricciones en cuatro rutas estratgicas para el agro.",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Logística",
+        "Latinoamérica"
+      ],
+      "countries": [
+        "Panamá"
+      ],
+      "tags": [],
+      "visual": "globe",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Logística y fletes",
+      "sources": [
+        {
+          "name": "AgroLatam",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.agrolatam.com/actualidad-latam/panama-enfrenta-una-crisis-logistica-mundial-que-amenaza-el-comercio-de-alimentos/",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV24waVJqZXluU3FDdS1CbC0xNXNia0NVTkFzYmZmTFZ5RUZzTWIwbVJuOGRnVk1FT2wzZDhMQzZtYVJ3ZGhKMFN0MVdSWmpzd0VFb2o0Mi1hSVpKZEpITkNjVGJBd2dVY3RSMFQ5VUIzOS15NWNIa1F2REZqTVR0aFVkRlgybWcyY3YzckRLY1hfVjZHcy1hLUNzcjl3bFM0QTRjRzBObWh1VTNaY2RHc2pnVnhSNHRpMjQ1bUR6cl80NUk?oc=5"
+    },
+    {
+      "id": "estados-unidos-propone-nuevos-aranceles-los-inversores-bursatiles-mantienen-la-c",
+      "datetime": "2026-11-30T11:52:38Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "Estados Unidos propone nuevos aranceles; los inversores bursátiles mantienen la calma en medio de la volatilidad a corto plazo.",
+      "summary": "Los expertos aconsejan a los inversores que mantengan la calma, eviten las ventas de pánico impulsadas por la mentalidad de rebaño y limiten el uso del apalancamiento financiero para reducir el riesgo de tener que vender acciones durante períodos de alta volatilidad.",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Aranceles",
+        "Estados Unidos"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "tags": [
+        "Aranceles",
+        "Estados Unidos"
+      ],
+      "visual": "customs",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Aranceles y comercio internacional",
+      "sources": [
+        {
+          "name": "vietnam.vn",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.vietnam.vn/es/my-de-xuat-ap-thue-moi-nha-dau-tu-chung-khoan-binh-tinh-truoc-bien-dong-ngan-han",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPelNJb010aGpGVUFXRHlheGlldkpJQ3lZNHZodFJ0S190cV85SHlMdmJWWkRRaVVvZVJlbjFISW00S1NxMFBaakRUeTQ1TThxamppREIzSUZ4WERiQUV4UVdyLVhIVURIbTByc2lNNGMtbUg4YWlPdDJuaFZOTjJ2QUJWcmhDOHYwd0FyWmsycUVlN1BQTTUyUkRJajZCVXotQlc1YVNraXZXQQ?oc=5",
+      "digestSkip": {
+        "at": "2026-11-30T13:39:17Z",
+        "auto": "no-read",
+        "reason": "medio sin lectura automática (NO_READ_DOMAINS) y sin otro medio con la misma noticia"
+      }
+    },
+    {
+      "id": "la-arena-de-vaca-muerta-por-agua-la-reforma-de-cabotaje-puede-bajar-el-flete",
+      "datetime": "2026-11-30T11:48:13Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "La arena de Vaca Muerta, por agua: ¿la reforma de cabotaje puede bajar el flete?",
+      "summary": "¿Y si la arena de Vaca Muerta viajara por agua y no por ruta? El Senado aprobó la reforma del cabotaje que abre ese camino.",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Argentina",
+        "Logística"
+      ],
+      "countries": [
+        "Argentina"
+      ],
+      "tags": [
+        "Fletes",
+        "Energía"
+      ],
+      "visual": "energy",
+      "impact": 1,
+      "affectsArgentina": true,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Comercio exterior Argentina",
+      "sources": [
+        {
+          "name": "LM Neuquén",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://mase.lmneuquen.com/vaca-muerta/la-arena-vaca-muerta-agua-la-reforma-cabotaje-puede-bajar-el-flete-n1263100",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdk5jLWowRXFOZHI5WXFsM21wekV6S2NXQmVjZEJWcnppZ3BTcFNvZFFZazlOQ040YVd0V2o1d0FFTFRvSU05Qk94VkF5RTFEcTduTXZsQVN6Y1RUV0JTSW56SlRlVzZWRGl3T05ucjN5VlItaUhsNjlaTFQxYW1oaV9vNnlHYWd4VW1qd3dKRU96NmdrZTg2RzM5c2h4M3hQMjV0czB5MEtEZzlvRGpYb1p6V01fX0NDeFHSAboBQVVfeXFMTnZOYy1qMEVxTmRyOVlxbDNtcHpFektjV0JlY2RCVnJ6aWdwU3BTb2RRWWs5TkNONGFXdFdqNXdBRUxUb0lNOUJPeFZBeUUxRHE3bk12bEFTemNUVFdCU0luekpUZVc2VkRpd09ObnIzeVZSLWlIbDY5WkxUMWFtaGlfbzZ5R2FneFVtand3SkVPejZna2U4NkczOXNoeDN4UDI1dHMweTBLRGc5b0RqWG9aeldNX19DQ3hR?oc=5"
+    },
+    {
+      "id": "transporte-pesado-exige-libre-importacion-real-de-combustible-y-condiciona-dialo",
+      "datetime": "2026-11-30T11:45:12Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "Transporte pesado exige \"libre importación real\" de combustible y condiciona diálogo con Gobierno",
+      "summary": "Domingo Ramos, ejecutivo nacional de la Confederación de Transporte Pesado Nacional e Internacional, reclamó que se concrete la importación directa de carburantes para el sector con cero aranceles. También exige transparentar los costos del combustible y mantiene su adhesión al paro indefinido.",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Importaciones"
+      ],
+      "countries": [
+        "Global"
+      ],
+      "tags": [],
+      "visual": "customs",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Aranceles y comercio internacional",
+      "sources": [
+        {
+          "name": "Red Uno",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.reduno.com.bo/noticias/transporte-pesado-exige-libre-importacion-real-de-combustible-y-condiciona-dialogo-con-gobierno-202611307231",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMEQwanB1dVFfVG1IZjhVNll5T3Y5UFA1SXZ5Wmxib3IyTlZhMVBObzctaFJZMWRkR0hITXh3TWhCY05sMmNWdmRVUWVYZjlxZW1ZcGN6el9zZXZVODVZRkJrUHIxQzdpS0NYb1BrVkxFVmNqS2VPMl9vSkFuV084elBnMUFTcnBNZXZFRWp2ZWg3R0steUk1aWdKMlp0ejdGWHBWMVR0dXp0b3ZOMzhXMWJrZExlcXZXNFNLRzdKdS1VdUpaeWNySWs0dDlFN3dqUmxDR3d2TXlTN00?oc=5"
+    },
+    {
+      "id": "mercosur-lubetkin-hizo-balance-y-admitio-asuntos-economicos-sin-resolver",
+      "datetime": "2026-11-30T11:18:00Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "Mercosur: Lubetkin hizo balance y admitió asuntos económicos sin resolver",
+      "summary": "El canciller hizo un balance de la presidencia pro tempore del bloque, que Uruguay entregará a Argentina el próximo 4 de diciembre.",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Mercosur"
+      ],
+      "countries": [
+        "Global"
+      ],
+      "tags": [
+        "Mercosur"
+      ],
+      "visual": "treaty",
+      "impact": 1,
+      "affectsArgentina": true,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Mercosur",
+      "sources": [
+        {
+          "name": "Montevideo Portal",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.montevideo.com.uy/Noticias/Mercosur-Lubetkin-hizo-balance-y-admitio-asuntos-economicos-sin-resolver-uc983919",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTRUREdWdHdPUUNGWXVQMFMzTTk1bHAwNUdnS2hMOWY0TG44MWoxdzJ0UzIyekNVUXJpT1FhTkVpeGFNbTY4b21jb0RYNzRNTkFzdGR4T0NPTzRRSnF2c3BQcTlHX2lMel9wRmFOOWoycHBNaWxtVnBPUkhpZUVGVHppdE5tVlZwSFNrYVo3cHpyV0pmZHE2Q3kxWWtENHNmemNldlh2cjNGaE1iVXlhQmNwd0JLU1QtTlBYYtIB4AFBVV95cUxNNUwwZ2ZFQnpZcWpXUmxhdmdmQndqRnp5SlV0YkhXTDBadVQ3RGdOQ0kwUmNSdDUzbzJCNnRiTE5kYXdvQXkyT0Y2TWwyOTVjdlpUR3czdXo2UGF4bWFsMGxqaW5tUmk3cW9qQ2dIcWpPenhJdDdSeEJSbnc0aEtZRlVNUWd5UEJMMU5rRjNLYWpXQ3hQSlJ3eXBTREdnNmNUQUhOeTA5S2xmcmU0cEZVVzM3VW0zYzF5ZEw3TjJjSjFwMmkxNEQ2NTYxenJzdDgxeFktemFiSUFhc2Vyek5Dbw?oc=5"
+    },
+    {
+      "id": "puerto-coronel-busca-captar-exportaciones-de-madera-de-las-regiones-del-maule-y",
+      "datetime": "2026-11-30T11:00:27Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "Puerto Coronel busca captar exportaciones de madera de las regiones del Maule y Ñuble",
+      "summary": "Javier Lobo, gerente comercial de Puerto Coronel, aseguró que la compañía se mantiene buscando estrategias…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Exportaciones",
+        "Puertos",
+        "Latinoamérica"
+      ],
+      "countries": [
+        "Chile"
+      ],
+      "tags": [
+        "Puertos"
+      ],
+      "visual": "port",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "PortalPortuario",
+      "sources": [
+        {
+          "name": "PortalPortuario",
+          "type": "Medio especializado · Chile",
+          "url": "https://portalportuario.cl/puerto-coronel-busca-captar-exportaciones-de-madera-de-las-regiones-del-maule-y-nuble/",
+          "primary": true,
+          "author": "Gabriel"
+        }
+      ]
+    },
+    {
+      "id": "venezuela-puerto-de-la-guaria-realiza-prueba-piloto-de-herramienta-que-automatiz",
+      "datetime": "2026-11-30T10:00:42Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "Venezuela: Puerto de La Guaria realiza prueba piloto de herramienta que automatiza registros de inspección en naves",
+      "summary": "El Puerto de La Guaira avanzó hacia la transformación digital y la modernización tecnológica al ejecutar…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Puertos",
+        "Latinoamérica"
+      ],
+      "countries": [
+        "Venezuela"
+      ],
+      "tags": [
+        "Puertos"
+      ],
+      "visual": "port",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "PortalPortuario",
+      "sources": [
+        {
+          "name": "PortalPortuario",
+          "type": "Medio especializado · Chile",
+          "url": "https://portalportuario.cl/venezuela-puerto-de-la-guaria-realiza-prueba-piloto-de-herramienta-que-automatiza-registros-de-inspeccion-en-naves/",
+          "primary": true,
+          "author": "Periodista 4"
+        }
+      ]
+    },
+    {
+      "id": "india-proyecta-un-aumento-de-las-importaciones-de-peras",
+      "datetime": "2026-11-30T09:01:04Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "India proyecta un aumento de las importaciones de peras",
+      "summary": "En el año comercial 2026/27, la producción nacional de pera alcanzaría las 316.000 toneladas, mientras que el consumo se estima en 350.000 toneladas métricas",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Importaciones",
+        "Asia"
+      ],
+      "countries": [
+        "India"
+      ],
+      "tags": [],
+      "visual": "customs",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Aduana e importaciones Argentina",
+      "sources": [
+        {
+          "name": "Portal Frutícola",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.portalfruticola.com/noticias/2026/11/30/pera-india/",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SRmdUMlJBa2YxODRqd0I3U3N2Q0NTa1ozWGVzWEp1YWR3SHlZVm1Va2NqcE0xUnpBSVVWV2FpcFpFTjQ3dW8wNTZWcVgwRS1UMlkzbDRGYWlKT2VFSzJoakdyZVFWYTVhNFh5eHEwRk0?oc=5"
+    },
+    {
+      "id": "congreso-de-honduras-ratifica-acuerdo-con-canada-para-instalar-nuevos-escaneres",
+      "datetime": "2026-11-30T09:00:25Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "Congreso de Honduras ratifica acuerdo con Canadá para instalar nuevos escáneres en Puerto Cortés",
+      "summary": "El Congreso Nacional de Honduras ratificó un acuerdo de cooperación internacional para modernizar el funcionamiento de…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Tratados y acuerdos",
+        "Puertos"
+      ],
+      "countries": [
+        "Canadá"
+      ],
+      "tags": [
+        "Puertos"
+      ],
+      "visual": "court",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "PortalPortuario",
+      "sources": [
+        {
+          "name": "PortalPortuario",
+          "type": "Medio especializado · Chile",
+          "url": "https://portalportuario.cl/congreso-de-honduras-ratifica-acuerdo-con-canada-para-instalar-nuevos-escaneres-en-puerto-cortes/",
+          "primary": true,
+          "author": "Periodista 4"
+        }
+      ]
+    },
+    {
+      "id": "corredores-bioceanicos-chile-busca-ampliar-su-alcance-logistico-regional",
+      "datetime": "2026-11-30T09:00:00Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "Corredores bioceánicos: Chile busca ampliar su alcance logístico regional",
+      "summary": "La conectividad con Argentina, Paraguay y Brasil abre oportunidades para los puertos chilenos, pero la continuidad operacional, la infraestructura y los costos condicionan su competitividad. Expertos identifican oportunidades de desarrollo y nuevas alternativas para conectar mercados del Cono Sur.",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Logística",
+        "Latinoamérica"
+      ],
+      "countries": [
+        "Chile"
+      ],
+      "tags": [],
+      "visual": "globe",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Comercio exterior Argentina",
+      "sources": [
+        {
+          "name": "Agenda Logística",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.agendalogistica.cl/comercio-exterior-corredor-bioceanico-ferroviario/corredores-bioceanicos-chile-busca-ampliar-su-alcance-logistico-regional/2217803",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUDZPdldFZzN6VnZUeVA2bjI2UTZLNFRGN1ZQbFlHMmNxMUhvX09uV1VkNXViUUZwZ2tYWmFlWDVjNnRkdDB0NG5va1ozaFBxN2Y3RTRYSXFvd2RuclhqVmxiVFc4YjVhR09Rb0dFYk1KOF81RlY3dGdrZFcxc3lYVHhpVGE1RXVweFBhMldDZ0xkN3o1TmkwclB0YWtfbHM1Z0psc3Zob0tCV0hlVlhfRmFreXBDUUVnYzNJa3U2S0kzVVY4YXpnSTFaTERVQkprZDZGOUlydTBCc05MZWtxY2I3SF9BdEN3NTFBeWw4THNDU3c?oc=5"
+    },
+    {
+      "id": "macron-carga-contra-la-carne-del-mercosur-especialmente-la-brasilena-y-los-expor",
+      "datetime": "2026-11-30T08:13:06Z",
+      "date": "2026-11-30",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "Macron carga contra la carne del Mercosur, especialmente la brasileña y los exportadores acusan proteccionismo.",
+      "summary": "",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Exportaciones",
+        "Latinoamérica",
+        "Mercosur"
+      ],
+      "countries": [
+        "Brasil"
+      ],
+      "tags": [
+        "Mercosur",
+        "Carne"
+      ],
+      "visual": "customs",
+      "impact": 1,
+      "affectsArgentina": true,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Mercosur",
+      "sources": [
+        {
+          "name": "Todo El Campo Uy",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53QlE0X205RXBjbTFaekR5T0hpVkVLT0NRV3hTODNtUmFsSU5qT05Sem5Cdl94OHVWaHh3WDYteGhMWTZlcG40QzJnS3Npa2JiLVJJ?oc=5",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z"
+    },
+    {
+      "id": "gas-vaca-muerta-brasil-olacde-co2-bolivia-4-millones-m3-san-pablo-9-7-dolares-mmbtu",
+      "date": "2026-11-30",
+      "kind": "analisis",
+      "story": "energia-mineria",
+      "title": "Gas de Vaca Muerta a Brasil: el CO2 limita el tránsito por Bolivia a 4 millones de m³ diarios y el costo en San Pablo ronda USD 9,7 por MMBTU",
+      "summary": "En un encuentro de OLACDE en Montevideo, Bolivia advirtió que la calidad del gas argentino impide pasar de unos 4 millones de m³ diarios hacia Brasil, aunque el sistema admite hasta 14. El estudio del organismo calcula que el gas neuquino llega a San Pablo a USD 9,7 por MMBTU y que podría bajar a USD 6,7.",
+      "body": [
+        "La exportación de gas de Vaca Muerta a Brasil a través de Bolivia choca con dos frenos concretos: la calidad del gas y el costo de transportarlo. Así quedó planteado en un encuentro sectorial organizado por la Organización Latinoamericana y Caribeña de Energía (OLACDE) en la sede de CAF en Montevideo, del que informaron EconoJournal el 25 de noviembre y Runrún Energético el 26. Según esos relatos, Bolivia tiene capacidad para mover hasta 14 millones de metros cúbicos diarios (MMm³/d) de gas argentino en tránsito hacia Brasil, pero hoy solo puede tomar alrededor de 4 MMm³/d.",
+        "La reunión se hizo bajo la regla de Chatham House, por lo que las intervenciones se publicaron sin el nombre de quienes hablaron. Fue la previa del cierre del proyecto de integración gasífera regional que lleva adelante OLACDE, cuyo estudio aportó las cifras de costos y escenarios que se discutieron.",
+        "## El cuello de botella del dióxido de carbono",
+        "De acuerdo con EconoJournal, un representante boliviano explicó que el límite de unos 4 MMm³/d responde a un problema de calidad: el contenido de dióxido de carbono (CO2) del gas argentino supera la especificación que exige Brasil. Para cumplirla, la estatal YPFB tiene que mezclar el gas argentino con gas boliviano y así bajar la proporción de CO2. El volumen que puede entrar depende, entonces, de cuánto gas propio tenga Bolivia para diluirlo, y no de la capacidad física de los ductos.",
+        "El medio señala que la salida de fondo sería instalar del lado argentino plantas de endulzamiento con aminas, que retiran el CO2 antes de exportar, y el representante boliviano pidió armonizar los parámetros de calidad entre los países. Infobae, en una nota del 15 de noviembre, agrega el contexto: Bolivia produce hoy unos 30 MMm³/d, menos de la mitad de los 65 MMm³/d que llegó a inyectar en su mejor momento, lo que, según ese medio, deja un vacío en el mercado brasileño que antes abastecía.",
+        "## Los números del costo",
+        "El estudio de OLACDE, citado por EconoJournal, calcula que el gas neuquino que llega a San Pablo pasando por Bolivia cuesta USD 9,7 por millón de BTU (MMBTU), y que con las reducciones de costos que identificó el organismo podría bajar a USD 6,7. Una parte de esa baja estaría en el origen: el precio en el punto de ingreso al sistema de transporte, hoy de USD 3 por MMBTU, podría caer a USD 2,25 con la eliminación de los derechos de exportación y mejoras de eficiencia.",
+        "Otra parte está en el tránsito. El estudio ubica en 90 centavos de dólar el nivel competitivo de la tarifa de transporte por Bolivia, mientras que la tarifa de YPFB para este verano sería de USD 1,30 por MMBTU. Con el marco actual, según el mismo análisis, en San Pablo el gas argentino queda por detrás del gas de los yacimientos marinos del Presal brasileño; la ventaja es holgada en Chile central, Biobío, Uruguay y Paraguay, y más ajustada en Antofagasta y en el sur de Brasil.",
+        "Del lado brasileño también hay deberes pendientes. EconoJournal indica que Brasil avanza hacia la integración de las tarifas de sus tres sistemas de transporte (NTS, TBG y TAG), y que una de las alternativas en discusión es eliminar los cargos en los puntos de intercambio entre ellos, aunque todavía no está definido cómo ni cuándo.",
+        "## Qué se exporta hoy y por dónde",
+        "Según EconoJournal, operadoras de Vaca Muerta ya firmaron contratos de suministro estival en formato interrumpible con clientes de Brasil, que se abastecen a través de Bolivia por el gasoducto Madrejones, mientras del lado argentino se trabaja para restablecer las exportaciones por el gasoducto Juana Azurduy, de capacidad nominal mucho mayor. Un productor dijo en el encuentro que hoy no es posible estructurar un contrato de largo plazo para esa demanda.",
+        "Infobae detalla quiénes venden: TotalEnergies, con envíos desde abril de 2025 y en condición firme desde octubre de ese año; Tecpetrol, en formato interrumpible; Pluspetrol, y Pampa Energía, con contratos por hasta 2 MMm³/d. Del lado comprador, el regulador brasileño autorizó a Eneva a importar hasta 3 MMm³/d desde la Argentina y Bolivia por dos años. En Neuquén, la estatal Gas y Petróleo del Neuquén firmó un memorando con Pré-Sal Petróleo para analizar alternativas de cooperación, y el consorcio brasileño GásBra propone un gasoducto propio de 1.630 kilómetros entre Tratayén y Uruguaiana, sin pasar por Bolivia, con un costo estimado de más de USD 1.000 millones.",
+        "## Los escenarios y la obra clave",
+        "La simulación de OLACDE proyecta que las exportaciones argentinas por gasoducto, que fueron de 8,9 MMm³/d en 2025 hacia todos los destinos, podrían ubicarse entre 36 y 62 MMm³/d, y que los intercambios regionales de gas podrían escalar a unos 60 MMm³/d con más demanda y cambios regulatorios. Por su parte, Infobae cita una estimación de TGN de entre 45 y 50 MMm³/d de potencial exportable a Brasil. Son escenarios de alcance distinto y no deben sumarse.",
+        "Para llegar a esas escalas, las fuentes coinciden en que la pieza central es el gasoducto Manuel Belgrano de TGN, que llevaría gas de la cuenca neuquina hacia el Litoral y el norte. Según Infobae, uniría Tratayén con La Carlota (Córdoba) en 753 kilómetros, con una inversión de USD 1.500 millones que llega a USD 2.200 millones con obras complementarias, una capacidad inicial de 13 MMm³/d y una puesta en marcha prevista para abril de 2029."
+      ],
+      "keyData": [
+        [
+          "Gas argentino que hoy puede transitar por Bolivia hacia Brasil",
+          "≈4 MMm³/d (capacidad: hasta 14 MMm³/d)"
+        ],
+        [
+          "Costo del gas neuquino en San Pablo vía Bolivia",
+          "USD 9,7/MMBTU (podría bajar a USD 6,7, según OLACDE)"
+        ],
+        [
+          "Precio en el ingreso al sistema de transporte",
+          "USD 3/MMBTU (podría bajar a USD 2,25)"
+        ],
+        [
+          "Tarifa de YPFB por el tránsito este verano",
+          "USD 1,30/MMBTU (nivel competitivo según OLACDE: USD 0,90)"
+        ],
+        [
+          "Exportaciones argentinas por gasoducto en 2025",
+          "8,9 MMm³/d; escenario OLACDE: 36 a 62 MMm³/d"
+        ],
+        [
+          "Gasoducto Manuel Belgrano (TGN)",
+          "753 km, USD 1.500 M, 13 MMm³/d iniciales, previsto para abril de 2029"
+        ]
+      ],
+      "topics": [
+        "Argentina",
+        "Latinoamérica",
+        "Exportaciones",
+        "Mercosur"
+      ],
+      "countries": [
+        "Argentina",
+        "Brasil",
+        "Bolivia",
+        "Chile",
+        "Uruguay",
+        "Paraguay"
+      ],
+      "tags": [
+        "Vaca Muerta",
+        "Gas natural",
+        "Integración energética",
+        "Gasoductos",
+        "YPFB",
+        "OLACDE",
+        "TGN"
+      ],
+      "visual": "energy",
+      "impact": 2,
+      "affectsArgentina": true,
+      "argentinaNote": "El gas de Vaca Muerta que se vende a Brasil por Bolivia no puede pasar de unos 4 millones de m³ diarios por su contenido de CO2, y en San Pablo llega a un costo de USD 9,7 por MMBTU, según lo expuesto en un encuentro de OLACDE.",
+      "argentinaImpact": {
+        "change": "Los límites de calidad y de tarifas en el tránsito por Bolivia acotan las exportaciones de gas a Brasil; las soluciones discutidas incluyen plantas de tratamiento en la Argentina, menores tarifas y el gasoducto Manuel Belgrano.",
+        "who": "Productoras de gas de Vaca Muerta, transportistas como TGN, comercializadoras que venden a Brasil y proveedores de obras de infraestructura gasífera.",
+        "sectors": [
+          "Gas natural",
+          "Transporte de gas",
+          "Energía"
+        ],
+        "flows": {
+          "importaciones": false,
+          "exportaciones": true,
+          "logistica": true,
+          "aranceles": false
+        }
+      },
+      "explainer": {
+        "what": "En un encuentro de OLACDE en Montevideo se expuso que el gas argentino que va a Brasil por Bolivia no puede superar unos 4 millones de m³ diarios por su contenido de CO2, aunque la red admite hasta 14.",
+        "why": "La calidad del gas y las tarifas de tránsito encarecen el gas de Vaca Muerta en San Pablo, donde cuesta USD 9,7 por MMBTU según el estudio de OLACDE, que identificó recortes para bajarlo a USD 6,7.",
+        "who": "Productoras de Vaca Muerta, transportistas de gas, compradores industriales y distribuidoras de Brasil, y la estatal boliviana YPFB.",
+        "products": [
+          "Gas natural"
+        ],
+        "next": "Según Infobae, el gasoducto Manuel Belgrano de TGN, clave para llevar más gas neuquino hacia el norte, tiene prevista su puesta en marcha para abril de 2029.",
+        "nextSource": {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/15/de-la-patagonia-a-san-pablo-empieza-a-tomar-forma-el-proyecto-de-exportar-gas-de-vaca-muerta-a-brasil/"
+        }
+      },
+      "deadlines": [
+        {
+          "date": "2029-04",
+          "label": "TGN: puesta en marcha prevista del gasoducto Manuel Belgrano (Tratayén–La Carlota), con 13 millones de m³ diarios iniciales",
+          "url": "https://www.infobae.com/economia/2026/11/15/de-la-patagonia-a-san-pablo-empieza-a-tomar-forma-el-proyecto-de-exportar-gas-de-vaca-muerta-a-brasil/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EconoJournal",
+          "type": "Medio especializado · Argentina",
+          "url": "https://econojournal.com.ar/oilgas/obstaculos-para-ampliar-las-exportaciones-de-vaca-muerta-a-brasil/",
+          "primary": true
+        },
+        {
+          "name": "Runrún Energético",
+          "type": "Medio especializado · Argentina",
+          "url": "https://runrunenergetico.com/brasil-quiere-mas-gas-de-vaca-muerta-pero-la-calidad-y-el-transporte-siguen-siendo-un-freno/"
+        },
+        {
+          "name": "Infobae (15 de noviembre de 2026)",
+          "type": "Medio de comunicación",
+          "url": "https://www.infobae.com/economia/2026/11/15/de-la-patagonia-a-san-pablo-empieza-a-tomar-forma-el-proyecto-de-exportar-gas-de-vaca-muerta-a-brasil/"
+        },
+        {
+          "name": "Minuto Neuquén",
+          "type": "Medio regional",
+          "url": "https://www.minutoneuquen.com/energia/2026/11/29/vaca-muerta-quiere-ampliar-sus-exportaciones-a-brasil-414611.html"
+        }
+      ],
+      "absorbs": [
+        "vaca-muerta-quiere-ampliar-sus-exportaciones-a-brasil-pero-hay-dos-obstaculos-qu"
+      ]
+    },
+    {
+      "id": "eeuu-deficit-bienes-octubre-2026-149478-millones-importaciones-365297-bienes-capital-80-por-ciento",
+      "date": "2026-11-30",
+      "kind": "datos",
+      "story": "aranceles-eeuu",
+      "title": "El déficit de bienes de EE.UU. subió 10,7% en octubre, a USD 149.478 millones, con importaciones de bienes de capital 80% arriba de un año atrás",
+      "summary": "Según el avance de la Oficina del Censo, las importaciones crecieron 6,1% en el mes y 42,4% interanual, a USD 365.297 millones, mientras las exportaciones subieron 3,2%, a USD 215.819 millones. El saldo negativo más que duplicó el de octubre de 2025.",
+      "body": [
+        "El déficit del comercio de bienes de Estados Unidos llegó en octubre a USD 149.478 millones, 10,7% más que los USD 135.081 millones de septiembre, según el informe de indicadores económicos adelantados que la Oficina del Censo publicó el viernes 27 de noviembre. Frente a octubre de 2025, cuando había sido de USD 61.441 millones, el saldo negativo creció 143%. Las cifras están ajustadas por estacionalidad y son preliminares.",
+        "La ampliación se explica por las compras al exterior: las importaciones de bienes sumaron USD 365.297 millones, con alzas de 6,1% respecto de septiembre y de 42,4% interanual. Las exportaciones también crecieron, a USD 215.819 millones (3,2% mensual y 10,6% interanual), pero en dólares aumentaron unos USD 6.700 millones en el mes, contra unos USD 21.100 millones de las importaciones.",
+        "## Qué empujó las importaciones",
+        "El rubro que más pesó fue el de bienes de capital: sus importaciones llegaron a USD 171.405 millones, 8,5% más que en septiembre y 80% por encima de octubre de 2025, cuando habían sido de USD 95.227 millones. Ese solo capítulo explica casi la mitad del total importado. El informe adelantado no detalla productos ni da razones; The Company Chronicle recordó que la categoría incluye computadoras, accesorios y semiconductores, y que el informe completo de septiembre había señalado a las computadoras como el principal impulsor de ese mes.",
+        "Los suministros industriales, que incluyen el petróleo, sumaron USD 62.717 millones (6% mensual y 33,5% interanual). Los bienes de consumo llegaron a USD 61.427 millones (2,6% y 16,6%), los automotores y sus partes a USD 35.706 millones (4,1% y 8,4%) y los alimentos, forrajes y bebidas a USD 18.597 millones, con subas de 2,5% en el mes y de 13,1% frente a un año atrás.",
+        "## Las exportaciones, por rubro",
+        "Del lado exportador, los bienes de capital también lideraron la suba: USD 75.767 millones, 3,4% más que en septiembre y 29,2% más que en octubre de 2025. Los suministros industriales sumaron USD 80.481 millones (4,9% mensual) y los automotores USD 12.585 millones (5,7% mensual, aunque 5% por debajo de un año antes). En cambio, las exportaciones de alimentos, forrajes y bebidas, el rubro donde Estados Unidos compite con la Argentina y Brasil en granos y carnes, bajaron 7,9% en el mes, a USD 14.744 millones, aunque quedaron 9,1% por encima de octubre de 2025.",
+        "## Inventarios y contexto",
+        "El mismo informe estimó los inventarios mayoristas en USD 1,02 billones, 0,9% más que en septiembre y 8,5% más que un año antes, y los minoristas en USD 893.187 millones, con alzas de 0,8% mensual y 5,1% interanual. Son datos de cobertura casi completa: la Oficina del Censo aclara que las cifras definitivas de octubre saldrán en el informe completo de comercio de bienes y servicios (FT-900).",
+        "El dato llega en medio de una nueva ronda de presión arancelaria. Como recordó la agencia ANI, el 25 de noviembre la Oficina del Representante Comercial (USTR) propuso aranceles bajo la Sección 301 tras investigar a 14 economías por sobrecapacidad, tema que Comexplora siguió en el hilo sobre la política arancelaria de EE.UU. En agosto, según el informe completo de ese mes, el déficit total de bienes y servicios había sido de USD 105.600 millones. El próximo informe adelantado, con el dato de noviembre, está previsto para el 28 de diciembre de 2026."
+      ],
+      "keyData": [
+        [
+          "Déficit de bienes de octubre",
+          "USD 149.478 M (+10,7% mensual)"
+        ],
+        [
+          "Déficit de bienes de octubre de 2025",
+          "USD 61.441 M (+143% interanual)"
+        ],
+        [
+          "Importaciones de bienes",
+          "USD 365.297 M (+6,1% mensual, +42,4% interanual)"
+        ],
+        [
+          "Exportaciones de bienes",
+          "USD 215.819 M (+3,2% mensual, +10,6% interanual)"
+        ],
+        [
+          "Importaciones de bienes de capital",
+          "USD 171.405 M (+80% interanual)"
+        ],
+        [
+          "Exportaciones de alimentos, forrajes y bebidas",
+          "USD 14.744 M (−7,9% mensual)"
+        ]
+      ],
+      "topics": [
+        "Estados Unidos",
+        "Importaciones",
+        "Exportaciones",
+        "Economía internacional"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "tags": [
+        "Balanza comercial",
+        "Census Bureau",
+        "Bienes de capital"
+      ],
+      "visual": "chart",
+      "impact": 1,
+      "affectsArgentina": false,
+      "explainer": {
+        "what": "El déficit comercial de bienes de Estados Unidos subió 10,7% en octubre y llegó a USD 149.478 millones, según el avance de la Oficina del Censo.",
+        "why": "Las importaciones crecieron 42,4% interanual, a USD 365.297 millones, empujadas por los bienes de capital, que subieron 80%, en plena discusión de nuevos aranceles de la Sección 301.",
+        "who": "Exportadores que venden a Estados Unidos, proveedores de equipos y componentes, y competidores de EE.UU. en alimentos y granos.",
+        "products": [
+          "Bienes de capital",
+          "Suministros industriales y petróleo",
+          "Bienes de consumo",
+          "Automotores",
+          "Alimentos, forrajes y bebidas"
+        ],
+        "next": "La Oficina del Censo publicará el 28 de diciembre de 2026 el informe adelantado con el dato de noviembre.",
+        "nextSource": {
+          "name": "Oficina del Censo de EE.UU.",
+          "url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf"
+        }
+      },
+      "deadlines": [
+        {
+          "date": "2026-12-28",
+          "label": "EE.UU.: la Oficina del Censo publica el avance de la balanza de bienes de noviembre",
+          "url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Oficina del Censo de EE.UU. (Advance Economic Indicators Report, octubre 2026)",
+          "type": "Organismo oficial · Estados Unidos",
+          "url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf",
+          "primary": true
+        },
+        {
+          "name": "Times of Oman (ANI)",
+          "type": "Agencia de noticias",
+          "url": "https://timesofoman.com/article/179671-us-goods-trade-deficit-widens-107-to-1495-billion-in-october-as-imports-surge"
+        },
+        {
+          "name": "The Company Chronicle",
+          "type": "Medio especializado",
+          "url": "https://thecompanychronicle.com/story/goods-trade-deficit-october-2026-149-5-billion-capital-goods-imports-november-27-2026"
+        }
+      ],
+      "absorbs": [
+        "el-deficit-comercial-de-estados-unidos-por-bienes-crece-un-10-7-en-octubre-tras"
+      ]
+    },
+    {
+      "id": "arca-dga-intima-el-pago-de-derechos-de-exportacion-de-servicios-de-2020-y-2021",
+      "datetime": "2026-11-30T01:31:15Z",
+      "date": "2026-11-29",
+      "firstSeen": "2026-11-30T13:39:17Z",
+      "title": "ARCA-DGA intima el pago de derechos de exportación de servicios de 2020 y 2021",
+      "summary": "En los últimos días la ARCA-DGA envió en forma masiva intimaciones de pago de d...",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Argentina",
+        "Exportaciones",
+        "Aduanas",
+        "Aranceles"
+      ],
+      "countries": [
+        "Argentina"
+      ],
+      "tags": [
+        "ARCA"
+      ],
+      "visual": "customs",
+      "impact": 2,
+      "affectsArgentina": true,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Aduana e importaciones Argentina",
+      "sources": [
+        {
+          "name": "abogados.com.ar",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://abogados.com.ar/arca-dga-intima-el-pago-de-derechos-de-exportacion-de-servicios-de-2020-y-2021/40591",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-11-30T13:39:17Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSmhlTkU2QlZHVTFwUzM5SGUzcFZKMmpaZWJReFZmQTZ5WEFMRnNuRFg5N2pSeG1NWk1iTnJkcmpmWER2di1ZY1hLMkZ2WlNDalA3UURGeUp2bF9lNHJ2VGhtSkUtbXl6VnViQXUwbjl2TlVFODM0MVd5b2VxaU14U3NtQXRRX0ZKaG9NQ2g2bkJOUUNsOEEyUEJfLW5UbUx3eHBsdS1yUDRNakc3?oc=5"
+    },
     {
       "id": "espana-lidia-con-tres-baterias-de-aranceles-estadounidenses",
       "datetime": "2026-11-30T00:11:24Z",
@@ -992,10 +1899,13 @@
       "keyData": [],
       "topics": [
         "Aranceles",
+        "Tratados y acuerdos",
+        "Estados Unidos",
         "China",
         "Asia"
       ],
       "countries": [
+        "Estados Unidos",
         "China"
       ],
       "tags": [
@@ -1027,53 +1937,6 @@
       }
     },
     {
-      "id": "china-exige-a-trump-retirar-nuevos-aranceles-advierte-posibles-represalias-comer",
-      "datetime": "2026-11-29T23:45:00Z",
-      "date": "2026-11-29",
-      "firstSeen": "2026-11-30T01:20:25Z",
-      "title": "China exige a Trump retirar nuevos aranceles; advierte posibles represalias comerciales",
-      "summary": "La tensión entre las dos mayores economías del mundo genera incertidumbre para las cadenas productivas internacionales y la industria exportadora de Chihuahua. CHIHUAHUA, Chih., 29 de noviembre de...",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Aranceles",
-        "Estados Unidos",
-        "China",
-        "Asia"
-      ],
-      "countries": [
-        "Estados Unidos",
-        "China"
-      ],
-      "tags": [
-        "Medidas comerciales",
-        "Aranceles",
-        "Estados Unidos",
-        "China"
-      ],
-      "visual": "customs",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Aranceles y comercio internacional",
-      "sources": [
-        {
-          "name": "Quadratín Michoacán",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://chihuahua.quadratin.com.mx/internacionales/china-exige-a-trump-retirar-nuevos-aranceles-advierte-posibles-represalias-comerciales/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-11-30T01:20:25Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMER2R0loWEhvM0VndklKeHFKSjQ1eHB1X2hNTlBQdFNtRU5IdXF1YUFJQk1WTWJ1WTFDekkxWFBrZlhUS0xnU0Zwa0F1a3NQZnhLaFdoSUZrVXRTWUxUV0FVZklVYmEzRjFwY3EzWnhMU0NSbERsSmRGNWFjY1ZTbVBnWGtMeGk3MGRycWxDSERqb1h5VE1DMmIyNzNhM2VlUEdULThlQTdPZ0xlMURMS1pGNlNMMTdFV0dKVGJTZ2FGS2xicnJPb1FhSS00M0lld0x5Mg?oc=5",
-      "digestSkip": {
-        "at": "2026-11-30T10:30:00-03:00",
-        "reason": "repite una nota de la redacción (rechazo de China a los nuevos aranceles de EE.UU.)"
-      }
-    },
-    {
       "id": "pleito-por-el-pago-de-fletes-frena-construccion-de-casas-del-bienestar-en-riover",
       "datetime": "2026-11-29T23:03:54Z",
       "date": "2026-11-29",
@@ -1083,7 +1946,8 @@
       "body": [],
       "keyData": [],
       "topics": [
-        "Logística"
+        "Logística",
+        "Geopolítica y comercio"
       ],
       "countries": [
         "Global"
@@ -1123,10 +1987,12 @@
       "body": [],
       "keyData": [],
       "topics": [
+        "Argentina",
         "Exportaciones",
         "Europa"
       ],
       "countries": [
+        "Argentina",
         "Suiza"
       ],
       "tags": [],
@@ -1204,12 +2070,16 @@
       "keyData": [],
       "topics": [
         "Aduanas",
+        "Estados Unidos",
         "Europa"
       ],
       "countries": [
+        "Estados Unidos",
         "Unión Europea"
       ],
-      "tags": [],
+      "tags": [
+        "Estados Unidos"
+      ],
       "visual": "customs",
       "impact": 1,
       "affectsArgentina": false,
@@ -1303,6 +2173,13 @@
           "url": "https://www.baenegocios.com/economia/inversiones-energia-y-agroindustria-la-agenda-de-negocios-entre-el-mercosur-y-la-ue/",
           "primary": true,
           "author": ""
+        },
+        {
+          "name": "Tendencia de Noticias",
+          "type": "También publicó esta noticia",
+          "url": "https://tendenciadenoticias.com.ar/eco%20&%20negocios/agenda-de-negocios-entre-el-mercosur-y-la-ue-inversiones-energia-y-agroindustria",
+          "alsoIn": true,
+          "title": "Agenda de negocios entre el Mercosur y la UE: inversiones, energía y agroindustria"
         }
       ],
       "gnTried": "2026-11-30T01:20:25Z",
@@ -1310,7 +2187,14 @@
       "digestSkip": {
         "at": "2026-11-30T10:30:00-03:00",
         "reason": "fuera de tema (aviso de evento: foro empresarial)"
-      }
+      },
+      "aliasUrls": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQU9lcXdzRFM0MWt5V0xwR0kwTnpOVmU5dGd6bjBEand6Njg5RjU3a3k1YUd0MGNQT3BuZWI4Si1GbDhfNXcwZFc5d21zT2w4TGNFMy1WVVhBNy1JcjJRYjE3cUpIODBkYlo5a0NmZjVmMUtYWkhMX1U4V3FWNUYzVVlsRDQ4bF9HbzFVSC1WQUJRZkVrbl9OLWxLSThZUkdxc0g0VUhrdWktdjY3b2JqaGRCVV9sX1VPTXRhd3Z4akMwUTlZT1k3QWNtNUY5M3M",
+        "https://tendenciadenoticias.com.ar/eco%20&%20negocios/agenda-de-negocios-entre-el-mercosur-y-la-ue-inversiones-energia-y-agroindustria"
+      ],
+      "mergedIds": [
+        "agenda-de-negocios-entre-el-mercosur-y-la-ue-inversiones-energia-y-agroindustria"
+      ]
     },
     {
       "id": "comercio-exterior-una-capacitacion-que-busca-abrir-nuevas-oportunidades-laborale",
@@ -1409,7 +2293,8 @@
         "Global"
       ],
       "tags": [
-        "Fletes"
+        "Fletes",
+        "Agro"
       ],
       "visual": "ship",
       "impact": 1,
@@ -1495,6 +2380,7 @@
       "body": [],
       "keyData": [],
       "topics": [
+        "Exportaciones",
         "Tratados y acuerdos",
         "Latinoamérica",
         "Mercosur",
@@ -1639,6 +2525,7 @@
       "body": [],
       "keyData": [],
       "topics": [
+        "Argentina",
         "Aduanas"
       ],
       "countries": [
@@ -1665,51 +2552,6 @@
       "digestSkip": {
         "at": "2026-11-30T10:30:00-03:00",
         "reason": "fuera de tema (causa judicial por mercadería retenida)"
-      }
-    },
-    {
-      "id": "vaca-muerta-quiere-ampliar-sus-exportaciones-a-brasil-pero-hay-dos-obstaculos-qu",
-      "datetime": "2026-11-29T17:12:00Z",
-      "date": "2026-11-29",
-      "firstSeen": "2026-11-29T17:50:34Z",
-      "title": "Vaca Muerta quiere ampliar sus exportaciones a Brasil, pero hay dos obstáculos que frenan el negocio",
-      "summary": "Uno de los problemas centrales es la falta de criterios comunes sobre la calidad del gas.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Argentina",
-        "Exportaciones",
-        "Latinoamérica"
-      ],
-      "countries": [
-        "Argentina",
-        "Brasil"
-      ],
-      "tags": [
-        "Energía"
-      ],
-      "visual": "energy",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Exportaciones Argentina",
-      "sources": [
-        {
-          "name": "Minuto Neuquén",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.minutoneuquen.com/energia/2026/11/29/vaca-muerta-quiere-ampliar-sus-exportaciones-a-brasil-414611.html",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-11-29T17:50:34Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRlhMMHFOUnVleHFhUjVfUFhfdjBsR3EzQVdxdl9xd1AyZ2RleDk0b0FLMXBTV1NfRENPMF80RUZtYmxEWTlLelVWN0NoUFcyM0hwMXdtOEczbjRBRmd2QktkX2hoVHR5RlgwSEVOblhvZEs0d1B5SjE4Q0t6TkhYQXdjOXFPalRkM2tJVzZpc0RvNi00ck9ydGtzVjhoanhqSWRHcXBLNkUyQlBadTh4UWk2RUQ?oc=5",
-      "digestSkip": {
-        "at": "2026-11-30T10:30:00-03:00",
-        "reason": "no se encontró una versión legible",
-        "retry": true,
-        "tries": 2
       }
     },
     {
@@ -2398,6 +3240,13 @@
           "url": "https://eduardogerman.com/2026/11/29/apertura-importaciones-puma-cerro-chamical-50-trabajadores/",
           "primary": true,
           "author": ""
+        },
+        {
+          "name": "Enfoque Sindical |",
+          "type": "También publicó esta noticia",
+          "url": "https://enfoquesindical.org/articulo/noticias/puma-cerro-su-planta-de-chamical-y-despidio-a-50-trabajadores-reemplazara-la",
+          "alsoIn": true,
+          "title": "Puma cerró su planta de Chamical y despidió a 50 trabajadores: reemplazará la producción nacional por importaciones"
         }
       ],
       "gnTried": "2026-11-29T17:50:34Z",
@@ -2405,7 +3254,14 @@
       "digestSkip": {
         "at": "2026-11-29T15:50:00-03:00",
         "reason": "repite el mismo hecho que la nota de Ambito"
-      }
+      },
+      "aliasUrls": [
+        "https://enfoquesindical.org/articulo/noticias/puma-cerro-su-planta-de-chamical-y-despidio-a-50-trabajadores-reemplazara-la",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcV9JWlFpTnRWNWNJVGN1dFVxZGptMGFWb3JDV0p3Y0NTM1NIQ0ZJelJHMTV4Nnpvd1FQWmlLdEk3NUNmMWZpZHJjMm5pNGU0YlRybTZYMU5QRXRJZ0Jua29oNjVSY1RvN0xaUVhDcWxLLUVDQ1RvMWZGbWg3dEEzb3pNZDB5Qi1yTmZheHJDZUVwS1czYzc2dk8zVXhkMkNRa3c4RXBIVzd5a00xTEZnRU5CY1lWZmQwRGxGVUZFUQ"
+      ],
+      "mergedIds": [
+        "puma-cerro-su-planta-de-chamical-y-despidio-a-50-trabajadores-reemplazara-la-pro"
+      ]
     },
     {
       "id": "exportaciones-de-corea-del-sur-podrian-superar-el-billon-de-dolares-por-segundo",
@@ -4104,6 +4960,13 @@
           "url": "https://dailybeirut.com/es/mundo/piratas-somali-secuestran-portacontenedores-frente-costas-shabwa-yemen/",
           "primary": true,
           "author": ""
+        },
+        {
+          "name": "IndexBox",
+          "type": "También publicó esta noticia",
+          "url": "https://www.indexbox.io/es/blog/somali-pirates-abandon-seized-containership-in-gulf-of-aden/",
+          "alsoIn": true,
+          "title": "Piratas somalíes abandonan un portacontenedores capturado en el golfo de Adén"
         }
       ],
       "gnTried": "2026-11-28T17:32:19Z",
@@ -4117,7 +4980,14 @@
         "at": "2026-11-28T18:30:00-03:00",
         "basedOn": "https://dailybeirut.com/es/mundo/piratas-somali-secuestran-portacontenedores-frente-costas-shabwa-yemen/",
         "words": 173
-      }
+      },
+      "aliasUrls": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFFndkhfZ25ucE5EeDVwRmREbGFZUjdFeEYxcm0yYkQyMFJmQlVpeDA4eHlDNkZUT2RVZzE5dllpdWs0R280THotVVFPUFdpRWp0WThVb2ZGSXg0dzdKeXM3SDdjVjFPekh6bXhHMTB3UzdzRkxpcnlDdjRKT0R5N1dFSVNkWE9oQTZ1NVlRSlY0U0lPazZ3",
+        "https://www.indexbox.io/es/blog/somali-pirates-abandon-seized-containership-in-gulf-of-aden"
+      ],
+      "mergedIds": [
+        "piratas-somalies-abandonan-un-portacontenedores-capturado-en-el-golfo-de-aden"
+      ]
     },
     {
       "id": "grupo-empresas-navieras-s-a-presenta-sus-resultados-del-tercer-trimestre-y-de-lo",
@@ -5644,53 +6514,6 @@
       }
     },
     {
-      "id": "el-deficit-comercial-de-estados-unidos-por-bienes-crece-un-10-7-en-octubre-tras",
-      "datetime": "2026-11-28T00:46:48Z",
-      "date": "2026-11-27",
-      "firstSeen": "2026-11-29T17:50:34Z",
-      "title": "El déficit comercial de Estados Unidos por bienes crece un 10,7% en octubre tras niveles históricos de importaciones",
-      "summary": "El déficit comercial de EE.UU. en octubre creció un 10,7% debido a importaciones récord, alcanzando 149.478 millones de dólares.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Importaciones",
-        "Estados Unidos"
-      ],
-      "countries": [
-        "Estados Unidos"
-      ],
-      "tags": [
-        "Estados Unidos"
-      ],
-      "visual": "customs",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Aduana e importaciones Argentina",
-      "sources": [
-        {
-          "name": "Uruguay Al Día",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://uruguayaldia.com.uy/el-deficit-comercial-de-estados-unidos-por-bienes-crece-un-107-en-octubre-tras-niveles-historicos-de-importaciones/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-11-29T17:50:34Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM0hwZm5rX1czMnZtS05RdllnVUtlTzZoaVdYU1kxMG00RW5Qa0o1bDdrWTZHNkF6OHNKNXRGTV9oVGNvVnpUbnJfcWFLSDVyalVUdGUwWG5PWXdNX0YtVWN5bk5GT3ZuT1lETlNQSHprTThnYVZhLXY2M21vQlBPb2FwZVB3TURYcjJFUkhsMFctZmhrVmZHSXpFaGNIV2EzODJ1bEtRemJOSUNLUWdQd0RJZDAxcmVjVkgxOEMydGQyM0xLMlYtTkxNam1zNWtuQnFObGVkbFFYckU?oc=5",
-      "digest": {
-        "lead": "El déficit comercial de bienes de Estados Unidos llegó en octubre a US$ 149.478 millones, un 10,7% más que en septiembre, empujado por importaciones récord, según datos preliminares de la Oficina del Censo publicados el 27 de noviembre y difundidos por Uruguay Al Día.",
-        "body": [
-          "Frente a octubre de 2025, el saldo negativo creció 143% y fue el mayor desde marzo de 2025. Las exportaciones de bienes sumaron US$ 215.819 millones, con alzas de 3,2% respecto de septiembre y de 10,6% interanual.",
-          "Las importaciones alcanzaron US$ 365.297 millones, el nivel más alto desde el inicio de la serie en 1992, tras subir 6,1% frente al mes anterior y 42,4% frente a un año antes. Los inventarios mayoristas se estimaron en US$ 1,02 billones, 0,9% más que en septiembre y 8,5% por encima de octubre de 2025."
-        ],
-        "at": "2026-11-29T15:50:00-03:00",
-        "basedOn": "https://uruguayaldia.com.uy/el-deficit-comercial-de-estados-unidos-por-bienes-crece-un-107-en-octubre-tras-niveles-historicos-de-importaciones/",
-        "words": 135
-      }
-    },
-    {
       "id": "amp-sigue-el-hundimiento-del-portacontenedores-halima-en-cuba",
       "datetime": "2026-11-28T00:43:27Z",
       "date": "2026-11-27",
@@ -6893,6 +7716,13 @@
           "url": "https://www.lagaceta.com.ar/nota/1164743/sociedad/puma-cerro-sus-dos-fabricas-argentina-reemplazara-produccion-local-importaciones.html",
           "alsoIn": true,
           "title": "Puma cerró una de sus dos fábricas en Argentina y reemplazará producción local por importaciones"
+        },
+        {
+          "name": "Radio y Televisión Riojana",
+          "type": "También publicó esta noticia",
+          "url": "https://radioytelevisionriojana.com.ar/articulo/puma-cierra-una-de-sus-dos-fabricas-en-la-argentina-y-reemplaza-produccion-local-por-importaciones.php",
+          "alsoIn": true,
+          "title": "Puma cierra una de sus dos fábricas en la Argentina y reemplaza producción local por importaciones"
         }
       ],
       "gnTried": "2026-11-27T15:04:46Z",
@@ -6916,12 +7746,14 @@
         "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1N2d2dzSVYwaEV0V1NodXNNNXVBdFo3OU9NVVZwSEc5M0VWWFA5NExmSWRKcFVZQ2VEWDRhV0k0LWl5bjB5TWg3OEctVzdOUS1hZDk1SnJFdE5fcmwtQWdRM3ExWExsVmdETGdwaWk5OFNUUFRZVUVaRGVrakZDZGJiMnBBSHg4X3B6SEdNTmRYRHJjbDFuWG9xYzgtMi1PSEhmVWNrUTh4RWRlQ3MyYWZ2Q3VESUVoazVIRGxHNWRGVldQeXQwaXFWd0M3MnViTHhxbGJB0gHWAUFVX3lxTE5vU3Z3Z3NJVjBoRXRXU2h1c001dUF0Wjc5T01VVnBIRzkzRVZYUDk0TGZJZEpwVVlDZURYNGFXSTQtaXluMHlNaDc4Ry1XN05RLWFkOTVKckV0Tl9ybC1BZ1EzcTFYTGxWZ0RMZ3BpaTk4U1RQVFlVRVpEZWtqRkNkYmIycEFIeDhfcHpIR01OZFhEcmNsMW5Yb3FjOC0yLU9ISGZVY2tROHhFZGVDczJhZnZDdURJRWhrNUhEbEc1ZEZWV1B5dDBpcVZ3QzcydWJMeHFsYkE",
         "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRGVUSDRqNkN1d1FRb0JpaGY4cTJ1MTZtT0EtR3JVcmJzck1fX0ZCVnNsSTFyUkFBcXZBOFZwclFhUldCdndRcGpUWFNYVDlRcGF1YUJZRTJVNFBCX3lwdW8yc1dtelpRbTR4aW56ZzNPckNIZ3RsVFgwekFod1Jld3FnNmFubTg0c2N4Yjh0eTcwVmZwc3gwd1RtMzdLRERYU0ZPT04zVjA4UUJaQjg2ZTI4U2tibFg1UzBYRjk2Zl9HYy11VGhkSFoxZUFsRUxid3pMcGFaSmxxN0ZC",
         "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOXI1OHpXNWNMQzlYQUwtZVJmUFJJam55em41YTdrNXB3RVZya1lkQ1llVHRnN0g0ZDE3RHBhVXVVSjFOWU9qUTNaU3NqRU9UNHpNNU1taFNPRHJ3SmRQTV9adTg3RFU1ZFlISEdXNmZESGZlMVRlNkc5WlhPVG81bFVPcW5zQ1V5dVcxYTBjMTliLTZ1WGpDdHF4c0RqVWE1VUFEb29WTmQxN21EUml6NV82MFIwUGZpMW00aXpKdVdjMC1XWlhtbUpnRU9fbXU5WUh3Y0ZRYVNsMjVJWXc",
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZTlXbU12TGtscUlPdjk5Z1ZtX3o0Ym9yTHdvME50aXFwQTFSTno0Xzd1TjhmT3k1a3VmelRSOGxiQ2xYQ2dBTEZ6bVRlTzBHNC1SLTNqa20tOThKb1EtOWR6aGV2WVA3Q2ZmSGtXVlJrLThoWGRidmdJTzhtX0tVbWd4VFhIUHF5T0pHMmJfcjV5aS03czNQaElKY3o5Sm1laHRaTnF2WVhmbXltaFNOakhqS09KZFU4WlpJOExZRENkVGZmeWFRT1FDTFRoeFpyLTR4Q3hoTlJESFRTb3EwZHhENlA",
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2lyTlQ1bjh3dEhiajd5Mi0waGNQdVJCZnAtajFEc21lb04xUGxzRDE5ZVU2T0RGcUR2TzhsdGJVM0JTWUlqeXVtX3NyS190WGlKSUVDbk50ZlcyUWR1MmE0OE9ZMDBzajNCYWNfcm51SzJ4YTlhTkgzd3Jzck8wV1hyV1MxZ0dMM0ZyWWVVbkhwNU9CYWlVelBR0gGSAUFVX3lxTE02NHhpNmlWR1FZcVdLczZtRWxUUzRoMzBvTklseC11WG53aUFReHFHMEc2d0hSRjZLVmU4RXB4Y21qWGZDbmJxclFnWDZtNjlDNndUenAzM2Q4UHkwWTQ3Wmk4N0tJUmlYajZHM01DUDJKdkh2aDc4a2lHc3NzQmRlUFd3ZE83NTlvZmFjUHd0ZXN3",
         "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmZldEVvSE1jNE9PUDFNdUptdFBGVFQxWjVDUUR0cFJkYWplY0hLTnBOMmpRSWZENS1mQW5aSnNQbFoxS1lLLXpjWVUtZ3NxMjhFb0dsVTl2aE1xdnV3SXhrUUVIcl9tZ0NBNWVsMEdGTXkzaWVmbXVkQ29EdGJXSC0zSWQ1YUpLc3hUUDFjT092RTBtQXVqUU1hNDE1RlctMFpPWTZrTVZWUdIBqgFBVV95cUxObmZldEVvSE1jNE9PUDFNdUptdFBGVFQxWjVDUUR0cFJkYWplY0hLTnBOMmpRSWZENS1mQW5aSnNQbFoxS1lLLXpjWVUtZ3NxMjhFb0dsVTl2aE1xdnV3SXhrUUVIcl9tZ0NBNWVsMEdGTXkzaWVmbXVkQ29EdGJXSC0zSWQ1YUpLc3hUUDFjT092RTBtQXVqUU1hNDE1RlctMFpPWTZrTVZWUQ",
         "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVExqbWVORDk1dS0xeFY1bnVDSjhPUWVfaVhYczVoSnNnSkZHeEQzTEJsNDItbEdudDVZejVNVXVVN0Z4WlZpNlNpbkR6cmFvUV9uM0F1MUd4NjVWWFZ6blpPOFVIc0labTBlZkZ6cFpwS1M0Z0I5WnR1cDhNQldTOUpONE1qaDNpUFRRbFFuVF9YLXNkYzE0d1RXcWk2VTFjRk1EWmV5YzRwN3ZaTmhHVGlCNkpHWGVjb191Tg",
         "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbjc0Nko2aG5vOGV5MHFkTUJ1c0lxemxTb3dLbjhvMjZrNUF0X3NsSnlHbjJZYmE1dUp1bE1ONVpQRFdzcl82QTdxd2Zla3BxNlJBWVVTRmNlbEMyZVl6OUN1NnF1M0oydFo2SzFfclBab0ppRjl1MDJUcElxQkZiQy12bGtzV2d1R3U3eXVHQzhuWDR3SjhuODN3NV92MXMtcDEyZEZlNzBrMXprajNNQUxFd0lNU1JoMGRDWdIBwgFBVV95cUxQS3BLR3czeHVjMU03aVNSdWtjNFAxWHB4UXJnQzlrbnlQeWlYZU5JTGpMTWdLYWpkaFpXY2xicEdTZEMyWGZqeUtVbzIwNDJnRnhkWmtVRkpSbzVJaThqOFg5ZVhhVzFVY0VfU21id3ZGcUhyN25zMVJkSkZreE1IRElNZGRfZkhDM2lQY2x6NlJzRFBRY3VudWt1VmtwQk1DeHRFR2VGU2YzVUViQTNfUHRrS1hlczZnVFQ3Rm53dFZMdw",
         "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWF1R1dFWUg3M1dUdVpiX3M5X2xkU09JVXR1RHM3ZUc1Z2o3UzZFWHVhWG5MTFFXQkl3bTFqa0hKUC0zbC10M3ViejBXSHlFNG5CN0labERVaDFDWGhIcU4xTVl0MUkyaUZmR1I5OTg2TUVYaXBwUXRxanVJQllSUUYyTG1mTGxmb29JT1Y5MlA2YjM2NjNieS1hVGl1RFlsUVpUZmdYUUhRN0gtNnFPZVVYUWZkTWhneXh0bHFsXzNmU3dsTjB3",
         "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTXJVSHVndnpFcmkxeHg2Yi1ZRDJ1VW5mU1hvZ3MtOERVaTJYSThDVllXMlNPUXdHLVpRTlV5cExTMFlUM01PM1l3NmVPZzVfU2xRTXY5eEFMMWl0NWNFRll4M3lzVnJyWGoxUVpkTzFQMzMtZXRxMDdBbHpwal85ZnFHRkVFWFR2MU5pMDhlUEFLXzhUbHhaOU5QeWl0M2ZSUGI4VTBTX3ZxN3hPODFYOXlSQWRtYjBJaU5GcWxhWENNbG5mUTNuc0hoWlXSAcYBQVVfeXFMUEwxRUZ3OU44Ynd5SzBwNUZ2alQtTzFWeUpjVnlseE5fQXJkeU9MOTBsbFkwTmZrVHRINjkxRVpScjhlbEh2TzlTM1JDaUlRQTVneDB0ZVBfTjV5TkxkWHVnd2J3MDJKYzlEZS0ta0Q4TGRDblkzVkd3S05UenJ2QnZFanhKdnN1dXliZU5xRjhMeE1TbXlnQkJRcFRaTUJ1aW92bXluRGRLWlpQa1JpVUZwNFEtMDVZckQySzNvb0xsQ2hJdFJB",
+        "https://radioytelevisionriojana.com.ar/articulo/puma-cierra-una-de-sus-dos-fabricas-en-la-argentina-y-reemplaza-produccion-local-por-importaciones.php",
         "https://www.bariloche2000.com/sociedad/puma-en-argentina-cambia-produccion-nacional-por-importaciones-20261127-0019.html",
         "https://www.elonce.com/economia/puma-cerro-una-de-sus-dos-fabricas-en-argentina-y-reemplazara-produccion-local-por-importaciones.htm",
         "https://www.enteratenoticias.com.ar/actualidad/puma-cerro-una-de-sus-fabricas-en-argentina-y-despidio-a-50-trabajadores-reemplazara-produccion-local-por-importaciones",
@@ -6937,7 +7769,8 @@
         "puma-en-argentina-cambia-produccion-nacional-por-importaciones",
         "puma-cerro-una-fabrica-en-la-rioja-y-reemplazara-parte-de-su-produccion-por-impo",
         "puma-cerro-una-de-sus-dos-fabricas-en-argentina-y-reemplazara-produccion-loc-2",
-        "puma-cerro-una-de-sus-dos-fabricas-en-argentina-y-reemplazara-produccion-local-p"
+        "puma-cerro-una-de-sus-dos-fabricas-en-argentina-y-reemplazara-produccion-local-p",
+        "puma-cierra-una-de-sus-dos-fabricas-en-la-argentina-y-reemplaza-produccion-l-2"
       ]
     },
     {
@@ -12075,7 +12908,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-11-29T08:46:45Z",
+      "gnTried": "2026-11-30T13:39:17Z",
       "digestSkip": {
         "at": "2026-11-26T19:20:00-03:00",
         "reason": "no se encontró una versión legible",
@@ -14235,7 +15068,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-11-29T08:46:45Z",
+      "gnTried": "2026-11-30T13:39:17Z",
       "digest": {
         "lead": "Bruselas aprobó un sistema de cupos a la importación de autos fabricados fuera de la Unión Europea, que alcanza a vehículos de Japón, China, Corea, Estados Unidos, México, Marruecos y el Reino Unido, informó El Debate en una nota de tono crítico.",
         "body": [
@@ -15523,7 +16356,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-11-29T08:46:45Z",
+      "gnTried": "2026-11-30T13:39:17Z",
       "digest": {
         "lead": "El Gobierno precisó que el acuerdo comercial con Estados Unidos incluye compromisos para 1.675 posiciones arancelarias y estimó que permitiría recuperar exportaciones por USD 1.013 millones, según el Informe 146 de la Jefatura de Gabinete, informó Escenario Mundial.",
         "body": [
@@ -15667,7 +16500,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-11-29T08:46:45Z",
+      "gnTried": "2026-11-30T13:39:17Z",
       "digest": {
         "lead": "La Libertad Avanza convocó a una sesión especial en la Cámara de Diputados para tratar el Presupuesto 2027, la reforma de la Carta Orgánica del BCRA y el acuerdo comercial entre el Mercosur y la EFTA, informó Ámbito.",
         "body": [
@@ -15762,7 +16595,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-11-29T08:46:45Z",
+      "gnTried": "2026-11-30T13:39:17Z",
       "digest": {
         "lead": "Un camión que hace cuatro viajes semanales por un tramo crítico de las rutas nacionales pierde unas 44 horas por mes, según un informe de la consultora Focus Market junto a PAETAC que difundió Informate Salta.",
         "body": [
@@ -23181,7 +24014,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-11-29T08:46:45Z",
+      "gnTried": "2026-11-30T13:39:17Z",
       "digestSkip": {
         "at": "2026-11-21T18:50:00-03:00",
         "reason": "fuera de tema (captura policial)"
@@ -23771,7 +24604,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-11-29T08:46:45Z",
+      "gnTried": "2026-11-30T13:39:17Z",
       "digest": {
         "lead": "En el lanzamiento oficial de Tesla en La Boca, Javier Milei defendió la apertura importadora y sostuvo que la competencia ordena el mercado, fomenta la innovación y baja los precios, informó el diario Río Negro.",
         "body": [
@@ -26208,7 +27041,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-11-29T08:46:45Z",
+      "gnTried": "2026-11-30T13:39:17Z",
       "digestSkip": {
         "at": "2026-11-22T15:50:00-03:00",
         "reason": "no se encontró una versión legible",
@@ -33173,7 +34006,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-11-29T08:46:45Z",
+      "gnTried": "2026-11-30T13:39:17Z",
       "digestSkip": {
         "at": "2026-11-19T03:46:19-03:00",
         "reason": "fuera de tema (perfil personal)"
@@ -34006,7 +34839,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-11-29T08:46:45Z",
+      "gnTried": "2026-11-30T13:39:17Z",
       "digestSkip": {
         "at": "2026-11-19T03:46:19-03:00",
         "reason": "fuera de tema (agenda de viajes presidenciales)"
@@ -34277,7 +35110,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-11-29T08:46:45Z",
+      "gnTried": "2026-11-30T13:39:17Z",
       "digestSkip": {
         "at": "2026-11-19T03:46:19-03:00",
         "reason": "fuera de tema (asistencia a la cumbre del Mercosur)"
@@ -36083,7 +36916,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-11-29T08:46:45Z",
+      "gnTried": "2026-11-30T13:39:17Z",
       "digestSkip": {
         "at": "2026-11-17T21:50:00-03:00",
         "reason": "fuera de tema (aviso de evento)"
@@ -64374,7 +65207,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-11-29T08:46:45Z",
+      "gnTried": "2026-11-30T13:39:17Z",
       "digestSkip": {
         "at": "2026-11-08T12:00:00-03:00",
         "reason": "fuente no legible (enlace de Google Noticias demasiado largo para la herramienta) y sin otro medio con la misma noticia"
@@ -165153,646 +165986,6 @@
       ]
     },
     {
-      "id": "planes-b-en-la-cadena-de-suministro-la-nueva-agenda-de-los-directorios",
-      "datetime": "2026-10-08T18:45:00Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-09T17:42:06Z",
-      "title": "Planes B en la cadena de suministro: la nueva agenda de los directorios",
-      "summary": "María Andrea Alegre, docente universitaria y directora de un programa de formación para directorios, explica por qué la geopolítica y el comercio internacional ganaron peso en la mesa del board",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Logística",
-        "Geopolítica y comercio"
-      ],
-      "countries": [
-        "Argentina"
-      ],
-      "tags": [],
-      "visual": "globe",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Comercio exterior Argentina",
-      "sources": [
-        {
-          "name": "Infobae",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.infobae.com/movant/2026/10/08/planes-b-en-la-cadena-de-suministro-la-nueva-agenda-de-los-directorios/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-09T17:42:06Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdzhUTTJTOERMMDladE5Bd29Ld0hHM3d2MHRtTk9id3NMaWlFcV9RRmxsYlNhYWxNSmZFQUswZ1ZjcXo4OVdvZW1JNHhDSmUzcVcxVVliTzI4aVRlZkpRakFQeEIxTTVWbGdMd1g4elVIbnl5ZjhLYzBEc3BEeHRBY1NxTks4VWh1dEdTZnkwbmZ4WmRaNFdqSHE1dU94ZkRxMDVrRm5IT3Q5U3QxQ1hMY0E5WdIBzgFBVV95cUxQS1dVMDZ6RTNkMERZRExUNlZWU2hQNWFvaVV4RzBJN0pONGRicHRGZy1TamFSdGppTG5GcHhNdl81Z2ZKVXF2ME5KUkt6WU9mSk9QV29nbWJqVUpmcVB3cDF3cFJ6M2o5TFoxQ2pRS2luSW9FT1pjWE5qRjZSUVRxTUxuX1RSdVNlRHFtRFF1NHozZEd1Q1VKZFBHaUQtMWtuTk1ZdUJhWGo4Qzk1WUNFOEJhd0ZSMlc5b1l2Q29FaGNiZC1RRERrSWVfQkhYdw?oc=5"
-    },
-    {
-      "id": "el-vino-exporta-mas-pero-recibe-menos-dolares",
-      "datetime": "2026-10-08T18:28:25Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-09T13:44:37Z",
-      "title": "El vino exporta más, pero recibe menos dólares",
-      "summary": "Las exportaciones argentinas de los vinos crecieron 24,2% en volumen durante septiembre, según datos del sector.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Argentina",
-        "Exportaciones"
-      ],
-      "countries": [
-        "Argentina"
-      ],
-      "tags": [],
-      "visual": "wine",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Exportaciones Argentina",
-      "sources": [
-        {
-          "name": "Diario la Ventana",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://diariolaventana.com.ar/el-vino-exporta-mas-pero-recibe-menos-dolares/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-09T13:44:37Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMDhoT3RQS0VzVnZvQVhEVi1Ea1lNLWhUck55NjhlSV9uam16Tks4VjI2ak5VZzJwaWtfOUFiWXM5ZWxrYW45TXFZN0xYZ3NjdjNZZGVmMVBKeWlvc21aSmVUVjZBanI2cGFMeHY3TG1TcXAxQ1EtYWRPd2RPeUxvMkxNdw?oc=5"
-    },
-    {
-      "id": "que-pasaria-con-los-alquileres-y-el-comercio-exterior-si-el-congreso-deroga-el-m",
-      "datetime": "2026-10-08T18:08:37Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-09T09:43:57Z",
-      "title": "Qué pasaría con los alquileres y el comercio exterior si el Congreso deroga el mega DNU 70/2023",
-      "summary": "",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Argentina"
-      ],
-      "countries": [
-        "Argentina"
-      ],
-      "tags": [],
-      "visual": "globe",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Comercio exterior Argentina",
-      "sources": [
-        {
-          "name": "Noticias de Bariloche",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.noticiasdebariloche.com.ar/que-pasaria-con-los-alquileres-y-el-comercio-exterior-si-el-congreso-deroga-el-mega-dnu-70-2023/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-09T09:43:57Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWlhpUVd3SVVPdUlZZU50TERYbVF6ejlyN21yeW9iRDZYSy1aNFE0QktiaWtIblpvRzJxY190OWlfMzB1TWJTRzdVa0UtNjJJX0RZbHJxRU9uVEc0djVxYTRUUVRGa2ZPVWJZSFE5NnZ5bmFBems0UXI3d1F3R2hXRDRUY2Izb281LXJxRkxjeEpBNEFwZVFObWNjbnllSjlCc1dxaWJvRzFTSWZEczZkbWZoNGp2ZU5uYk1NRENpcmJNVnVmcGxLZ25oZVlJMDJT0gHWAUFVX3lxTE9PLXE3N2dpTTBxYmJnN3Z1SEhMdURteDdaZjdCTUJjWlJjMENpSGIzTWtrbkFRdzlCaWc5TjYyaklWQXM3V3RSekM0QUU5ODZTSlM1TjBlamxDVF91MFVhY1F2Z2R5RUV0ZERuQjRab2lBNEFQTnRNNjNkTFVQdGlYblM4cUtaU1VoTVpScEI5VllZdzRhSEUyczFHaG5DSHRRQ0FDNWJoYm5NcXQwMUxKVUNjcG92VVBnckFIWWE1bnhKQXF4aUExeHRPR0tfenJ6YkdSN3c?oc=5"
-    },
-    {
-      "id": "el-costo-del-transporte-frena-el-potencial-exportador-de-la-madera-argentina",
-      "datetime": "2026-10-08T17:29:57Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-09T09:43:57Z",
-      "title": "El costo del transporte frena el potencial exportador de la madera argentina",
-      "summary": "Los envíos de pino aserrado crecieron 22,89% entre enero y agosto, pero los costos internos limitan su expansión. FAIMA plantea integrar rutas, trenes y vías navegables para ganar competitividad",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Argentina",
-        "Exportaciones"
-      ],
-      "countries": [
-        "Argentina"
-      ],
-      "tags": [],
-      "visual": "customs",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Exportaciones Argentina",
-      "sources": [
-        {
-          "name": "Revista Chacra",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.revistachacra.com.ar/actualidad/el-costo-del-transporte-frena-el-potencial-exportador-de-la-madera-argentina/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-09T09:43:57Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUjJQcEI4SU5QcDRFX3ZEYWg1T0tVMWFwQUlTWFIyME1uNzlaS2tMMll3WWc5VzJtLVRLZDc0STJydlprY0JaMlEzQmhMTUNuRHpHWjRaS1A3RDAtTVp3OGZuaDU4dmNGcjM1T3U3b0pqblBXZms3dnl2RzJFdTZqbEhGUG5TVHFBdzRUMUtQM1ZQbUthU0dtUFYwYWl2R1RsOWVLY0ZzNUJIbFVBVnpoWTVCS1Zid1NCX0lTZdIBvAFBVV95cUxNUjJQcEI4SU5QcDRFX3ZEYWg1T0tVMWFwQUlTWFIyME1uNzlaS2tMMll3WWc5VzJtLVRLZDc0STJydlprY0JaMlEzQmhMTUNuRHpHWjRaS1A3RDAtTVp3OGZuaDU4dmNGcjM1T3U3b0pqblBXZms3dnl2RzJFdTZqbEhGUG5TVHFBdzRUMUtQM1ZQbUthU0dtUFYwYWl2R1RsOWVLY0ZzNUJIbFVBVnpoWTVCS1Zid1NCX0lTZQ?oc=5"
-    },
-    {
-      "id": "crudo-de-africa-occidental-el-petroleo-angoleno-se-hunde-por-el-encarecimiento-d",
-      "datetime": "2026-10-08T17:10:32Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-08T21:43:00Z",
-      "title": "Crudo de África Occidental: el petróleo angoleño se hunde por el encarecimiento de los fletes",
-      "summary": "Los diferenciales del crudo de África Occidental marcaron nuevos mínimos esta semana en varias calidades, lastrados por el fuerte repunte de las tarifas de los fletes sobre la demanda. ...",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Logística"
-      ],
-      "countries": [
-        "Global"
-      ],
-      "tags": [
-        "Fletes",
-        "Energía"
-      ],
-      "visual": "tanker",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Logística y fletes",
-      "sources": [
-        {
-          "name": "MarketScreener España",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://es.marketscreener.com/noticias/crudo-de-frica-occidental-el-petr-leo-angole-o-se-hunde-por-el-encarecimiento-de-los-fletes-ce785ddfda81f321",
-          "primary": true,
-          "author": ""
-        },
-        {
-          "name": "Inspenet",
-          "type": "También publicó esta noticia",
-          "url": "https://inspenet.com/noticias/fletes-de-buques-petroleros-crudo-eeuu-asia/",
-          "alsoIn": true,
-          "title": "Fletes de buques petroleros encarecen el crudo de EE. UU. en Asia"
-        }
-      ],
-      "gnTried": "2026-10-08T21:43:00Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa0ZGeENyMTNuSUt4OHBDcEdOUUdVWV83MEM3cGhhQ1J1SEJwWkMtejhYMlBxcVZrWGUzN0VzMzlnRnNYQW1GcmVvU3FadERpalRxcTBFQVhENF81UmtINnhNQUIxUUZiazNReUNMS1J2XzlmT3RPeGc5YzNjb3hiRXROdWtya3ZrY0xFZVRCVm1TYWhuS21rNktGRTZwNkRSLTRIeFU4RWEzUDJHTUwxSENScnpubGtKeVJ1aDN0eVZJVHZDVE1UZl9qWGhiZ3NMOWhRR3FtdXEzOVFKZmZJMw?oc=5",
-      "aliasUrls": [
-        "https://inspenet.com/noticias/fletes-de-buques-petroleros-crudo-eeuu-asia",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RDJVNXRpVzA1S0VqYUJHZjdKSEl3UFlJQVhKZW01NWZVU1JlUVZ4S3BrN1ZmVmtrTFExaVBCQVN6YWFwZmJSRWkwZ0xPM2tRM0M1cXh0WVhTblZ2dlBNZTVDY1ZsV2hrak5BT3ZqQUt4Q0lULTVuRHItRTk0eGc"
-      ],
-      "mergedIds": [
-        "fletes-de-buques-petroleros-encarecen-el-crudo-de-ee-uu-en-asia"
-      ]
-    },
-    {
-      "id": "one-operara-servicio-sx1-de-manera-conjunta-con-mediterranean-shipping-company",
-      "datetime": "2026-10-08T17:00:13Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-08T17:42:57Z",
-      "title": "ONE operará servicio SX1 de manera conjunta con Mediterranean Shipping Company",
-      "summary": "Ocean Network Express (ONE) comunicó que operará el servicio East Coast South America Express 1 (SX1)…",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Transporte marítimo"
-      ],
-      "countries": [
-        "Global"
-      ],
-      "tags": [],
-      "visual": "ship",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "PortalPortuario",
-      "sources": [
-        {
-          "name": "PortalPortuario",
-          "type": "Medio especializado · Chile",
-          "url": "https://portalportuario.cl/one-operara-servicio-sx1-de-manera-conjunta-con-mediterranean-shipping-company/",
-          "primary": true,
-          "author": "Luis Alonso"
-        }
-      ]
-    },
-    {
-      "id": "la-uia-lleva-a-aduana-un-mapa-del-contrabando-que-medidas-reclama-2",
-      "datetime": "2026-10-08T16:48:03Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-10T09:42:31Z",
-      "title": "La UIA lleva a Aduana un mapa del contrabando: qué medidas reclama",
-      "summary": "Martín Rappallini se reunió con el director general de Aduanas Andrés Velis y le presentó un documento con propuestas para reforzar los controles.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Aduanas"
-      ],
-      "countries": [
-        "Argentina"
-      ],
-      "tags": [],
-      "visual": "customs",
-      "impact": 2,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Aduana e importaciones Argentina",
-      "sources": [
-        {
-          "name": "El Cronista",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.cronista.com/economia-politica/la-uia-lleva-a-aduana-un-mapa-del-contrabando-que-medidas-reclama/",
-          "primary": true,
-          "author": ""
-        },
-        {
-          "name": "Prensa Mercosur",
-          "type": "También publicó esta noticia",
-          "url": "https://prensamercosur.org/2026/10/09/la-uia-lleva-a-aduana-un-mapa-del-contrabando-que-medidas-reclama/",
-          "alsoIn": true,
-          "title": "La UIA lleva a Aduana un mapa del contrabando: qué medidas reclama"
-        },
-        {
-          "name": "El Comercial",
-          "type": "También publicó esta noticia",
-          "url": "https://www.elcomercial.com.ar/57548-la-uia-lleva-a-aduana-un-mapa-del-contrabando-que-medidas-reclama",
-          "alsoIn": true,
-          "title": "La UIA lleva a Aduana un mapa del contrabando: qué medidas reclama"
-        },
-        {
-          "name": "El Ecosistema Startup",
-          "type": "También publicó esta noticia",
-          "url": "https://ecosistemastartup.com/uia-lleva-a-aduana-su-plan-contra-el-contrabando/",
-          "alsoIn": true,
-          "title": "UIA lleva a Aduana su plan contra el contrabando"
-        }
-      ],
-      "gnTried": "2026-10-10T09:42:31Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRmlsdnhkME5WMkZmSDFBREhDakd3eGxMZ0cwTUlaTERuY1pIallfZ09VYWZxREVwVDFRaGtIY21Yc19rOGs2S3FZaHFFRFc2emZCZF9PYUtvX2sxMjZaZTR6WTNTRW8wdXBHVDk5WXBfazZiajJEWGJOM2pYTEFqanBtbjNLX3laQjJjSXZIckFFZHZVVTN1Rk1IUi1uNXhUaUQ1cU1QdlhCZHNDVU9OczMyOWZXRnJ3UmlwQWJqcTZtZV9kZzhnMNIByAFBVV95cUxPRmlsdnhkME5WMkZmSDFBREhDakd3eGxMZ0cwTUlaTERuY1pIallfZ09VYWZxREVwVDFRaGtIY21Yc19rOGs2S3FZaHFFRFc2emZCZF9PYUtvX2sxMjZaZTR6WTNTRW8wdXBHVDk5WXBfazZiajJEWGJOM2pYTEFqanBtbjNLX3laQjJjSXZIckFFZHZVVTN1Rk1IUi1uNXhUaUQ1cU1QdlhCZHNDVU9OczMyOWZXRnJ3UmlwQWJqcTZtZV9kZzhnMA?oc=5",
-      "aliasUrls": [
-        "https://ecosistemastartup.com/uia-lleva-a-aduana-su-plan-contra-el-contrabando",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWmJVYkl6UW4yUzFsQUxXTUxESi1rX0doQW5rUUxxbGVzTUFPU3dIQ0tJRHNfRTkzQWI1VlNXaVc4MUZtRmJjY0plSzJxRDZlbFFad0trMmdtbm1jUVFXYVhaYkxyOUo5VVRQcG95Z0RzdFFYMWVKc1pOX1BxbV9PUVVqQTdFUQ",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcEdVZXZmT1FPLWlaeldncnFVMGNuaktpNzRmZk9QeVk1MzVYR2p1UV9hZ3NFRl9LcXNlUHIzQ2E5NWN4WHpCcHVpYzBPdEdqazIwRVdXbVZiUGdPMVJXSVhqNWcydkpPeGpaek9YaHhpMnZhSnZFRVItaEVKaUFEWGVycGVONXBmQktXaHRrbUYtZExFNEZUaUJZTkk4d21pU3M1NA",
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRk1KMFpnOEJidkh1RWRWalhIME9EU011dDNSR3BYT3RQSVZ4TGxwVG50dzlqcVBlYjc5d2w3bFR6aGpPNjdRWG9FczN2NXg5YjNVNnBQUXhqVXlJVWJjTmd6TXBxRVdHRGZuc0tXMXJURHNHT040dkQxYkVCWEZPOFJxTl9nUUV3bTg1UlNKSTYyZzlvT1FhaG13OWdiem5KanZXZzlqTQ",
-        "https://prensamercosur.org/2026/10/09/la-uia-lleva-a-aduana-un-mapa-del-contrabando-que-medidas-reclama",
-        "https://www.elcomercial.com.ar/57548-la-uia-lleva-a-aduana-un-mapa-del-contrabando-que-medidas-reclama"
-      ],
-      "mergedIds": [
-        "la-uia-lleva-a-aduana-un-mapa-del-contrabando-que-medidas-reclama",
-        "uia-lleva-a-aduana-su-plan-contra-el-contrabando"
-      ]
-    },
-    {
-      "id": "cayo-una-norma-de-la-ue-y-argentina-casi-cuadriplico-sus-exportaciones-de-biodie",
-      "datetime": "2026-10-08T16:34:24Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-08T17:42:57Z",
-      "title": "Cayó una norma de la UE y Argentina casi cuadriplicó sus exportaciones de biodiésel: esperan que los envíos superen las 300.000 toneladas en 2026",
-      "summary": "Una propuesta de la Comisión Europea vedaba la importación de productos derivados de la soja, pero fue rechazada por el Parlamento.A partir de esa decisión, los embarques hacia el bloque tuvieron un boom en solo tres meses.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Argentina",
-        "Importaciones",
-        "Exportaciones",
-        "Europa"
-      ],
-      "countries": [
-        "Argentina",
-        "Unión Europea"
-      ],
-      "tags": [
-        "Soja"
-      ],
-      "visual": "customs",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Exportaciones Argentina",
-      "sources": [
-        {
-          "name": "Clarín",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.clarin.com/rural/cayo-norma-ue-argentina-cuadriplico-exportaciones-biodiesel-esperan-envios-superen-300000-toneladas-2026_0_7ySwLNsDM3.html",
-          "primary": true,
-          "author": ""
-        },
-        {
-          "name": "Rosario Finanzas",
-          "type": "También publicó esta noticia",
-          "url": "https://rosariofinanzas.ar/noticias/exportaciones-de-biodiesel-argentino-a-la-ue-se-cuadruplicaron-tras-caida-de-norma-de-la-ue-esperan-superar-300-000-tone",
-          "alsoIn": true,
-          "title": "Exportaciones de biodiésel argentino a la UE se cuadruplicaron tras caída de norma de la UE; esperan superar 300.000 toneladas en 2026"
-        }
-      ],
-      "gnTried": "2026-10-08T17:42:57Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUkU2eGNINHlBUmNWaUtES2pyYnpyU1l5eGw5VXdyT0hfOHZ2SDgxNC1VY3E3clMxQWUyaWUyNURnTDljZUpVV2FyZElwdVFPVUZ0MUY1VFFCMm05bGxmbWhBTGpWUy1Ib1BHNW5JRVZ0bE5PR2N1VXRDV2p3NkxBZ2tFdlcwOXBCQ3hwUDZDUHVMNzY3Yk1jVmJGRTk5ODAwdFNaRW5JQkMyakdJODE3U3RNZlEzYUNucFI5dXhVNlV1OVRwbG9abGRKYTJLMjR6Y3dSWXZuYVBUZFd4UWdmR0R4ajRndw?oc=5",
-      "aliasUrls": [
-        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUURPemt1aGVnMlk4NlpPV3BNQXdKcHZVbjNxSFJwUnFEQmpOaGFoTmJsdjdMQmdnT0V1WkpBYmZBMVJWTHVvTVhiTUhEVDFZbDJSSXYzZTFMeEE0ZWpyZHRVZEVqYnZjUmRtNHE4QWlFb2xxbC1ZLXVmN0p1RFlTR0t5LUkzTHpZc2JqSm4zSHg5SFp5MW9rUkRreURQQzR0ZGEwd011UFIzaXdkcVlXV1o1cUxiaHJDT1plRkZFM0xjVFRjWjVIMDY0TXViMlBwVWhza2lOZmtCUGN2ZmFUa3paTktwVVVGMjBIbg",
-        "https://rosariofinanzas.ar/noticias/exportaciones-de-biodiesel-argentino-a-la-ue-se-cuadruplicaron-tras-caida-de-norma-de-la-ue-esperan-superar-300-000-tone"
-      ],
-      "mergedIds": [
-        "exportaciones-de-biodiesel-argentino-a-la-ue-se-cuadruplicaron-tras-caida-de-nor"
-      ]
-    },
-    {
-      "id": "alerta-mundial-en-ormuz-eeuu-denuncia-ataques-iranies-y-moviliza-a-las-navieras",
-      "datetime": "2026-10-08T16:01:09Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-08T17:42:57Z",
-      "title": "Alerta mundial en Ormuz: EEUU denuncia ataques iraníes y moviliza a las navieras",
-      "summary": "El Pentágono reúne a las principales compañías navieras internacionales para garantizar el tránsito de petroleros mientras crece la tensión con Teherán. El a...",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Transporte marítimo",
-        "Estados Unidos"
-      ],
-      "countries": [
-        "Estados Unidos",
-        "Irán"
-      ],
-      "tags": [
-        "Energía",
-        "Estados Unidos"
-      ],
-      "visual": "tanker",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Logística y fletes",
-      "sources": [
-        {
-          "name": "Negocios.com",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.negocios.com/articulo/geopolitica/alerta-mundial-ormuz-eeuu-denuncia-ataques-iranies-moviliza-navieras/20261008180109495381.html",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-08T17:42:57Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORWkyOEhaVWk3clRiZGVWUm1jdzJPUUM0S2F2RDJEQUhfdkZYUUREdXE1ZFVLeDVVUXI5RFhROFI1NUdxRmNLXzNSLU1XeEdZWnlrUjB6czJObGVMcnFzNWNhRl9fcFIyODJudkwwSWszRG8yWjhnaXFQS2xXLUhmbzRGOGlTSzZYZjRWUDlhNENOWXN1TDlPYmNocTBTcmdWdWhTUERwODlpd2d4SUpIN0NaYmp0VE9SVnlnWUlIem1vVzdUVmMyVFRRQjBtRXdQUE1nU1JLWdIB3AFBVV95cUxQUjNrVmFfNmt2b25CQnFob1kxT1JIOHAtd3VpTW9oT0ZwLVVRQ2J3UXFLdU0xMXMxTnVkWFQ5QXFzN2ZveTRkcmY4bHZ3QlhoN0RhVjNvaXNSV0RPWHcycThVcG5xaDlBM1V6RjJBc3NGYlVvRGZFX1c0ZmQ2RkNVZi1QZElmZXpmMGRfblpVQmZYX0xMNnZfVnU1ak1WakFpbmJoVDVMeTUyTXkzSTQ0MFNEWEpualQ3d3puVzF2V2lXQlhKdjdQbDVlSEdoeHQyUGJHNDE4OGZBa0Ja?oc=5"
-    },
-    {
-      "id": "argentina-gobierno-de-jujuy-afianza-vinculo-con-japon-en-torno-a-corredor-biocea",
-      "datetime": "2026-10-08T16:00:01Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-08T17:42:57Z",
-      "title": "Argentina: Gobierno de Jujuy afianza vínculo con Japón en torno a Corredor Bioceánico de Capricornio",
-      "summary": "El Gobierno de Jujuy a través de la Agencia Provincial del Corredor Bioceánico de Capricornio, participó…",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Argentina",
-        "Asia"
-      ],
-      "countries": [
-        "Argentina",
-        "Japón"
-      ],
-      "tags": [],
-      "visual": "globe",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "PortalPortuario",
-      "sources": [
-        {
-          "name": "PortalPortuario",
-          "type": "Medio especializado · Chile",
-          "url": "https://portalportuario.cl/argentina-gobierno-de-jujuy-afianza-vinculo-con-japon-en-torno-a-corredor-bioceanico-de-capricornio/",
-          "primary": true,
-          "author": "Periodista 4"
-        }
-      ]
-    },
-    {
-      "id": "argentina-realmente-libero-las-importaciones",
-      "datetime": "2026-10-08T15:51:28Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-08T17:42:57Z",
-      "title": "¿Argentina realmente liberó las importaciones?",
-      "summary": "",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Argentina",
-        "Importaciones"
-      ],
-      "countries": [
-        "Argentina"
-      ],
-      "tags": [],
-      "visual": "customs",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Aduana e importaciones Argentina",
-      "sources": [
-        {
-          "name": "Revista Noticias",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://noticias.perfil.com/noticias/espacio-no-editorial/argentina-realmente-libero-las-importaciones.phtml",
-          "primary": true,
-          "author": ""
-        },
-        {
-          "name": "flipr.news",
-          "type": "También publicó esta noticia",
-          "url": "https://flipr.com.ar/nacionales/opinion/revistanoticias/argentina-realmente-libero-las-importaciones/",
-          "alsoIn": true,
-          "title": "¿Argentina realmente liberó las importaciones?"
-        }
-      ],
-      "gnTried": "2026-10-08T17:42:57Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcE1HMkRReENtX0x6dHlZcFMySlhSdjZyZWg2aTRRWXVuenhoajdCSHVMSjhGbFhhT092SmFCOWFzTE1KRldKMFlxWktNTXA3MkFzeEQwTnpoRGN2Nk44YTBQblhtZ0JnN3FHNHM2dVZ0SU52Z0RDcnBfVjJtWEhGZTdxeVBEaFhsUFF5Sk1vUDhuQkRTNU9uRTl0THhxUHpMbWFBSmJGNm55Q2NT?oc=5",
-      "aliasUrls": [
-        "https://flipr.com.ar/nacionales/opinion/revistanoticias/argentina-realmente-libero-las-importaciones",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0w3QzFMbV8tYzJQaU5VZE9mSzZxdmVDTExyLTlZZGV5dDlqM3FOaE9aemZzQkZWYV9WWEpPN2stSkRxbTFrZHpNbHRLcXNudUpLZ0xCMDQzR1ZEeTFqUm53QzN6UUgtY3h5MElaQWdVTVN3Tno3bzF6eFkxRm9Kek9vb2o3bFN0cWtrYjVxaTZmdzNPNHBBTVkwMy1zVlRpRE5B"
-      ],
-      "mergedIds": [
-        "argentina-realmente-libero-las-importaciones-2"
-      ]
-    },
-    {
-      "id": "acuerdo-ue-mercosur-tambien-posiciona-a-paraguay-como-destino-para-nuevas-indust",
-      "datetime": "2026-10-08T15:30:41Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-08T17:42:57Z",
-      "title": "Acuerdo UE-Mercosur también posiciona a Paraguay como destino para nuevas industrias",
-      "summary": "La relocalización industrial podría convertirse en un nuevo motor para la economía paraguaya. De acuerdo con la estimación de la UIP, este proceso generaría USD...",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Tratados y acuerdos",
-        "Latinoamérica",
-        "Mercosur",
-        "Europa"
-      ],
-      "countries": [
-        "Paraguay",
-        "Unión Europea"
-      ],
-      "tags": [
-        "Mercosur",
-        "UE-Mercosur"
-      ],
-      "visual": "treaty",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Mercosur",
-      "sources": [
-        {
-          "name": "La Tribuna",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.latribuna.com.py/negocios/economia/2026/10/08/acuerdo-ue-mercosur-tambien-posiciona-a-paraguay-como-destino-para-nuevas-industrias/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-08T17:42:57Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSkREYUxMZzFsei1yZnJQS1FSTVNBa1BjUWd4QjBHNEpGbTF2QW5LSXlGemYtSWp6aTE2QlQyZC1zWVkteE9ITjFUXy10TnpMY1A4b19QM2JaRi1CYnoyOTI5ZlNMZVdGdk8zQmxSc1duRFV2Ukg4Z0wtN3UzWm9RUGJ4THpxSHZzT0FtNUJRX0poaHNxTjhnM2MxT0FrakVHWlVRZ0ZtZG04aGJ5ang3STFRMGJxbzhSWnZIUGZ2TzlRbWl0TzNTYWhIYm1uQ09TTW5HVm9kQzVVczg?oc=5"
-    },
-    {
-      "id": "subrei-transparenta-que-es-imposible-que-todos-los-productos-chilenos-retomen-su",
-      "datetime": "2026-10-08T15:30:05Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-08T17:42:57Z",
-      "title": "Subrei transparenta que es imposible que todos los productos chilenos retomen su arancel cero al ingresar a Estados Unidos",
-      "summary": "La subsecretaria de Relaciones Económicas Internacionales de Chile (Subrei), Paula Estévez, aseguró que no es…",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Aranceles",
-        "Latinoamérica",
-        "Estados Unidos"
-      ],
-      "countries": [
-        "Chile",
-        "Estados Unidos"
-      ],
-      "tags": [
-        "Aranceles",
-        "Estados Unidos"
-      ],
-      "visual": "customs",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "PortalPortuario",
-      "sources": [
-        {
-          "name": "PortalPortuario",
-          "type": "Medio especializado · Chile",
-          "url": "https://portalportuario.cl/subrei-transparenta-que-es-imposible-que-todos-los-productos-chilenos-retomen-su-arancel-cero-al-ingresar-a-estados-unidos/",
-          "primary": true,
-          "author": "Gabriel"
-        },
-        {
-          "name": "Universidad de Chile",
-          "type": "También publicó esta noticia",
-          "url": "https://radio.uchile.cl/2026/10/09/subrei-por-negociaciones-con-ee-uu-chile-no-recuperara-arancel-cero-para-todos-sus-productos/",
-          "alsoIn": true,
-          "title": "Subrei por negociaciones con EE.UU: Chile no recuperará arancel cero para todos sus productos"
-        }
-      ],
-      "aliasUrls": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVTIzR1ZPcTRaZFVyd0lyY2h4MG9yRU5HSmhrNGxEUnJEMGJ5Sm1CM2czXzIzNTlqZDg5MGUyNUpEX0JQbEZzTW4xOExTVXNfaGE3VDNnalpxYmhPWE1Sb3FsYUF2VnpxODJiZlU1ZE5nclYwVXdUdWxEdG53cFE1WmF4OWRUcUZfMXRobW05dlFUVFNPQmFBYktlU2w2UkNUbjJuT1E4WkZmX1lTMmZOSHd2WTNueFdzS25fSnRkSFZSakdacWZR",
-        "https://radio.uchile.cl/2026/10/09/subrei-por-negociaciones-con-ee-uu-chile-no-recuperara-arancel-cero-para-todos-sus-productos"
-      ],
-      "mergedIds": [
-        "subrei-por-negociaciones-con-ee-uu-chile-no-recuperara-arancel-cero-para-todos-s"
-      ]
-    },
-    {
-      "id": "las-navieras-asumen-el-riesgo-de-volver-al-canal-de-suez-para-ser-mas-competitiv",
-      "datetime": "2026-10-08T15:11:00Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-08T17:42:57Z",
-      "title": "Las navieras asumen el riesgo de volver al Canal de Suez para ser más competitivas",
-      "summary": "",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Transporte marítimo"
-      ],
-      "countries": [
-        "Egipto"
-      ],
-      "tags": [],
-      "visual": "ship",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Logística y fletes",
-      "sources": [
-        {
-          "name": "El Canal Marítimo y Logístico",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.diarioelcanal.com/las-navieras-asumen-el-riesgo-de-volver-al-canal-de-suez-para-ser-mas-competitivas/",
-          "primary": true,
-          "author": ""
-        },
-        {
-          "name": "Asociación de Cargadores de España",
-          "type": "También publicó esta noticia",
-          "url": "https://www.ace-cargadores.com/2026/10/09/las-navieras-asumen-el-riesgo-de-volver-al-canal-de-suez-para-ser-mas-competitivas/",
-          "alsoIn": true,
-          "title": "Las navieras asumen el riesgo de volver al Canal de Suez para ser más competitivas"
-        }
-      ],
-      "gnTried": "2026-10-08T17:42:57Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ0ZzUDhPcnJ2a0hqRjBRa2xQUzRfTFlGeWJ4aWp3LTBnbTBGTXducEdybzhPUks0ZHZQZlk2VDZyMGRobDFFcVFDRlZtZEhLajJYbzUxX2UzRVF4eU1lNWFhTFhxWXdENkVLTld1eUxnV3YxNU5LbUZRMElVTHJHam5iV0gxYnBrdVlwbDJTQ1h2RlNhSVo1YmpybGcwMkRvMW9BOVdWeGlHdzJraDB4NjlwZw?oc=5",
-      "aliasUrls": [
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVNValZDYkk2c0RULU45Y2F3ZTl1QnBhV2JrUjZsNENyeUt5RWp0LVFNZ1N3QVZ1a0JUOG80N2tBWVRxSmo2UHZucGREZVY3Ml96UUsyUVlXUFl5enpPS0g4cXp0NkotSWtzdkhSekVXeEZBbXhaSnE1Y21qZ0NQUjJEWVhDbmNWN1ZvVjQ2ZmoxcUdIWW1TZVU5bS1kZERFcWVMTC1GR3l4X01HSEZ2YzIzZVc5OWVLUkNmNmoxS1pkUzQ",
-        "https://www.ace-cargadores.com/2026/10/09/las-navieras-asumen-el-riesgo-de-volver-al-canal-de-suez-para-ser-mas-competitivas"
-      ],
-      "mergedIds": [
-        "las-navieras-asumen-el-riesgo-de-volver-al-canal-de-suez-para-ser-mas-compet-2"
-      ]
-    },
-    {
-      "id": "swan-hellenic-entre-las-cinco-mejores-navieras-de-expedicion",
-      "datetime": "2026-10-08T15:05:37Z",
-      "date": "2026-10-08",
-      "firstSeen": "2026-10-08T17:42:57Z",
-      "title": "Swan Hellenic entre las cinco mejores navieras de expedición",
-      "summary": "Swan Hellenic nombrada una de las cinco mejores navieras de expedición del mundo en los Readers' Choice Awards 2026 de Condé Nast Traveller.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Transporte marítimo"
-      ],
-      "countries": [
-        "Global"
-      ],
-      "tags": [],
-      "visual": "ship",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Logística y fletes",
-      "sources": [
-        {
-          "name": "Noticias de Cruceros",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://noticiasdecruceros.com/2026/10/08/swan-hellenic-entre-las-cinco-mejores-navieras-de-expedicion/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-08T17:42:57Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXE0ajlPNkF0MS1xT2FFMG1BaXU3Q3hPckZXdUZabGxRRVlHT3pmQVhMWVZqMnItRmY4NkFTNDNJUnRCcXFtd3NkMk40WGIxZFRJNFl1OTFIVHl1TFpEM2hFZU94LTVnTUk5OUx6Qi15TElhTk9KLWs2VldsWlVicE9oQzJneS11TUM0SU9xN1RtcmN0VVdWbUNPNVdnQ1l2NXd1ekVR?oc=5"
-    },
-    {
       "id": "ethiopian-airlines-autorizada-carga-aerea-argentina-disposicion-26-2026",
       "date": "2026-10-08",
       "datetime": "2026-10-08T08:27:00-03:00",
@@ -171270,263 +171463,16 @@
         }
       },
       "updated": "2026-10-21T12:00:00-03:00"
-    },
-    {
-      "id": "gas-vaca-muerta-brasil-olacde-co2-bolivia-4-millones-m3-san-pablo-9-7-dolares-mmbtu",
-      "date": "2026-11-30",
-      "kind": "analisis",
-      "story": "energia-mineria",
-      "title": "Gas de Vaca Muerta a Brasil: el CO2 limita el tránsito por Bolivia a 4 millones de m³ diarios y el costo en San Pablo ronda USD 9,7 por MMBTU",
-      "summary": "En un encuentro de OLACDE en Montevideo, Bolivia advirtió que la calidad del gas argentino impide pasar de unos 4 millones de m³ diarios hacia Brasil, aunque el sistema admite hasta 14. El estudio del organismo calcula que el gas neuquino llega a San Pablo a USD 9,7 por MMBTU y que podría bajar a USD 6,7.",
-      "body": [
-        "La exportación de gas de Vaca Muerta a Brasil a través de Bolivia choca con dos frenos concretos: la calidad del gas y el costo de transportarlo. Así quedó planteado en un encuentro sectorial organizado por la Organización Latinoamericana y Caribeña de Energía (OLACDE) en la sede de CAF en Montevideo, del que informaron EconoJournal el 25 de noviembre y Runrún Energético el 26. Según esos relatos, Bolivia tiene capacidad para mover hasta 14 millones de metros cúbicos diarios (MMm³/d) de gas argentino en tránsito hacia Brasil, pero hoy solo puede tomar alrededor de 4 MMm³/d.",
-        "La reunión se hizo bajo la regla de Chatham House, por lo que las intervenciones se publicaron sin el nombre de quienes hablaron. Fue la previa del cierre del proyecto de integración gasífera regional que lleva adelante OLACDE, cuyo estudio aportó las cifras de costos y escenarios que se discutieron.",
-        "## El cuello de botella del dióxido de carbono",
-        "De acuerdo con EconoJournal, un representante boliviano explicó que el límite de unos 4 MMm³/d responde a un problema de calidad: el contenido de dióxido de carbono (CO2) del gas argentino supera la especificación que exige Brasil. Para cumplirla, la estatal YPFB tiene que mezclar el gas argentino con gas boliviano y así bajar la proporción de CO2. El volumen que puede entrar depende, entonces, de cuánto gas propio tenga Bolivia para diluirlo, y no de la capacidad física de los ductos.",
-        "El medio señala que la salida de fondo sería instalar del lado argentino plantas de endulzamiento con aminas, que retiran el CO2 antes de exportar, y el representante boliviano pidió armonizar los parámetros de calidad entre los países. Infobae, en una nota del 15 de noviembre, agrega el contexto: Bolivia produce hoy unos 30 MMm³/d, menos de la mitad de los 65 MMm³/d que llegó a inyectar en su mejor momento, lo que, según ese medio, deja un vacío en el mercado brasileño que antes abastecía.",
-        "## Los números del costo",
-        "El estudio de OLACDE, citado por EconoJournal, calcula que el gas neuquino que llega a San Pablo pasando por Bolivia cuesta USD 9,7 por millón de BTU (MMBTU), y que con las reducciones de costos que identificó el organismo podría bajar a USD 6,7. Una parte de esa baja estaría en el origen: el precio en el punto de ingreso al sistema de transporte, hoy de USD 3 por MMBTU, podría caer a USD 2,25 con la eliminación de los derechos de exportación y mejoras de eficiencia.",
-        "Otra parte está en el tránsito. El estudio ubica en 90 centavos de dólar el nivel competitivo de la tarifa de transporte por Bolivia, mientras que la tarifa de YPFB para este verano sería de USD 1,30 por MMBTU. Con el marco actual, según el mismo análisis, en San Pablo el gas argentino queda por detrás del gas de los yacimientos marinos del Presal brasileño; la ventaja es holgada en Chile central, Biobío, Uruguay y Paraguay, y más ajustada en Antofagasta y en el sur de Brasil.",
-        "Del lado brasileño también hay deberes pendientes. EconoJournal indica que Brasil avanza hacia la integración de las tarifas de sus tres sistemas de transporte (NTS, TBG y TAG), y que una de las alternativas en discusión es eliminar los cargos en los puntos de intercambio entre ellos, aunque todavía no está definido cómo ni cuándo.",
-        "## Qué se exporta hoy y por dónde",
-        "Según EconoJournal, operadoras de Vaca Muerta ya firmaron contratos de suministro estival en formato interrumpible con clientes de Brasil, que se abastecen a través de Bolivia por el gasoducto Madrejones, mientras del lado argentino se trabaja para restablecer las exportaciones por el gasoducto Juana Azurduy, de capacidad nominal mucho mayor. Un productor dijo en el encuentro que hoy no es posible estructurar un contrato de largo plazo para esa demanda.",
-        "Infobae detalla quiénes venden: TotalEnergies, con envíos desde abril de 2025 y en condición firme desde octubre de ese año; Tecpetrol, en formato interrumpible; Pluspetrol, y Pampa Energía, con contratos por hasta 2 MMm³/d. Del lado comprador, el regulador brasileño autorizó a Eneva a importar hasta 3 MMm³/d desde la Argentina y Bolivia por dos años. En Neuquén, la estatal Gas y Petróleo del Neuquén firmó un memorando con Pré-Sal Petróleo para analizar alternativas de cooperación, y el consorcio brasileño GásBra propone un gasoducto propio de 1.630 kilómetros entre Tratayén y Uruguaiana, sin pasar por Bolivia, con un costo estimado de más de USD 1.000 millones.",
-        "## Los escenarios y la obra clave",
-        "La simulación de OLACDE proyecta que las exportaciones argentinas por gasoducto, que fueron de 8,9 MMm³/d en 2025 hacia todos los destinos, podrían ubicarse entre 36 y 62 MMm³/d, y que los intercambios regionales de gas podrían escalar a unos 60 MMm³/d con más demanda y cambios regulatorios. Por su parte, Infobae cita una estimación de TGN de entre 45 y 50 MMm³/d de potencial exportable a Brasil. Son escenarios de alcance distinto y no deben sumarse.",
-        "Para llegar a esas escalas, las fuentes coinciden en que la pieza central es el gasoducto Manuel Belgrano de TGN, que llevaría gas de la cuenca neuquina hacia el Litoral y el norte. Según Infobae, uniría Tratayén con La Carlota (Córdoba) en 753 kilómetros, con una inversión de USD 1.500 millones que llega a USD 2.200 millones con obras complementarias, una capacidad inicial de 13 MMm³/d y una puesta en marcha prevista para abril de 2029."
-      ],
-      "keyData": [
-        [
-          "Gas argentino que hoy puede transitar por Bolivia hacia Brasil",
-          "≈4 MMm³/d (capacidad: hasta 14 MMm³/d)"
-        ],
-        [
-          "Costo del gas neuquino en San Pablo vía Bolivia",
-          "USD 9,7/MMBTU (podría bajar a USD 6,7, según OLACDE)"
-        ],
-        [
-          "Precio en el ingreso al sistema de transporte",
-          "USD 3/MMBTU (podría bajar a USD 2,25)"
-        ],
-        [
-          "Tarifa de YPFB por el tránsito este verano",
-          "USD 1,30/MMBTU (nivel competitivo según OLACDE: USD 0,90)"
-        ],
-        [
-          "Exportaciones argentinas por gasoducto en 2025",
-          "8,9 MMm³/d; escenario OLACDE: 36 a 62 MMm³/d"
-        ],
-        [
-          "Gasoducto Manuel Belgrano (TGN)",
-          "753 km, USD 1.500 M, 13 MMm³/d iniciales, previsto para abril de 2029"
-        ]
-      ],
-      "topics": [
-        "Argentina",
-        "Latinoamérica",
-        "Exportaciones",
-        "Mercosur"
-      ],
-      "countries": [
-        "Argentina",
-        "Brasil",
-        "Bolivia",
-        "Chile",
-        "Uruguay",
-        "Paraguay"
-      ],
-      "tags": [
-        "Vaca Muerta",
-        "Gas natural",
-        "Integración energética",
-        "Gasoductos",
-        "YPFB",
-        "OLACDE",
-        "TGN"
-      ],
-      "visual": "energy",
-      "impact": 2,
-      "affectsArgentina": true,
-      "argentinaNote": "El gas de Vaca Muerta que se vende a Brasil por Bolivia no puede pasar de unos 4 millones de m³ diarios por su contenido de CO2, y en San Pablo llega a un costo de USD 9,7 por MMBTU, según lo expuesto en un encuentro de OLACDE.",
-      "argentinaImpact": {
-        "change": "Los límites de calidad y de tarifas en el tránsito por Bolivia acotan las exportaciones de gas a Brasil; las soluciones discutidas incluyen plantas de tratamiento en la Argentina, menores tarifas y el gasoducto Manuel Belgrano.",
-        "who": "Productoras de gas de Vaca Muerta, transportistas como TGN, comercializadoras que venden a Brasil y proveedores de obras de infraestructura gasífera.",
-        "sectors": [
-          "Gas natural",
-          "Transporte de gas",
-          "Energía"
-        ],
-        "flows": {
-          "importaciones": false,
-          "exportaciones": true,
-          "logistica": true,
-          "aranceles": false
-        }
-      },
-      "explainer": {
-        "what": "En un encuentro de OLACDE en Montevideo se expuso que el gas argentino que va a Brasil por Bolivia no puede superar unos 4 millones de m³ diarios por su contenido de CO2, aunque la red admite hasta 14.",
-        "why": "La calidad del gas y las tarifas de tránsito encarecen el gas de Vaca Muerta en San Pablo, donde cuesta USD 9,7 por MMBTU según el estudio de OLACDE, que identificó recortes para bajarlo a USD 6,7.",
-        "who": "Productoras de Vaca Muerta, transportistas de gas, compradores industriales y distribuidoras de Brasil, y la estatal boliviana YPFB.",
-        "products": [
-          "Gas natural"
-        ],
-        "next": "Según Infobae, el gasoducto Manuel Belgrano de TGN, clave para llevar más gas neuquino hacia el norte, tiene prevista su puesta en marcha para abril de 2029.",
-        "nextSource": {
-          "name": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/11/15/de-la-patagonia-a-san-pablo-empieza-a-tomar-forma-el-proyecto-de-exportar-gas-de-vaca-muerta-a-brasil/"
-        }
-      },
-      "deadlines": [
-        {
-          "date": "2029-04",
-          "label": "TGN: puesta en marcha prevista del gasoducto Manuel Belgrano (Tratayén–La Carlota), con 13 millones de m³ diarios iniciales",
-          "url": "https://www.infobae.com/economia/2026/11/15/de-la-patagonia-a-san-pablo-empieza-a-tomar-forma-el-proyecto-de-exportar-gas-de-vaca-muerta-a-brasil/"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EconoJournal",
-          "type": "Medio especializado · Argentina",
-          "url": "https://econojournal.com.ar/oilgas/obstaculos-para-ampliar-las-exportaciones-de-vaca-muerta-a-brasil/",
-          "primary": true
-        },
-        {
-          "name": "Runrún Energético",
-          "type": "Medio especializado · Argentina",
-          "url": "https://runrunenergetico.com/brasil-quiere-mas-gas-de-vaca-muerta-pero-la-calidad-y-el-transporte-siguen-siendo-un-freno/"
-        },
-        {
-          "name": "Infobae (15 de noviembre de 2026)",
-          "type": "Medio de comunicación",
-          "url": "https://www.infobae.com/economia/2026/11/15/de-la-patagonia-a-san-pablo-empieza-a-tomar-forma-el-proyecto-de-exportar-gas-de-vaca-muerta-a-brasil/"
-        },
-        {
-          "name": "Minuto Neuquén",
-          "type": "Medio regional",
-          "url": "https://www.minutoneuquen.com/energia/2026/11/29/vaca-muerta-quiere-ampliar-sus-exportaciones-a-brasil-414611.html"
-        }
-      ],
-      "absorbs": [
-        "vaca-muerta-quiere-ampliar-sus-exportaciones-a-brasil-pero-hay-dos-obstaculos-qu"
-      ]
-    },
-    {
-      "id": "eeuu-deficit-bienes-octubre-2026-149478-millones-importaciones-365297-bienes-capital-80-por-ciento",
-      "date": "2026-11-30",
-      "kind": "datos",
-      "story": "aranceles-eeuu",
-      "title": "El déficit de bienes de EE.UU. subió 10,7% en octubre, a USD 149.478 millones, con importaciones de bienes de capital 80% arriba de un año atrás",
-      "summary": "Según el avance de la Oficina del Censo, las importaciones crecieron 6,1% en el mes y 42,4% interanual, a USD 365.297 millones, mientras las exportaciones subieron 3,2%, a USD 215.819 millones. El saldo negativo más que duplicó el de octubre de 2025.",
-      "body": [
-        "El déficit del comercio de bienes de Estados Unidos llegó en octubre a USD 149.478 millones, 10,7% más que los USD 135.081 millones de septiembre, según el informe de indicadores económicos adelantados que la Oficina del Censo publicó el viernes 27 de noviembre. Frente a octubre de 2025, cuando había sido de USD 61.441 millones, el saldo negativo creció 143%. Las cifras están ajustadas por estacionalidad y son preliminares.",
-        "La ampliación se explica por las compras al exterior: las importaciones de bienes sumaron USD 365.297 millones, con alzas de 6,1% respecto de septiembre y de 42,4% interanual. Las exportaciones también crecieron, a USD 215.819 millones (3,2% mensual y 10,6% interanual), pero en dólares aumentaron unos USD 6.700 millones en el mes, contra unos USD 21.100 millones de las importaciones.",
-        "## Qué empujó las importaciones",
-        "El rubro que más pesó fue el de bienes de capital: sus importaciones llegaron a USD 171.405 millones, 8,5% más que en septiembre y 80% por encima de octubre de 2025, cuando habían sido de USD 95.227 millones. Ese solo capítulo explica casi la mitad del total importado. El informe adelantado no detalla productos ni da razones; The Company Chronicle recordó que la categoría incluye computadoras, accesorios y semiconductores, y que el informe completo de septiembre había señalado a las computadoras como el principal impulsor de ese mes.",
-        "Los suministros industriales, que incluyen el petróleo, sumaron USD 62.717 millones (6% mensual y 33,5% interanual). Los bienes de consumo llegaron a USD 61.427 millones (2,6% y 16,6%), los automotores y sus partes a USD 35.706 millones (4,1% y 8,4%) y los alimentos, forrajes y bebidas a USD 18.597 millones, con subas de 2,5% en el mes y de 13,1% frente a un año atrás.",
-        "## Las exportaciones, por rubro",
-        "Del lado exportador, los bienes de capital también lideraron la suba: USD 75.767 millones, 3,4% más que en septiembre y 29,2% más que en octubre de 2025. Los suministros industriales sumaron USD 80.481 millones (4,9% mensual) y los automotores USD 12.585 millones (5,7% mensual, aunque 5% por debajo de un año antes). En cambio, las exportaciones de alimentos, forrajes y bebidas, el rubro donde Estados Unidos compite con la Argentina y Brasil en granos y carnes, bajaron 7,9% en el mes, a USD 14.744 millones, aunque quedaron 9,1% por encima de octubre de 2025.",
-        "## Inventarios y contexto",
-        "El mismo informe estimó los inventarios mayoristas en USD 1,02 billones, 0,9% más que en septiembre y 8,5% más que un año antes, y los minoristas en USD 893.187 millones, con alzas de 0,8% mensual y 5,1% interanual. Son datos de cobertura casi completa: la Oficina del Censo aclara que las cifras definitivas de octubre saldrán en el informe completo de comercio de bienes y servicios (FT-900).",
-        "El dato llega en medio de una nueva ronda de presión arancelaria. Como recordó la agencia ANI, el 25 de noviembre la Oficina del Representante Comercial (USTR) propuso aranceles bajo la Sección 301 tras investigar a 14 economías por sobrecapacidad, tema que Comexplora siguió en el hilo sobre la política arancelaria de EE.UU. En agosto, según el informe completo de ese mes, el déficit total de bienes y servicios había sido de USD 105.600 millones. El próximo informe adelantado, con el dato de noviembre, está previsto para el 28 de diciembre de 2026."
-      ],
-      "keyData": [
-        [
-          "Déficit de bienes de octubre",
-          "USD 149.478 M (+10,7% mensual)"
-        ],
-        [
-          "Déficit de bienes de octubre de 2025",
-          "USD 61.441 M (+143% interanual)"
-        ],
-        [
-          "Importaciones de bienes",
-          "USD 365.297 M (+6,1% mensual, +42,4% interanual)"
-        ],
-        [
-          "Exportaciones de bienes",
-          "USD 215.819 M (+3,2% mensual, +10,6% interanual)"
-        ],
-        [
-          "Importaciones de bienes de capital",
-          "USD 171.405 M (+80% interanual)"
-        ],
-        [
-          "Exportaciones de alimentos, forrajes y bebidas",
-          "USD 14.744 M (−7,9% mensual)"
-        ]
-      ],
-      "topics": [
-        "Estados Unidos",
-        "Importaciones",
-        "Exportaciones",
-        "Economía internacional"
-      ],
-      "countries": [
-        "Estados Unidos"
-      ],
-      "tags": [
-        "Balanza comercial",
-        "Census Bureau",
-        "Bienes de capital"
-      ],
-      "visual": "chart",
-      "impact": 1,
-      "affectsArgentina": false,
-      "explainer": {
-        "what": "El déficit comercial de bienes de Estados Unidos subió 10,7% en octubre y llegó a USD 149.478 millones, según el avance de la Oficina del Censo.",
-        "why": "Las importaciones crecieron 42,4% interanual, a USD 365.297 millones, empujadas por los bienes de capital, que subieron 80%, en plena discusión de nuevos aranceles de la Sección 301.",
-        "who": "Exportadores que venden a Estados Unidos, proveedores de equipos y componentes, y competidores de EE.UU. en alimentos y granos.",
-        "products": [
-          "Bienes de capital",
-          "Suministros industriales y petróleo",
-          "Bienes de consumo",
-          "Automotores",
-          "Alimentos, forrajes y bebidas"
-        ],
-        "next": "La Oficina del Censo publicará el 28 de diciembre de 2026 el informe adelantado con el dato de noviembre.",
-        "nextSource": {
-          "name": "Oficina del Censo de EE.UU.",
-          "url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf"
-        }
-      },
-      "deadlines": [
-        {
-          "date": "2026-12-28",
-          "label": "EE.UU.: la Oficina del Censo publica el avance de la balanza de bienes de noviembre",
-          "url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Oficina del Censo de EE.UU. (Advance Economic Indicators Report, octubre 2026)",
-          "type": "Organismo oficial · Estados Unidos",
-          "url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf",
-          "primary": true
-        },
-        {
-          "name": "Times of Oman (ANI)",
-          "type": "Agencia de noticias",
-          "url": "https://timesofoman.com/article/179671-us-goods-trade-deficit-widens-107-to-1495-billion-in-october-as-imports-surge"
-        },
-        {
-          "name": "The Company Chronicle",
-          "type": "Medio especializado",
-          "url": "https://thecompanychronicle.com/story/goods-trade-deficit-october-2026-149-5-billion-capital-goods-imports-november-27-2026"
-        }
-      ],
-      "absorbs": [
-        "el-deficit-comercial-de-estados-unidos-por-bienes-crece-un-10-7-en-octubre-tras"
-      ]
     }
   ],
   "ingestion": {
-    "ranAt": "2026-11-30T01:20:25Z",
+    "ranAt": "2026-11-30T13:39:17Z",
     "sources": [
       {
         "source": "OMC · Organización Mundial del Comercio",
         "url": "https://www.wto.org/library/rss/latest_news_s.xml",
         "ok": true,
-        "items": 10,
+        "items": 9,
         "added": 0,
         "updated": 0,
         "skipped": 1
@@ -171538,70 +171484,67 @@
         "items": 12,
         "added": 0,
         "updated": 0,
-        "skipped": 3
+        "skipped": 4
       },
       {
         "source": "PortalPortuario",
         "url": "https://portalportuario.cl/feed/",
         "ok": true,
         "items": 15,
-        "added": 6,
+        "added": 4,
         "updated": 0,
-        "skipped": 5
+        "skipped": 6
       },
       {
         "source": "Google Noticias · Comercio exterior Argentina",
         "url": "https://news.google.com/rss/search?q=%22comercio+exterior%22+Argentina+when:2d&hl=es-419&gl=AR&ceid=AR:es-419",
         "ok": true,
-        "items": 52,
-        "added": 4,
+        "items": 23,
+        "added": 2,
         "updated": 0,
-        "skipped": 41
+        "skipped": 16
       },
       {
         "source": "Google Noticias · Aduana e importaciones Argentina",
         "url": "https://news.google.com/rss/search?q=(aduana+OR+importaciones+OR+ARCA)+Argentina+when:2d&hl=es-419&gl=AR&ceid=AR:es-419",
         "ok": true,
-        "items": 31,
-        "added": 3,
+        "items": 63,
+        "added": 4,
         "updated": 0,
-        "skipped": 18
+        "skipped": 50
       },
       {
         "source": "Google Noticias · Exportaciones Argentina",
         "url": "https://news.google.com/rss/search?q=exportaciones+Argentina+when:2d&hl=es-419&gl=AR&ceid=AR:es-419",
-        "ok": true,
-        "items": 50,
-        "added": 4,
-        "updated": 0,
-        "skipped": 33
+        "ok": false,
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "source": "Google Noticias · Mercosur",
         "url": "https://news.google.com/rss/search?q=Mercosur+(acuerdo+OR+comercio+OR+arancel)+when:2d&hl=es-419&gl=AR&ceid=AR:es-419",
         "ok": true,
-        "items": 54,
+        "items": 49,
         "added": 4,
         "updated": 0,
-        "skipped": 42
+        "skipped": 38
       },
       {
         "source": "Google Noticias · Aranceles y comercio internacional",
         "url": "https://news.google.com/rss/search?q=(aranceles+OR+%22guerra+comercial%22+OR+%22acuerdo+comercial%22)+when:1d&hl=es-419&gl=AR&ceid=AR:es-419",
         "ok": true,
-        "items": 34,
+        "items": 54,
         "added": 4,
         "updated": 0,
-        "skipped": 23
+        "skipped": 44
       },
       {
         "source": "Google Noticias · Logística y fletes",
         "url": "https://news.google.com/rss/search?q=(fletes+OR+navieras+OR+%22transporte+mar%C3%ADtimo%22+OR+%22carga+a%C3%A9rea%22+OR+portacontenedores)+when:2d&hl=es-419&gl=AR&ceid=AR:es-419",
         "ok": true,
-        "items": 37,
+        "items": 55,
         "added": 4,
         "updated": 0,
-        "skipped": 20
+        "skipped": 41
       }
     ],
     "curatedDuplicates": [
@@ -171609,6 +171552,11 @@
         "title": "Las medidas de facilitación del comercio contribuyen a contrarrestar el aumento de las nuevas restricciones comerciales…",
         "url": "https://www.wto.org/spanish/news_s/news26_s/tmg20_23nov26_559_s.htm",
         "curated": "omc-g20-restricciones-importacion-4-5-billones-29-6-por-ciento-primer-semestre-2026"
+      },
+      {
+        "title": "Argentina, tercer país del MERCOSUR en aprobar el acuerdo de libre comercio con la EFTA",
+        "url": "https://aduananews.com/argentina-tercer-pais-del-mercosur-en-aprobar-el-acuerdo-de-libre-comercio-con-la-efta/?utm_source=rss&utm_medium=rss&utm_campaign=argentina-tercer-pais-del-mercosur-en-aprobar-el-acuerdo-de-libre-comercio-con-la-efta",
+        "curated": "diputados-sancion-ley-acuerdo-mercosur-aelc-efta-215-votos-protocolo-servicios"
       },
       {
         "title": "Nueva Terminal de Courier en Ezeiza amplía la capacidad operativa de cargas",
@@ -171621,77 +171569,89 @@
         "curated": "indec-ica-octubre-2026-exportaciones-record-10061-superavit-3394"
       },
       {
-        "title": "Exportaciones a Europa: la Rural impulsa múltiples plataformas y el IPCVA ratifica la libertad de elección del productor",
-        "url": "https://www.lv16.com.ar/sg/nota-222010/exportaciones-a-europa-la-rural-impulsa-multiples-plataformas-y-el-ipcva-ratifica-la-libertad-de-eleccion-del-productor",
-        "curated": "eudr-un-mes-argentina-riesgo-estandar-sra-visec-plataformas-cueros-fuera-del-alcance"
-      },
-      {
-        "title": "Argentina logró la mayor exportación de carne vacuna desde 2019",
-        "url": "https://www.elobservador.com/argentina/economia/argentina-logro-la-mayor-exportacion-carne-vacuna-2019-n6065534",
+        "title": "China volvió a empujar la carne argentina: En octubre las exportaciones rozaron las 95.000 toneladas y ya se utilizó el…",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNjZVRkdQZTFzX1pfM0gwUW1fbDlBdUdFcFo2bHRJcHozWGkzOWJRSTJpckZoYTFMSnZjTFBrMWZuM3lvN2ItNlFzcWZkbUUzZnBNYU96eUVqT1hxbzUzNEZVRm9RSW9QRklaUE1ubFBadU1MbC0zRG1tanlHOXZ3T1J4bTBJUW9FRUtLVVE2NTZEQjdnVjl4SWg2Y1JnbDAxR0hhRG1hSUVEN0NuZzlMcjhCeUVHMUJjQVk2YjQ5REZjMmhscnZfRHNFZk5tNHhYalVBWXhwUXhadS02TzVQZUJtRk10QVRRX1hBWmFSOTRLVWQzVjEyRzFB?oc=5",
         "curated": "carne-vacuna-exportaciones-enero-octubre-2026-4316-millones-record-cuota-china-80-por-ciento"
       },
       {
-        "title": "EE.UU. propone aranceles a China y otros 13 socios comerciales",
-        "url": "https://laverdad.com.mx/2026/11/ee-uu-propone-aranceles-a-china-y-otros-13-socios-comerciales/",
-        "curated": "ustr-seccion-301-sobrecapacidad-14-economias-aranceles-propuestos-vietnam-35-china-20-ue-15"
+        "title": "Las exportaciones agroindustriales marcaron un récord histórico en octubre: alcanzaron los US$ 5.717 millones",
+        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxORE1jMUE0ZTBmaGJ1OTZxRVNFLVdmbFZlZWd0SlRXcUNvVzZWTjhtQ3pkd3g3clBoUGlkS0VkUFYxVkF5TTFfTzZvdTcwWFozQWRmTHl3UW9OM1BNZkpsY3hXckF3bGJMZFQtRi1ldkF5c2F1QWNLbmZncjZPcnlnUGdZNm9YeTVQWGdSd0o5dGpvcFBCWnVaVU1Vb1hOV2NmbWFMU1lJM09qTjVRM3lXLU5teXYxTHVHVzlseno4ODRRUnhja1JFQ2xLeFg3VU5FOXlmdFNYNXRvV0s2dnJrYUVsNHlFSlk5cU5nMmIxRmRURlllR1cxYlNJb09uc0lzQWFGc3lMNFMxZWUxNTBFM3QzUXI4bnd5dE1femE5RlNEVG1KaXRsNDBJMGIwdFUyQ0NTZmczQjhQSENCd3lGY2JzVXNxd2ZaQ0RhMzJQdw?oc=5",
+        "curated": "exportaciones-agroindustriales-octubre-2026-record-5717-millones-21-complejos-sagyp"
       },
       {
-        "title": "Brasil habilitará mañana lunes una nueva aduana en el puente Tancredo Neves",
-        "url": "https://delatribunatv.com/politica/sociedad/brasil-habilitara-manana-lunes-una-nueva-aduana-en-el-puente-tancredo-neves/",
-        "curated": "brasil-nueva-aduana-puente-tancredo-neves-foz-do-iguacu-puerto-iguazu-30-noviembre-perimetral-leste"
+        "title": "Argentina, tercer país del MERCOSUR en aprobar el acuerdo de libre comercio con la EFTA",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQktjd01qLXQtQzU0M09fQVktQlRpZlpHQmwyb1JIbVNGYzNnblVLOEdTRTVXb0ZMZm1uWk4ybWNsMEtTUnVaT3lCYWlYMWt5aTZBcFlpNWJ2N0toUjFUWVo3YzFrb2NUWG41UEZ3R2k2dFhaTDJIQnI5clhIcUNMQk1hT1lZNXZ1U05HTU5QeG10U05vU2htUkJ0WDdKak1DMGF3a216alZsZGhiOW9n?oc=5",
+        "curated": "diputados-sancion-ley-acuerdo-mercosur-aelc-efta-215-votos-protocolo-servicios"
       },
       {
-        "title": "Foz do Iguaçu: el lunes 30 empieza a operar la nueva Aduana del puente con la Argentina",
-        "url": "https://infogoya.com/foz-do-iguacu-el-lunes-30-empieza-a-operar-la-nueva-aduana-del-puente-con-la-argentina/",
-        "curated": "brasil-nueva-aduana-puente-tancredo-neves-foz-do-iguacu-puerto-iguazu-30-noviembre-perimetral-leste"
+        "title": "Argentina, tercer país del MERCOSUR en aprobar el acuerdo de libre comercio con la EFTA",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQktjd01qLXQtQzU0M09fQVktQlRpZlpHQmwyb1JIbVNGYzNnblVLOEdTRTVXb0ZMZm1uWk4ybWNsMEtTUnVaT3lCYWlYMWt5aTZBcFlpNWJ2N0toUjFUWVo3YzFrb2NUWG41UEZ3R2k2dFhaTDJIQnI5clhIcUNMQk1hT1lZNXZ1U05HTU5QeG10U05vU2htUkJ0WDdKak1DMGF3a216alZsZGhiOW9n?oc=5",
+        "curated": "diputados-sancion-ley-acuerdo-mercosur-aelc-efta-215-votos-protocolo-servicios"
       },
       {
-        "title": "Nueva aduana brasileña entre Foz do Iguaçu y Puerto Iguazú comienza a operar el lunes",
-        "url": "https://radiocataratas.com/2026/11/27/nueva-aduana-brasilena-entre-foz-do-iguacu-y-puerto-iguazu-comienza-a-operar-el-lunes/",
-        "curated": "brasil-nueva-aduana-puente-tancredo-neves-foz-do-iguacu-puerto-iguazu-30-noviembre-perimetral-leste"
+        "title": "El reparto de cuotas de exportación a la UE amenaza con tensar la cumbre del Mercosur",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTmZKMVc0ZWtzMUViZnJfd1ZncTJBTkRMMjRBWmJVdFBjMkFTemFZSHR5SUhUYjMyc1hycXB6d2FLOU43YXNIMUhROGRDcWltMkd4V0MwczlROXZZQWRZSnpsaldBanF3TDRLRU9YUVp6OE00UElkbmR4WTdLTTlyUDB4UVVXNGhyckZSTDY0UEw3NXpaaDB0bThUVndiQ3pxSUhtNlFMTE92NTUtdGpvSTh3d3ZkQkxqZEp6SlkzeTh3M210OHh5Z29iMkxDSVNUZmRXdtIB7wFBVV95cUxQU0k5UG5Fa1U3VEtFa1J1Z3Zmdnd2Z2F4UV9KLWRHM3lDNlJVXzBPT2hOd2RkUGk4RjQ1OVpvZDNLam9UakQxb2RkMXg4WDM0bll6bmFHbzBpTlVqUGhoUjVIdDRRTVlKNUtlbzdwWUE2U3M0RjQ4c2FWRGpLQ0taY1I4aEhSU0ZyWW9DdXlXbXRtYjNIOHMwcnAtOVBEQkhONmZiWlFPb0t6M2J1RGtRSWlNUTdXQTBGZEZzVkwydDhpVU1OZ0pWYXBKSFlvZUloUVg5TmNTV3g5QjlhYm1XNzFic1JYMHZBcTZCSldRMA?oc=5",
+        "curated": "mercosur-cumbre-4-diciembre-montevideo-cuotas-ue-sin-reparto-consejo-comercio-3-diciembre"
+      },
+      {
+        "title": "Lubetkin reivindica avances de Uruguay al frente del Mercosur y admite retos pendientes",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVFRMc3Z4MmdCSUx1YmRLQ29ZeHhHaGxwNzIyY0xMbkhSMGN1SW1OTWQySV9CNnFDOXEwWnJuVjRxU3BTU19yREtSY0hSOTU3MkN6bVBnWVQta0tYY2xXWXUxXzRYNzdXaEtNaTFhZDNhVVRCUzZxTW11QUkzM1phTW5kbVZNMkxSMUdCaHlySkhocU1lY012Qk9ZQm9zbHRhTU9rbzAtbHpGTkxqQnJYS0NTSXlicWdyZUVvZHYtZHI4a1A0b1ZjXzFfeDUwRmZ5VDNJaFpmd9IB8gFBVV95cUxNWTJfejdUUndSRGc4RG9mYkttNURIaUhUbGR2LTZHU2lHNkNHYmxlanJhd3JKaFFIVlVzTWRXMGVPYWNOdDFlY3NBS1hiMV90SHdoRHFXMmJSWE1hTHI3WWZvaFJZVTNqSE5NZEE3dW02MU5oSGFEdGNQRTZfbGV3MFZDVkpXdEdEMTJsSDlJWVV5Q196dWs3RXJiQTFScERIWjRkNjRCNU9jcWZXOG04d3EtOWtqRTJmMWJtN3c5MHJIT0V4U0ZhV3F4clVaeWI0b2NTOV81WVZxTEVydW9wRzRWVDd6S0ZWRFk1bkNmRHlKdw?oc=5",
+        "curated": "mercosur-cumbre-4-diciembre-montevideo-cuotas-ue-sin-reparto-consejo-comercio-3-diciembre"
+      },
+      {
+        "title": "Cumbre del Mercosur en Uruguay: Lula y Milei, un escenario de tensión",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1B1YmNZSll2WFJIWVZHbng5YUZ1YUZhWTJHQTc5bGdZempVRHJJXzJuc2hIbUJUcHVPb09ETUVZQ2Q4RW41UUVfT3gzMlBKOERLVXJzUmVQM1RCMHl5SkNsSVFFWmZzaUtFMzJiSmdXcmRHVjBGLVdHRW5yNFJWejVmS3hLbkgxa3FQR3N6Mno?oc=5",
+        "curated": "brasil-cumbre-mercosur-reparos-acuerdos-separado-argentina-uruguay-caribe-panama-2027"
+      },
+      {
+        "title": "China exige a Trump retirar nuevos aranceles; advierte posibles represalias comerciales",
+        "url": "https://chihuahua.quadratin.com.mx/internacionales/china-exige-a-trump-retirar-nuevos-aranceles-advierte-posibles-represalias-comerciales/",
+        "curated": "ue-china-brasil-rechazan-aranceles-seccion-301-sobrecapacidad-techo-15-por-ciento-no-cedera"
+      },
+      {
+        "title": "Vaca Muerta quiere ampliar sus exportaciones a Brasil, pero hay dos obstáculos que frenan el negocio",
+        "url": "https://www.minutoneuquen.com/energia/2026/11/29/vaca-muerta-quiere-ampliar-sus-exportaciones-a-brasil-414611.html",
+        "curated": "gas-vaca-muerta-brasil-olacde-co2-bolivia-4-millones-m3-san-pablo-9-7-dolares-mmbtu"
+      },
+      {
+        "title": "El déficit comercial de Estados Unidos por bienes crece un 10,7% en octubre tras niveles históricos de importaciones",
+        "url": "https://uruguayaldia.com.uy/el-deficit-comercial-de-estados-unidos-por-bienes-crece-un-107-en-octubre-tras-niveles-historicos-de-importaciones/",
+        "curated": "eeuu-deficit-bienes-octubre-2026-149478-millones-importaciones-365297-bienes-capital-80-por-ciento"
       }
     ],
     "excluded": 0,
     "grouped": [
       {
-        "main": "aranceles-no-frenan-envio-de-contenedores-de-china-a-mexico-unctad",
+        "main": "puma-cierra-una-de-sus-dos-fabricas-en-la-argentina-y-reemplaza-produccion-local",
         "merged": [
-          "aranceles-no-frenan-envio-de-contenedores-de-china-a-mexico-unctad-2"
+          "puma-cierra-una-de-sus-dos-fabricas-en-la-argentina-y-reemplaza-produccion-l-2"
         ]
       },
       {
-        "main": "espana-marina-mercante-ordena-remolque-de-buque-volcado-med-emre-hacia-puerto-de",
+        "main": "piratas-somalies-secuestran-portacontenedores-en-yemen",
         "merged": [
-          "espana-continua-remolque-de-siniestrado-buque-med-emre-hacia-puerto-de-cartagena"
+          "piratas-somalies-abandonan-un-portacontenedores-capturado-en-el-golfo-de-aden"
         ]
       },
       {
-        "main": "paraguay-define-su-agenda-para-la-proxima-cumbre-presidencial-del-mercosur",
+        "main": "la-apertura-de-las-importaciones-repercute-directamente-en-el-textil-y-en-el-cal",
         "merged": [
-          "paraguay-define-su-posicion-de-cara-a-la-cumbre-del-mercosur"
+          "puma-cerro-su-planta-de-chamical-y-despidio-a-50-trabajadores-reemplazara-la-pro"
         ]
       },
       {
-        "main": "alza-del-diesel-encarece-los-fletes-y-genera-ajustes-en-cortes-de-carne-en-tarij",
+        "main": "inversiones-energia-y-agroindustria-la-agenda-de-negocios-entre-el-mercosur-y-la",
         "merged": [
-          "alza-del-diesel-encarece-los-fletes-y-genera-ajustes-en-cortes-de-carne-en-t-2"
-        ]
-      },
-      {
-        "main": "suiza-flexibiliza-por-referendum-las-exportaciones-de-armas",
-        "merged": [
-          "suiza-aprueba-referendum-que-flexibiliza-exportaciones-de-armas-a-36-paises-incl",
-          "suiza-flexibiliza-la-exportacion-de-armas-a-36-paises-incluida-la-argentina",
-          "suiza-habilita-mas-exportaciones-de-armas-por-referendum"
+          "agenda-de-negocios-entre-el-mercosur-y-la-ue-inversiones-energia-y-agroindustria"
         ]
       }
     ],
     "googleNews": {
-      "pending": 34,
-      "resolved": 21,
+      "pending": 31,
+      "resolved": 17,
       "withSummary": 16,
       "withPhoto": 0,
-      "failed": 13,
+      "failed": 14,
       "duplicates": 0
     },
     "noRead": 1
