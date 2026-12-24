@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.1",
   "feedId": "comexplora",
-  "updatedAt": "2026-12-23T19:36:05Z",
+  "updatedAt": "2026-12-24T01:28:49Z",
   "timezone": "America/Argentina/Buenos_Aires",
   "editorialNote": "Noticias relevadas y verificadas manualmente contra la fuente original. Los resúmenes y textos son redacción propia del sitio; los datos provienen de las fuentes enlazadas.",
   "indicators": [
@@ -134,20 +134,16 @@
     {
       "id": "tc-mayorista",
       "label": "Tipo de cambio mayorista ARS/USD",
-      "value": "$ 1.627,71",
-      "period": "Com. A 3500 · 22 dic 2026",
+      "value": "$ 1.629,22",
+      "period": "Com. A 3500 · 23 dic 2026",
       "source": "BCRA",
       "url": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
       "group": "Mercados",
-      "obsDate": "2026-12-22",
-      "change": "0,0% vs. día hábil anterior",
-      "trend": "flat",
-      "checkedAt": "2026-12-23T19:37:25Z",
+      "obsDate": "2026-12-23",
+      "change": "+0,1% vs. día hábil anterior",
+      "trend": "up",
+      "checkedAt": "2026-12-24T01:30:02Z",
       "history": [
-        [
-          "2026-11-03",
-          1549.7194
-        ],
         [
           "2026-11-04",
           1548.4941
@@ -263,11 +259,15 @@
         [
           "2026-12-22",
           1627.707
+        ],
+        [
+          "2026-12-23",
+          1629.2208
         ]
       ],
       "frequency": "diaria",
       "maxAgeDays": 6,
-      "lastAttempt": "2026-12-23T19:37:25Z"
+      "lastAttempt": "2026-12-24T01:30:02Z"
     },
     {
       "id": "soja",
@@ -284,7 +284,7 @@
         "date": "2026-12-22",
         "ars": 577000.0
       },
-      "checkedAt": "2026-12-23T19:37:26Z",
+      "checkedAt": "2026-12-24T01:30:03Z",
       "_prev": {
         "date": "2026-12-21",
         "ars": 580000.0
@@ -413,7 +413,7 @@
       ],
       "frequency": "diaria",
       "maxAgeDays": 6,
-      "lastAttempt": "2026-12-23T19:37:26Z"
+      "lastAttempt": "2026-12-24T01:30:03Z"
     },
     {
       "id": "brent",
@@ -426,7 +426,7 @@
       "obsDate": "2026-12-22",
       "change": "+1,1% vs. día anterior",
       "trend": "up",
-      "checkedAt": "2026-12-23T19:37:28Z",
+      "checkedAt": "2026-12-24T01:30:05Z",
       "history": [
         [
           "2026-11-11",
@@ -551,7 +551,7 @@
       ],
       "frequency": "diaria",
       "maxAgeDays": 14,
-      "lastAttempt": "2026-12-23T19:37:28Z"
+      "lastAttempt": "2026-12-24T01:30:05Z"
     },
     {
       "id": "maiz",
@@ -568,7 +568,7 @@
         "date": "2026-12-22",
         "ars": 291400.0
       },
-      "checkedAt": "2026-12-23T19:37:28Z",
+      "checkedAt": "2026-12-24T01:30:05Z",
       "_prev": {
         "date": "2026-12-21",
         "ars": 293000.0
@@ -697,7 +697,7 @@
       ],
       "frequency": "diaria",
       "maxAgeDays": 6,
-      "lastAttempt": "2026-12-23T19:37:28Z"
+      "lastAttempt": "2026-12-24T01:30:05Z"
     },
     {
       "id": "trigo",
@@ -714,7 +714,7 @@
         "date": "2026-12-22",
         "ars": 331895.0
       },
-      "checkedAt": "2026-12-23T19:37:28Z",
+      "checkedAt": "2026-12-24T01:30:05Z",
       "_prev": {
         "date": "2026-12-21",
         "ars": 328650.0
@@ -843,10 +843,589 @@
       ],
       "frequency": "diaria",
       "maxAgeDays": 6,
-      "lastAttempt": "2026-12-23T19:37:28Z"
+      "lastAttempt": "2026-12-24T01:30:05Z"
     }
   ],
   "items": [
+    {
+      "id": "china-y-trump-aplazan-los-aranceles-mientras-crece-el-riesgo-de-represalias-tecn",
+      "datetime": "2026-12-24T00:58:19Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "China y Trump aplazan los aranceles mientras crece el riesgo de represalias tecnológicas",
+      "summary": "",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Aranceles",
+        "Estados Unidos",
+        "China",
+        "Asia"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "China"
+      ],
+      "tags": [
+        "Medidas comerciales",
+        "Aranceles",
+        "Estados Unidos",
+        "China"
+      ],
+      "visual": "customs",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Aranceles y comercio internacional",
+      "sources": [
+        {
+          "name": "MUNDIARIO",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTlEwOTl3V2JCaUEzalpJYmxNVFhBcllIZnZQQzU5ejNERVBmOHVjdXhhdTlMNDhlbDNmdVRRZXUxeVAwcFp6RWZRdE1hMU1PYTllYlFyRW40U3d4YzlVOHQ1UnY4cm5nRE9LSmlVS1dneS1PUHlWOXAwZE9UbGJ4WkNUbDgzdExwTm95aG81cDJkUU01MWRhQkJQUEllSzJLLV9CVGs1a3E0MXBDRHlnQ3dFQjE5NnE2c1NNY2tXWk96SG10QkJHVmRlQjFOTFRGUnRLOFNkZWZpZ9IB3wFBVV95cUxNMHE3X3hia0I5WjAxZ3JZUlF0RFE3RGhTY2xuYUliMm9pZERQWm1hT05pdUZMdGJUSW9qeWlqN2ozRGs0dGdPc2VfNlhfMzJZQ3BobXZ6QW9BSUVuR3RFNUNLalNIV1huMDlERkItd0NaV2FTZUR4dTd1TVhLT2NFR0JFcjRNc3cwbW81dk9GVXFndHpsT3dKb3dzZjJGWHBEWXJtQnZaV25CZGJ0N1A5ZW9jWlBLS3RkMmlZb3pBSGNPZUJMSHVmOVRsZFdqS1A4d0xxY3dzNHYzc1R1emln?oc=5",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z"
+    },
+    {
+      "id": "estados-unidos-y-china-extienden-su-tregua-comercial-por-seis-meses-asi-quedan-l",
+      "datetime": "2026-12-24T00:54:04Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Estados Unidos y China extienden su tregua comercial por seis meses: así quedan los aranceles y las restricciones",
+      "summary": "",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Aranceles",
+        "Estados Unidos",
+        "China",
+        "Asia"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "China"
+      ],
+      "tags": [
+        "Aranceles",
+        "Estados Unidos",
+        "China"
+      ],
+      "visual": "customs",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Aranceles y comercio internacional",
+      "sources": [
+        {
+          "name": "NTN24",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTVlSU2x3RDNKLVNNNVVERnBYazQ2SU1ycmIzWm9JODJaZlFVeVhzbF9pUU43LTBKaExnaGZXMExVUk51M052MnZ3cjVNMy1DWjFXRTd4SGhLUWhSTjhURWUydGpPWUl4QkJHMlpLcG9UYXNEb092Z2NDVTAxbmM4c2JfczhGQWVoWHowdGdzbklxcG9CYjVzM2ljVUpCa3o2YUN5UTlFeWdZdUJJN1I3NjVad2JqQUdTUlR4R25tZkNwNVFURURkUVF2cllOeG8yR29VblFYbW9WQdIB2gFBVV95cUxPa3drQVV1OFBGOXBlUGRjN2YwWmp4a2d3Q0NGVDk2cnphdGRJaUNBeTljakJxdjBnYXhWazdmcnY3ZzNxeG10QlN4SzBxZ0ZJSW9sZVdPNXIxVG5jQ3czOWdGak95UHFtckNLbzg0RG1tNHY0NGdTR08wWWdJdThacFp4YXRkRWhBbUlFX0dmMjJZQy1qWmtWT1hZOEpVM2N0N3NmZ3EycTlKUkdkNnVYLVZRUDI0N1JKRUVlUXQxMnVoVUVNN05qNHVCbFd5bEU3SmFTYVdIbThRUQ?oc=5",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z"
+    },
+    {
+      "id": "eeuu-y-china-prorrogan-tregua-arancelaria-pese-a-las-tensiones",
+      "datetime": "2026-12-24T00:35:00Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "EEUU y China prorrogan tregua arancelaria pese a las tensiones",
+      "summary": "Estados Unidos y China prolongarán hasta el 10 de julio la tregua sobre los aranceles que se aplican mutuamente, anunciaron el miércoles el presidente Donald Trump y...",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Aranceles",
+        "Estados Unidos",
+        "China",
+        "Asia"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "China"
+      ],
+      "tags": [
+        "Aranceles",
+        "Estados Unidos",
+        "China"
+      ],
+      "visual": "customs",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Aranceles y comercio internacional",
+      "sources": [
+        {
+          "name": "La Nación",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.lanacion.com.ar/estados-unidos/eeuu-y-china-prorrogan-tregua-arancelaria-pese-a-las-tensiones-nid23122026/",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWi1SOVRwZHlLZ0RsbHV3ckVJbWNBeENjTzRnZVowU0ZFTTZLZXkzZ0hac01MYmp2dGhMYjZKN245ZTM1bmN3U0xicElQQWtTX25Pd3BMdWNfTWRreDk1U0otaHlvZ212bDduZ09hOTZmSS1xRDdGU1FNRmVmdGNaRlphYXlNSEh6czBoS09vUGEyR29VNk5IYzlWd3NkNDItdWFBZk9JOTJ1X2lvY3hYcF9xMTc5NmN5emc?oc=5"
+    },
+    {
+      "id": "venezuela-puerto-de-el-guamache-inaugura-su-nuevo-acceso-terrestre",
+      "datetime": "2026-12-24T00:00:18Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Venezuela: Puerto de El Guamache inaugura su nuevo acceso terrestre",
+      "summary": "El Puerto de El Guamache (Venezuela) inauguró su nuevo acceso terrestre. La infraestructura tiene como objetivo…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Puertos",
+        "Latinoamérica"
+      ],
+      "countries": [
+        "Venezuela"
+      ],
+      "tags": [
+        "Puertos"
+      ],
+      "visual": "port",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "PortalPortuario",
+      "sources": [
+        {
+          "name": "PortalPortuario",
+          "type": "Medio especializado · Chile",
+          "url": "https://portalportuario.cl/venezuela-puerto-de-el-guamache-inaugura-su-nuevo-acceso-terrestre/",
+          "primary": true,
+          "author": "Gabriel"
+        }
+      ]
+    },
+    {
+      "id": "estados-unidos-las-exportaciones-de-papas-prefritas-aumentaron-un-16-6-en-octubr",
+      "datetime": "2026-12-23T23:44:27Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Estados Unidos: Las exportaciones de papas prefritas aumentaron un 16,6% en octubre",
+      "summary": "Los embarques de papas prefritas crecieron un 16,6% interanual, mientras las exportaciones totales de papa y derivados aumentaron un 6,5%, según un informe de mercado publicado por la industria de Michigan. (2026-12-23)",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Exportaciones",
+        "Estados Unidos"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "tags": [
+        "Estados Unidos"
+      ],
+      "visual": "customs",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Exportaciones Argentina",
+      "sources": [
+        {
+          "name": "ARGENPAPA",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.argenpapa.com.ar/noticia/18446-estados-unidos-las-exportaciones-de-papas-prefritas-aumentaron-un-16-6-en-octubre",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcU9vdnZPR0Qtb0otRGViT3VJdTAtRG5zSlhEeGNXMkdEalE5eWN5NENhTnNBNHNmTEljbjNzMWQ1WUNjTnRITFB5TkhFblZRR1NaWUpoMnBuVGJKRDk3WW8yS25MblpyQ005MEFuQktXeEtUanFqell5NjZHcGZINjB6N3g1YWdnWGVKVkNlcG5fWjZZd1JZVS1qSVRLWEptdWFfNTc5T0hZbG9xRlFnY1laRTJXdy1IMmplbjJKWC1OZw?oc=5"
+    },
+    {
+      "id": "brasil-ofrece-mas-de-9-000-kilometros-para-nuevos-proyectos-ferroviario",
+      "datetime": "2026-12-23T23:30:54Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Brasil ofrece más de 9.000 kilómetros para nuevos proyectos ferroviario",
+      "summary": "El Ministerio de Transportes de Brasil, en conjunto con B3 (la bolsa de valores brasileña), lanzó…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Latinoamérica"
+      ],
+      "countries": [
+        "Brasil"
+      ],
+      "tags": [],
+      "visual": "globe",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "PortalPortuario",
+      "sources": [
+        {
+          "name": "PortalPortuario",
+          "type": "Medio especializado · Chile",
+          "url": "https://portalportuario.cl/brasil-ofrece-mas-de-9-000-kilometros-para-nuevos-proyectos-ferroviario/",
+          "primary": true,
+          "author": "Periodista 4"
+        }
+      ]
+    },
+    {
+      "id": "los-altos-cargos-de-las-navieras-y-los-lideres-de-la-estiba-conocian-los-comprom",
+      "datetime": "2026-12-23T23:15:42Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Los altos cargos de las navieras y los líderes de la estiba conocían los «compromisos políticos» del caso Spider",
+      "summary": "",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Transporte marítimo"
+      ],
+      "countries": [
+        "Global"
+      ],
+      "tags": [],
+      "visual": "ship",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Logística y fletes",
+      "sources": [
+        {
+          "name": "Las Provincias",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMlVydE4wbjF4X0I3dHVFT1o0cVluOUFmTldNY0lFb3VQTFdUZUVNMTZlVkpOTU9FSVQ0ZGE5b2FuUy16Z3FSS0YwekV1azdRMGZZdDhHZUQzdGZncFlNVUJRYnVrNjEyWktDVi15eklQeV9HWjlvUmxkYk1SZ2lGbkJhcDV0Wk9GZFRqc1JyWGpnbjd1RUFCTHFiVEVLOFNwa3BKYmdmWFk0Q3g2cjkwUXBUYVh5dkt5anfSAb8BQVVfeXFMTzE1bm5PZWk1cUxlbDFkMnRPZDNZYTBKelBGWWYtMGFSZ2VHb0RVS0VnSWRrdHFYYUJqWTBDN0dXamZ4ZHpFR016YVBWYkNKR05uSlJDeWlLLVpaRzRKU3h4LXZzS2liVWNuWFpkdkZwYTFhdVBnZ09JYzQ3aWx0aDNBWW1tMGFQRnlrcjRiTHJNbzhvM1Q0dDR6bmdxaWlQRVBMbERvcGFaUnp4eXlic2pRWFZkbmllYWdFUlp4Mzg?oc=5",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z"
+    },
+    {
+      "id": "las-importaciones-de-carne-vacuna-crecieron-72-en-lo-que-va-del-ano-y-alcanzaron",
+      "datetime": "2026-12-23T23:03:45Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Las importaciones de carne vacuna crecieron 72% en lo que va del año y alcanzaron un máximo en la era Milei",
+      "summary": "El principal origen es Brasil y sostiene una tendencia mientras las exportaciones argentinas alcanzan un nuevo máximo histórico.",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Argentina",
+        "Importaciones"
+      ],
+      "countries": [
+        "Argentina"
+      ],
+      "tags": [
+        "Carne"
+      ],
+      "visual": "livestock",
+      "impact": 1,
+      "affectsArgentina": true,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Exportaciones Argentina",
+      "sources": [
+        {
+          "name": "Perfil",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.perfil.com/economia/las-importaciones-de-carne-vacuna-crecieron-72-en-lo-que-va-del-ano-y-alcanzaron-el-maximo-en-la-era-milei-aQvNF6d5IYcc",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaFhhUlJYbi1EUHNJakJWNjhEX2tpbkVpS1RMWDQyQmF4S1d2RXhFNll0eE9BZl9VcTc3dDFhbHdTWWl3ZDl3ZGtsZ0picUF5cGNTNTFYaHNERE5uNjRWdXZEcEpULVFkbHM2WXpUYW0yZWwtVFBTZ3NRYnFoWjVwUnBDYlo2ZVNwSXYyN1BpLTYxZG8tSXBuOHhLOXRBM1hmQi1jZ3k5U2Rua2lhdUZ1WklPenU5S3FOVmV5a3k2c1loSzV6MmM2MUFYTF9nZktZVzhablhlRGNDX044OHVQVU5YUmlUZw?oc=5"
+    },
+    {
+      "id": "fepasa-advierte-impacto-en-sus-operaciones-por-crisis-medioambiental-de-anglo-am",
+      "datetime": "2026-12-23T22:30:51Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Fepasa advierte impacto en sus operaciones por crisis medioambiental de Anglo American tras derrame en Los Bronces",
+      "summary": "Ferrocarril del Pacífico (Fepasa) advirtió impactos que están sufriendo sus operaciones, a raíz de la contingencia medioambiental…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Puertos"
+      ],
+      "countries": [
+        "Global"
+      ],
+      "tags": [],
+      "visual": "globe",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "PortalPortuario",
+      "sources": [
+        {
+          "name": "PortalPortuario",
+          "type": "Medio especializado · Chile",
+          "url": "https://portalportuario.cl/fepasa-advierte-impacto-en-sus-operaciones-por-crisis-medioambiental-de-anglo-american-tras-derrame-en-los-bronces/",
+          "primary": true,
+          "author": "Periodista 4"
+        }
+      ]
+    },
+    {
+      "id": "bolivia-y-peru-abren-nueva-salida-comercial-amazonica-con-control-integrado-que",
+      "datetime": "2026-12-23T22:00:46Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Bolivia y Perú abren nueva salida comercial amazónica con control integrado que proyecta exportaciones hacia Asia-Pacífico",
+      "summary": "Los gobiernos de Bolivia y Perú abrieron una conexión directa entre el departamento de Pando y…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Exportaciones",
+        "Latinoamérica"
+      ],
+      "countries": [
+        "Bolivia",
+        "Perú"
+      ],
+      "tags": [],
+      "visual": "customs",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "PortalPortuario",
+      "sources": [
+        {
+          "name": "PortalPortuario",
+          "type": "Medio especializado · Chile",
+          "url": "https://portalportuario.cl/bolivia-y-peru-abren-nueva-salida-comercial-amazonica-con-control-integrado-que-proyecta-exportaciones-hacia-asia-pacifico/",
+          "primary": true,
+          "author": "Periodista 4"
+        }
+      ]
+    },
+    {
+      "id": "uruguay-entregan-permisos-de-ocupacion-a-empresas-en-puerto-de-la-paloma",
+      "datetime": "2026-12-23T21:30:41Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Uruguay: Entregan permisos de ocupación a empresas en Puerto de La Paloma",
+      "summary": "La Administración Nacional de Puertos (ANP) de Uruguay llevó a cabo en el Puerto de La…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Puertos",
+        "Latinoamérica"
+      ],
+      "countries": [
+        "Uruguay"
+      ],
+      "tags": [
+        "Puertos"
+      ],
+      "visual": "port",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "PortalPortuario",
+      "sources": [
+        {
+          "name": "PortalPortuario",
+          "type": "Medio especializado · Chile",
+          "url": "https://portalportuario.cl/uruguay-entregan-permisos-de-ocupacion-a-empresas-en-puerto-de-la-paloma/",
+          "primary": true,
+          "author": "Periodista 4"
+        }
+      ]
+    },
+    {
+      "id": "armada-y-aduanas-efectuan-revistas-de-fondeo-a-buques-mercantes-en-puerto-de-val",
+      "datetime": "2026-12-23T21:00:10Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Armada y Aduanas efectúan revistas de fondeo a buques mercantes en Puerto de Valparaíso",
+      "summary": "La Policía Marítima de la Gobernación Marítima de Valparaíso, en coordinación con personal del Servicio Nacional…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Aduanas",
+        "Transporte marítimo",
+        "Puertos",
+        "Latinoamérica"
+      ],
+      "countries": [
+        "Chile"
+      ],
+      "tags": [
+        "Puertos"
+      ],
+      "visual": "port",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "PortalPortuario",
+      "sources": [
+        {
+          "name": "PortalPortuario",
+          "type": "Medio especializado · Chile",
+          "url": "https://portalportuario.cl/armada-y-aduanas-efectuan-revistas-de-fondeo-a-buques-mercantes-en-puerto-de-valparaiso/",
+          "primary": true,
+          "author": "Luis Alonso"
+        }
+      ]
+    },
+    {
+      "id": "tpv-alcanza-acuerdos-anticipados-con-sindicatos-para-asegurar-continuidad-operac",
+      "datetime": "2026-12-23T20:30:00Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "TPV alcanza acuerdos anticipados con sindicatos para asegurar continuidad operacional hasta término de concesión",
+      "summary": "Terminal Portuario Valparaíso (TPV), operador del Terminal 2 del Puerto Valparaíso, alcanzó acuerdos anticipados con el…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Tratados y acuerdos",
+        "Puertos",
+        "Latinoamérica"
+      ],
+      "countries": [
+        "Chile"
+      ],
+      "tags": [
+        "Puertos"
+      ],
+      "visual": "treaty",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "PortalPortuario",
+      "sources": [
+        {
+          "name": "PortalPortuario",
+          "type": "Medio especializado · Chile",
+          "url": "https://portalportuario.cl/tpv-alcanza-acuerdos-anticipados-con-sindicatos-para-asegurar-continuidad-operacional-hasta-termino-de-concesion/",
+          "primary": true,
+          "author": "Periodista 4"
+        }
+      ]
+    },
+    {
+      "id": "petroleros-son-atacados-con-drones-frente-al-puerto-iraqui-de-basora",
+      "datetime": "2026-12-23T20:00:10Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Petroleros son atacados con drones frente al puerto iraquí de Basora",
+      "summary": "Dos petroleros fueron alcanzados por ataques con drones en aguas territoriales de Irak, al sur…",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Puertos"
+      ],
+      "countries": [
+        "Irak"
+      ],
+      "tags": [
+        "Energía",
+        "Puertos"
+      ],
+      "visual": "tanker",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "PortalPortuario",
+      "sources": [
+        {
+          "name": "PortalPortuario",
+          "type": "Medio especializado · Chile",
+          "url": "https://portalportuario.cl/petroleros-son-atacados-con-drones-frente-al-puerto-iraqui-de-basora/",
+          "primary": true,
+          "author": "Luis Alonso"
+        }
+      ]
+    },
+    {
+      "id": "la-carne-argentina-gana-terreno-en-africa-y-suma-otro-destino-exportador",
+      "datetime": "2026-12-23T19:49:53Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "La carne argentina gana terreno en África y suma otro destino exportador",
+      "summary": "Etiopía habilitó el ingreso de productos de la industria frigorífica nacional. El país acumula 46 aperturas de mercados en 2026.",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Argentina",
+        "Exportaciones"
+      ],
+      "countries": [
+        "Argentina"
+      ],
+      "tags": [
+        "Carne"
+      ],
+      "visual": "livestock",
+      "impact": 1,
+      "affectsArgentina": true,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Exportaciones Argentina",
+      "sources": [
+        {
+          "name": "Punto Biz",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://puntobiz.com.ar/economia/la-carne-argentina-gana-terreno-en-africa-y-suma-otro-destino-exportador-20261223163600",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNHpSOVFUbjE4WWNPdWJOZjd2dFRialUxVU5oS3VPemFRU042NzFkVVRoRTJiVWNoLTlubFRHUmhVLXRkTkZaczBMZGVzcWRoUEV6SzF6a1ZjbGVyUXpYVlBzZnh0eXItS1M2enQ4ZnJVbXRtUkNwYUVvV1JPX1dQelhiMUpuOTZHelZIdmJSbldzRmxmUXpUVHJucFpIRG1yRjNhQWdydlhrMzFqeVVIZVFlclltMmtucWJ4bg?oc=5"
+    },
+    {
+      "id": "estiman-que-el-aeropuerto-de-queretaro-supere-las-86-000-toneladas-de-carga-aere",
+      "datetime": "2026-12-23T19:48:18Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Estiman que el Aeropuerto de Querétaro supere las 86,000 toneladas de carga aérea",
+      "summary": "",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Transporte aéreo",
+        "Puertos"
+      ],
+      "countries": [
+        "Global"
+      ],
+      "tags": [],
+      "visual": "plane",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Logística y fletes",
+      "sources": [
+        {
+          "name": "El Economista",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWDRuZ29KUm01cVVacU1QLUdoam5xYzgwYzNxNTdIeFF1RWwwOHZaVkJNSHYyZTFaWjI0UEl3M0R3emowZ0VuczU4WW41ZGpuNWQxdnFvLVAtZDM1WHBJdS1Fa0Z5LWlldHRCaXNtaDU5RTYyd1I0WW9nOGJqR1Q3b3EzUE1nREljQ21fLURjR3ozTzlxaDBwdHd1cXBsQW1OOWRnbXJBOXFDeHFiSWlTVFZiWkhlUW15N3ozalo2RE1fWVHSAcgBQVVfeXFMTkZEazg5eTRNT25UOFNHTExEc3d4em9kTWt1UHEtWkpnY25mYzdmNVh3Y2xYcUpjaW5GaEFhd3QzdDlzX2FEdXVTMjJraFFKcDU3RWZJVmxrbzRPYUt1Yy1LbFpPaFN1YmZ6MTFBTjROT21ST2wwQ191N2xyZ2pPclprRjFnY1pIYUtWb2ZtUC1DQy1XU2V3RkZfQnh5UDNyNS1kaVAyVk85UG03OGpiQ0tCNm5aeGUxTXY5ZThaV0M2OGczVmdacDQ?oc=5",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z"
+    },
     {
       "id": "brasil-puerto-de-ilheus-mueve-casi-200-mil-toneladas-de-carga-entre-enero-y-novi",
       "datetime": "2026-12-23T19:30:29Z",
@@ -894,6 +1473,44 @@
       }
     },
     {
+      "id": "apm-terminals-barcelona-incorpora-dos-nuevas-gruas-para-atender-a-grandes-portac",
+      "datetime": "2026-12-23T19:19:33Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "APM Terminals Barcelona incorpora dos nuevas grúas para atender a grandes portacontenedores",
+      "summary": "La terminal desarrolla un plan de inversiones de más de 156 millones de euros que incluye la modernización del Muelle Sur",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Transporte marítimo",
+        "Puertos",
+        "Europa"
+      ],
+      "countries": [
+        "España"
+      ],
+      "tags": [
+        "Contenedores"
+      ],
+      "visual": "port",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Logística y fletes",
+      "sources": [
+        {
+          "name": "El Estrecho Digital",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.elestrechodigital.com/2026/12/23/apm-terminals-barcelona-incorpora-dos-nuevas-gruas-para-atender-a-grandes-portacontenedores",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWDBjYXpqeHB2cHV1alRPUVhGSXN0eEszVGpjN2owbE5HQkYzN2ZGWWh2Zlh1N1dULTZhZDlBTkk4NUdyeUs2Z004TFpRWjVLSmg4M2djS19WdUJvY09uR2pUUUVySVFCNE1xUllUZEY2VUc4OXhZUS1CUnlyUHFPTGQxZWktbXg1LXlJdXJiOHFZSEkzc2t6bE8yd3dueHRsR3l1WHZoM3VzSkJ1VzlILXZSdXliaEhoT2YyVkl4VnpTQUJ3b2lXeE02bEhqM3M5WHc?oc=5"
+    },
+    {
       "id": "precios-del-petroleo-caen-luego-que-trump-descartara-una-accion-militar-inmediat",
       "datetime": "2026-12-23T19:00:13Z",
       "date": "2026-12-23",
@@ -938,6 +1555,40 @@
         "basedOn": "https://portalportuario.cl/precios-del-petroleo-caen-luego-que-trump-descarta-una-accion-militar-inmediata-contra-iran",
         "words": 184
       }
+    },
+    {
+      "id": "con-la-caida-de-la-faena-y-las-exportaciones-peligra-el-negocio-de-la-liebre-eur",
+      "datetime": "2026-12-23T19:00:00Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Con la caída de la faena y las exportaciones, peligra el negocio de la liebre europea",
+      "summary": "La especie llegó en 1888 para la caza deportiva y se multiplicó. Más tarde, su carne ganó mercados en el exterior. Hoy, los frigoríficos procesan muchos me",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Exportaciones"
+      ],
+      "countries": [
+        "Argentina"
+      ],
+      "tags": [],
+      "visual": "customs",
+      "impact": 1,
+      "affectsArgentina": true,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Exportaciones Argentina",
+      "sources": [
+        {
+          "name": "eldebate.com.ar",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://eldebate.com.ar/con-la-caida-de-la-faena-y-las-exportaciones-peligra-el-negocio-de-la-liebre-europea/",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzJmQlZzNWJ2eTZmZHN4Sm5PdTNNUExoZUdFMmFVRGktQ3JyRmFiSXhUazd0S2Y2dWNLNmRvT1ozRXFhdnRScXIteVNiV1lBZDBKOFhycG9PR0otYzJGWVNrODFncmtVZmJQVmVLQ2sybVdBVUo3d2hVeTF2LWctQ3lORzRaZGVQWWZZa1FPYUF5b1R1Y0RUMDlUSjA2STVYN0ptLVhuYXNXZzlEMWc?oc=5"
     },
     {
       "id": "la-demanda-de-aceites-de-india-abre-oportunidades-para-las-exportaciones-argenti",
@@ -1268,7 +1919,8 @@
       "keyData": [],
       "topics": [
         "Logística",
-        "Puertos"
+        "Puertos",
+        "Regulaciones"
       ],
       "countries": [
         "Global"
@@ -1413,6 +2065,7 @@
       "keyData": [],
       "topics": [
         "Aranceles",
+        "Tratados y acuerdos",
         "Europa"
       ],
       "countries": [
@@ -1503,12 +2156,15 @@
       "keyData": [],
       "topics": [
         "Transporte marítimo",
+        "Puertos",
         "Latinoamérica"
       ],
       "countries": [
         "Brasil"
       ],
-      "tags": [],
+      "tags": [
+        "Puertos"
+      ],
       "visual": "ship",
       "impact": 1,
       "affectsArgentina": false,
@@ -1650,12 +2306,15 @@
       "topics": [
         "Argentina",
         "Importaciones",
-        "China",
-        "Asia"
+        "Tratados y acuerdos",
+        "Latinoamérica",
+        "China"
       ],
       "countries": [
         "Argentina",
-        "China"
+        "Brasil",
+        "China",
+        "Australia"
       ],
       "tags": [
         "Carne",
@@ -1687,45 +2346,6 @@
         "at": "2026-12-23T19:15:00-03:00",
         "basedOn": "https://blasinayasociados.com/argentina-aporto-la-mitad-de-las-importaciones-de-carne-de-china-en-noviembre/",
         "words": 156
-      }
-    },
-    {
-      "id": "fracaso-el-intento-en-el-senado-para-tratar-el-cuestionad-o-acuerdo-comercial-co",
-      "datetime": "2026-12-23T15:19:30Z",
-      "date": "2026-12-23",
-      "firstSeen": "2026-12-23T19:36:05Z",
-      "title": "Fracasó el intento en el Senado para tratar el cuestionad­o acuerdo comercial con EE.UU.",
-      "summary": "",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Tratados y acuerdos",
-        "Estados Unidos"
-      ],
-      "countries": [
-        "Estados Unidos"
-      ],
-      "tags": [],
-      "visual": "treaty",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Aranceles y comercio internacional",
-      "sources": [
-        {
-          "name": "PressReader",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.pressreader.com/argentina/perfil-miercoles/20261223/281578067799915",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-12-23T19:36:05Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT2t5U2VudC1uNkRwRjVFUWpYd2xFQ1JCN3ZrTkN3WGdZOVRCb3dJOGtHSkl5Y0dacEZCYmdNaXpLUkN3d1h4Mzd1aDY5S0VtdzNqc0o3NmdIMFptQnR1S3NvZDcwVjFvRUZtcXNZdHIwSmRtaEg3ZFdCdWxxc0FfcDBocGZ4QQ?oc=5",
-      "digestSkip": {
-        "at": "2026-12-23T19:15:00-03:00",
-        "reason": "repite una nota de la redacción (se cayó la sesión del Senado por el ARTI)"
       }
     },
     {
@@ -1857,15 +2477,17 @@
       "body": [],
       "keyData": [],
       "topics": [
-        "Exportaciones"
+        "Exportaciones",
+        "Transporte marítimo",
+        "Europa"
       ],
       "countries": [
-        "Argentina"
+        "Rusia"
       ],
       "tags": [],
       "visual": "customs",
       "impact": 1,
-      "affectsArgentina": true,
+      "affectsArgentina": false,
       "kind": "noticia",
       "label": "Automática",
       "feed": "Google Noticias · Comercio exterior Argentina",
@@ -1975,7 +2597,48 @@
       "digestSkip": {
         "at": "2026-12-23T19:15:00-03:00",
         "reason": "repite el mismo hecho que la nota de LM Neuquén"
-      }
+      },
+      "aliasUrls": [
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQUxxdFBHTVpTdERpSDNadFgxM2p1T0NTaUhoeHB1ZDRVRmgxaV9QckJuS2Fvb3lBX1RYYnZYYlVHanl2TjcybGd6U196RW15MTZHSUtlTG5rdVNSWU1ZeWUzeWUweG9PWGIzbmtrVm5PN1BRN1JCZ0t1V2d1NUpGbjRmNGEyR2FRLUxhM05UOG5DLTdEaHZYbVFSdk1ZcnVCejlnMEJSNkV1SG1tNXNYclVwZ2o2aXhMR0ZzYzFySmpJaFd3VlR4R0JyckZWV29zT1lucnU5bU5hTXY3U0hVTW5uWmtSZldTQmhv"
+      ]
+    },
+    {
+      "id": "se-estancan-las-negociaciones-comerciales-entre-japon-y-el-mercosur",
+      "datetime": "2026-12-23T14:02:34Z",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Se estancan las negociaciones comerciales entre Japón y el Mercosur",
+      "summary": "A seis meses del anuncio, Japón y el Mercosur no inician tratativas formales por tensiones internas en el bloque.",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Tratados y acuerdos",
+        "Mercosur",
+        "Asia"
+      ],
+      "countries": [
+        "Japón"
+      ],
+      "tags": [
+        "Mercosur"
+      ],
+      "visual": "treaty",
+      "impact": 1,
+      "affectsArgentina": true,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Mercosur",
+      "sources": [
+        {
+          "name": "Reporte Asia",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://reporteasia.com/america/mercosur/2026/12/23/estancan-negociaciones-comerciales-japon-mercosur/",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjJsTXp3V2h1RnBNRVFlbnMySW04ck8xaGZyNHNnSTNURG9xalRTQVpudF9VQTgyZXNvWGFCU25oZjgwREg2M0JMYXVaWC15QUlqUTZtNWtlUV9uNmdNQ3dpck9oU0lCUkdNcmdOaENENkVfaDZCTTdLQXMyaDYtbmRRVkRiNHRCWDFCOFJWcG9vRFF3TFA1UHQ4NUwzSmxyWE1RSA?oc=5"
     },
     {
       "id": "autoridad-portuaria-de-sevilla-adhiere-su-gestion-ambiental-a-sistema-comunitari",
@@ -2214,48 +2877,6 @@
       }
     },
     {
-      "id": "acuerdo-comercial-mercosur-efta-que-implica-para-la-mineria",
-      "datetime": "2026-12-23T10:32:29Z",
-      "date": "2026-12-23",
-      "firstSeen": "2026-12-23T19:36:05Z",
-      "title": "Acuerdo comercial Mercosur EFTA: qué implica para la minería",
-      "summary": "Argentina aprobó el acuerdo comercial Mercosur EFTA por Ley 27.838. Conocé plazos, datos mineros y su impacto exportador.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Tratados y acuerdos",
-        "Mercosur"
-      ],
-      "countries": [
-        "Global"
-      ],
-      "tags": [
-        "Mercosur",
-        "Minería"
-      ],
-      "visual": "mining",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Aranceles y comercio internacional",
-      "sources": [
-        {
-          "name": "Acero y Roca | Magazine Minero",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://aceroyroca.com/2026/12/23/noticias-acuerdo-comercial-mercosur-efta-mineria-argentina/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-12-23T19:36:05Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSHZhVnZaZjUxcFNXTUc3ci0yTkExMVA2WTFMcFFDNmktZ1Raci1wcV91VDhSRm4yd0UxZUE0WC1zclIzWTFraW82REt1dDNZOVV6aXBJd3Z5LXVxNjRFWHNueXJqbi1LTDcta3JuM3JXY1k0LXVvNXdZSjc2azJTeThTeTBGc282dXh1Q2hYSHFycmV1MVVNSA?oc=5",
-      "digestSkip": {
-        "at": "2026-12-23T19:15:00-03:00",
-        "reason": "repite una nota de la redacción (Ley 27.838, acuerdo Mercosur–AELC)"
-      }
-    },
-    {
       "id": "acuerdo-comercial-con-ee-uu-industriales-santafesinos-reclaman-mas-informacion-y",
       "datetime": "2026-12-23T09:20:03Z",
       "date": "2026-12-23",
@@ -2306,44 +2927,6 @@
         "reason": "no se encontró una versión legible",
         "retry": true,
         "tries": 2
-      }
-    },
-    {
-      "id": "impulsada-por-las-exportaciones-la-cuenta-corriente-volvio-a-registrar-superavit",
-      "datetime": "2026-12-23T09:01:48Z",
-      "date": "2026-12-23",
-      "firstSeen": "2026-12-23T12:18:48Z",
-      "title": "Impulsada por las exportaciones, la cuenta corriente volvió a registrar superávit en el tercer trimestre",
-      "summary": "El impulso de las exportaciones y la caída de compras externas permitieron revertir el rojo del balance de pagos y consolidar un saldo favorable en el país por primera vez desde marzo de 2025.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Exportaciones"
-      ],
-      "countries": [
-        "Argentina"
-      ],
-      "tags": [],
-      "visual": "customs",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Exportaciones Argentina",
-      "sources": [
-        {
-          "name": "El Litoral",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.ellitoral.com/economia/cuentacorriente-indec-superavit-balanzadepagos-exportaciones-importaciones-deudaexterna-fmi_0_tLBPxmouak.html",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-12-23T12:18:48Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNakZ2TlpRTlFDc3QtYmRFUGZ3UXRPM2xwalJkeXlzMmlQcl9lS0g4aGpSaS1oU25lbmJ0OWRRYXVnS2FLZlRRaTlxWUtxZFBhV2VFcXIyaHRIN3kycGpMRU9SYl9tWlhUcnlReV93RW03ejhGZVBKRHE5bjdWZ0ZiSDNkWTZrZzkyeDRIU0IyNzMwc1Y2TnFMdDBGUWFjN1FuN2ZMU1M2R0QwYUdfWlpVeGxEMGtVV3RqZU5IcHoxVVdiVmxhSUVXbzBWTUpvb3BKMUlQZE5NMG1OTG5F?oc=5",
-      "digestSkip": {
-        "at": "2026-12-23T19:15:00-03:00",
-        "reason": "repite una nota de la redacción (balanza de pagos del tercer trimestre)"
       }
     },
     {
@@ -2511,6 +3094,13 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR19yajZfRFZ5bDByQTdHdHpockl6ampXYzFPVGYwTXV2OFk4NlRXdGJUWk51UmI0cEl2bkFlMzlEQ1dpU0hoZ0h0ZHdQa0ZJaTNMVzZ0U0YzbDRMS2w2a05TM1E0czJFQVNsOEozMlJpSW5DYTF4R3ZOMjRpSG9ucWQxQXpidWhZWEh4aA?oc=5",
           "primary": true,
           "author": ""
+        },
+        {
+          "name": "Resumen Latinoamericano -",
+          "type": "También publicó esta noticia",
+          "url": "https://www.resumenlatinoamericano.org/2026/12/23/pensamiento-critico-milei-y-la-agonia-del-mercosur/",
+          "alsoIn": true,
+          "title": "Pensamiento crítico. Milei y la agonía del Mercosur"
         }
       ],
       "gnTried": "2026-12-23T12:18:48Z",
@@ -2528,7 +3118,14 @@
           "url": "https://www.jornada.com.mx/2026/12/23/politica/015a2pol?partner=rss",
           "title": "Milei y la agonía del Mercosur"
         }
-      }
+      },
+      "aliasUrls": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTzAzeGpzenBFQkJQU3Bwd3lkYU9Mc1VmSzB4ck9MbWExLVFkUHpiMkNDaHBEZUMwNFA4Sk43TURZaEVKWWVoNkRnRkRUUGJaWnNSRDBtNWZoNDFwQnJ4dVRQX09KNk9hbl92bmpPNV96bV8zVVJIZ0JtNk44a052UXhvSEwxa3Y4TUFXSkR6dDllYm1jcXUyX0tJbUNMZ3l2Rlp3",
+        "https://www.resumenlatinoamericano.org/2026/12/23/pensamiento-critico-milei-y-la-agonia-del-mercosur"
+      ],
+      "mergedIds": [
+        "pensamiento-critico-milei-y-la-agonia-del-mercosur"
+      ]
     },
     {
       "id": "essar-ports-gana-licitacion-para-el-mayor-centro-logistico-multimodal-de-india-e",
@@ -2672,49 +3269,6 @@
       }
     },
     {
-      "id": "argentina-aprobo-un-acuerdo-comercial-con-suiza-que-abre-nuevas-oportunidades-pa",
-      "datetime": "2026-12-23T03:57:05Z",
-      "date": "2026-12-23",
-      "firstSeen": "2026-12-23T19:36:05Z",
-      "title": "Argentina aprobó un acuerdo comercial con Suiza que abre nuevas oportunidades para las exportaciones mineras",
-      "summary": "",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Argentina",
-        "Exportaciones",
-        "Tratados y acuerdos",
-        "Europa"
-      ],
-      "countries": [
-        "Argentina",
-        "Suiza"
-      ],
-      "tags": [
-        "Minería"
-      ],
-      "visual": "mining",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Aranceles y comercio internacional",
-      "sources": [
-        {
-          "name": "InfoEnergía",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ2RMNGctNmRuRFhTZ3A5dUZOdzBqbVZJY1lrV0NYYzVWbmVYa19tTWlFMDVpMkJZbmdFcVFWdnNpMi1PSXpiU2lWY3Y0YS1LWUJIdW5HUnJvaTNxb1JmZHZwZHBtdXBLaXVXU2I0aHRhRklGSEpSc1dvMmt6d3FRSkVDT1VBWElZSGU5b1MzejExVXBfa3VEOXpFVVhXcXEtaVRfRWd4dGRYVmFuaTZpVDlaOHJuc2s0OXlaTlZGTUpMUlkyRmU4cXNaOWtKVDU5clVrRkhlQ3rSAd8BQVVfeXFMUDNTalJ5Zm0ya1ptUEJya2pNSnM1U0ZkQ2RaVDB6YXFnT3JOVjB1RTBDMUc5Uldkb1BrUy0yWENQVk9VWmFERUQ2a1RVeF9QU084d3VPcThQQ2p2b0RoOEp4QWltXzlMSkxoU1l0X1lIRks4VVpjbXpodWJmMU5Ja2NBLTJxNFAyWHNpa2w0WndfTUNNeWphZkhMMl9KLXdXdnJWTmEtcTZDQUJNMzlnNXo4Tm9WRllSQjVqbWk0QS1ERFkwVG5CWUs4cnhJT1l1cEhyamYwQl9XT1JiYVdoWQ?oc=5",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-12-23T19:36:05Z",
-      "digestSkip": {
-        "at": "2026-12-23T19:15:00-03:00",
-        "reason": "repite una nota de la redacción (Ley 27.838, acuerdo Mercosur–AELC)"
-      }
-    },
-    {
       "id": "agencia-de-recaudacion-y-control-aduanero-aduana-posadas-3",
       "datetime": "2026-12-23T03:46:29Z",
       "date": "2026-12-23",
@@ -2745,6 +3299,13 @@
           "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352293/20261223",
           "primary": true,
           "author": ""
+        },
+        {
+          "name": "Boletín Oficial",
+          "type": "También publicó esta noticia",
+          "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352292/20261223",
+          "alsoIn": true,
+          "title": "Agencia de recaudación y control aduanero - Aduana paso de los libres"
         }
       ],
       "gnTried": "2026-12-23T12:18:48Z",
@@ -2752,7 +3313,14 @@
       "digestSkip": {
         "at": "2026-12-23T10:40:00-03:00",
         "reason": "fuera de tema (aviso/edicto del Boletín Oficial, no es una noticia)"
-      }
+      },
+      "aliasUrls": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE05QWJZbVd3Qm1WM1U0dDJIOWZHMGVYeEFWdl9yN3dUU1lkZEJjUmpkVGFiT0I1dXgzcDIyYXIzajJNV1dMX3pNSUd6SmZYZzBBRnI0bEh0elZIbXNCUmswVmcyVWdqQ3JZRC1NTWFEeTFXTTN6NXgzLTFn",
+        "https://www.boletinoficial.gob.ar/detalleAviso/primera/352292/20261223"
+      ],
+      "mergedIds": [
+        "agencia-de-recaudacion-y-control-aduanero-aduana-paso-de-los-libres"
+      ]
     },
     {
       "id": "havila-shipping-vende-buque-y-amortiza-prestamo-mediante-bonos",
@@ -2871,7 +3439,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-23T03:19:19Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "Colombia y El Salvador ampliaron su tratado comercial para que 16 productos colombianos tengan arancel cero, informó Infobae citando al gobierno colombiano, aunque la propia nota indica que la vigencia se espera recién para 2027.",
         "body": [
@@ -3026,7 +3594,7 @@
       "date": "2026-12-22",
       "firstSeen": "2026-12-23T03:19:19Z",
       "title": "Senado: sin garantías para las economías regionales, Misiones puso límites al acuerdo comercial con Estados Unidos",
-      "summary": "",
+      "summary": "La representación misionera en el Senado cuestionó las condiciones del acuerdo comercial con Estados Unidos por el impacto sobre las economías regionales y la falta de garantías para ampliar las exportaciones. Los planteos de Sonia Rojas Decut y Carlos Arce, a los que luego se sumó Martín Goerling, expusieron la falta…",
       "body": [],
       "keyData": [],
       "topics": [
@@ -3049,12 +3617,12 @@
         {
           "name": "Canal Doce Misiones",
           "type": "Medio · vía Google Noticias",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEpGMmdBTl80anVTM0JPOUxBVTlOVTRFVURGbEpScTREX1RTWnQ2dks1eTM4UlVDbDF2d0h4TG00MjlXc0NyRl9xeHk0Z2MxMU1KcE5IOGlwZjdpMGJMM2w4bktLazFUR2UzeHRjQVp1d3dBUVVDcU9OWHRMNUFnMmZJa2EzMHpnZ0lrbFZMNHRISExlRVVFU3diNlBQb2tQUTZR?oc=5",
+          "url": "https://www.canal12misiones.com/noticias-de-misiones/politica-politica/misiones-senado-estados-unidos",
           "primary": true,
           "author": ""
         }
       ],
-      "gnTried": "2026-12-23T03:19:19Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "Los senadores misioneros Sonia Rojas Decut y Carlos Arce, y luego Martín Goerling, condicionaron su apoyo al acuerdo comercial con Estados Unidos (ARTI) a garantías para las economías regionales, informó Canal Doce Misiones tras la sesión caída del 22 de diciembre.",
         "body": [
@@ -3070,7 +3638,8 @@
           "url": "https://www.canal12misiones.com/noticias-de-misiones/politica-politica/misiones-senado-estados-unidos",
           "title": "Senado: sin garantías para las economías regionales, Misiones puso límites al acuerdo comercial con Estados Unidos"
         }
-      }
+      },
+      "gnUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEpGMmdBTl80anVTM0JPOUxBVTlOVTRFVURGbEpScTREX1RTWnQ2dks1eTM4UlVDbDF2d0h4TG00MjlXc0NyRl9xeHk0Z2MxMU1KcE5IOGlwZjdpMGJMM2w4bktLazFUR2UzeHRjQVp1d3dBUVVDcU9OWHRMNUFnMmZJa2EzMHpnZ0lrbFZMNHRISExlRVVFU3diNlBQb2tQUTZR?oc=5"
     },
     {
       "id": "mineria-energia-y-fletes-que-promete-el-discurso-de-milei-para-salta-y-el-noa",
@@ -3580,7 +4149,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-23T03:19:19Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-23T21:55:00-03:00",
         "reason": "no se encontró una versión legible",
@@ -3714,7 +4283,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-23T03:19:19Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-23T21:55:00-03:00",
         "reason": "no se encontró una versión legible",
@@ -4761,6 +5330,42 @@
       }
     },
     {
+      "id": "las-exportaciones-de-carne-argentina-marcaron-un-record-y-podrian-superar-los-us",
+      "datetime": "2026-12-22T17:33:12Z",
+      "date": "2026-12-22",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Las exportaciones de carne argentina marcaron un récord y podrían superar los US$5.000 millones",
+      "summary": "",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Argentina",
+        "Exportaciones"
+      ],
+      "countries": [
+        "Argentina"
+      ],
+      "tags": [
+        "Carne"
+      ],
+      "visual": "livestock",
+      "impact": 1,
+      "affectsArgentina": true,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Comercio exterior Argentina",
+      "sources": [
+        {
+          "name": "elonce.com",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUnVleVRMWjY4Q2NBWEJNSUpfZ2E3S2FTeER3dzVKWW1oRHRPX1Rrd3l1U2xLNUhaeEQxdXBYbE13WkZQTktlczkwQ1hiTkNjdm1oSFRjQUstMEJ6c2Jjb2VCU0c2OG9Tc29VMDhEZ2drcUtqYTVfbkIxTWswOTJyWHV1S05EQ0NBZXhOQ1lrQU1ranhoZ2VGeW0td0NPaUdQcGJEMlgxSlpGUnEwRVBNRzhMSG5lVkRVSGFEWGNhOVdHbGMxTXVCV29R0gHDAUFVX3lxTFBEM2lZM2xGX0ZjX3FrblczeW1KY2d0eVYxX2drNzFjMTFWcnN4SkJ3NlZSRTZMS1BOZUtaNzNsSjhsN2VZMTN5aV9sVjExX01XaVlPMmF6cElDTTZaT2M0T2dfdjV1amZMX3oyakEtNTNvR1dGVEdqMEh1ak5oMk1ScGR1aW5OUkxpTHR5OWJBMUNyNFZBQ2tVS2RaUU1HMmNJbHlkSEhzRHBBTm5YdXYxdTRxYXZqRXNka1hCZGk4S2RLWQ?oc=5",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z"
+    },
+    {
       "id": "brasil-gobernador-de-parana-da-el-vamos-simbolicamente-a-moegao-en-puerto-de-par",
       "datetime": "2026-12-22T17:30:35Z",
       "date": "2026-12-22",
@@ -5156,15 +5761,24 @@
           "url": "https://norteinforma.com.ar/exportaciones-agroindustriales-argentina-record-2026/",
           "alsoIn": true,
           "title": "Exportaciones agroindustriales: Argentina alcanzó un récord de 117 millones de toneladas"
+        },
+        {
+          "name": "INFOBER",
+          "type": "También publicó esta noticia",
+          "url": "https://infoberdigital.com/2026/12/23/record-de-exportacion-de-carne-argentina-superaria-los-us5-000-millones-en-2026/",
+          "alsoIn": true,
+          "title": "Récord de exportación de carne: Argentina superaría los US$5.000 millones en 2026"
         }
       ],
       "gnTried": "2026-12-22T16:44:52Z",
       "gnUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNU5nVF8tdl9hZGVmZ1o0TFo4OEY3SE9NUXRBNVAwYW8wM0lKZFY5Q0xBU2VyN044R3B5UmdXdklPUUFiS0RsdllweWE0RGZNZ2RhSlpfSldNQl81UG84MHo5dXZWQmJwbHdRcmZpSG9xd29GR3JDSXNWcVRENFVwUVZJZ1N2d1U2THRrODdrMGxBS1YxS0lEV1RpYkFXX1JhTkUxMzN5LTZYOEVzcU4zRHFLSXg2NlBIcmo4UGZ0eDVTSjgxdWdlNGd3Q0puUC1LX2k4?oc=5",
       "aliasUrls": [
+        "https://infoberdigital.com/2026/12/23/record-de-exportacion-de-carne-argentina-superaria-los-us5-000-millones-en-2026",
         "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdC1lTzF0LUduWWt0UGtQSnY0SFpkcmo5dmNqTzhISThheFlQSy00M281NWNGbklhRS1TdDZlaEM5WURuRW1PbU1HWlh2V2M3bVFBMFdia3JpaDZHLUI0QlMwODRIcmdMN2Ryb2RDUXl2eXhqYVdnZ0VQbkhRaWtLYlBRRGVhSjZR0gGQAUFVX3lxTE5ibzNpMFRvNFF4NF9uY2luWmNzUjZQWEttbjhKVktRejFOUUc3XzVxODdBQnlFZTJnQktuWnBnb3ZaTTdXcTh2MVdWV21kQVFXd1BoMjNha0JiY3lqdlpxZUdZelhWZU9Mdi1yUm1lMm0wdDU0LVBsOF9ZcGFkdTY4bkZGMW84VDhROGh1YU9kNw",
         "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMVd1eERXc2Z6UXdqTTU2UURUenlfX1NkTE1uX3l2QW1neDF3R1lPcnpxVF9UWmdzd09uNDdkTTRUOGFVVWlyOEJwc3hVNWhlWnBLZzVtUkxSTG1TODBXUFlxQkR1cExUclgwdnpxQks1TGtsSXMxaE0tdEQxSG5ub0hDVVByLXVkaEpwRQ",
         "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUUlwUkhPZTQ5RW9zSHFoU01SVC1TZWdWZjljOWRxd3pDUkNuSXVuQWZiUkFWS1lxd25fc0RuMG14RzRpVXlnX0xLR1JUMEcwUzdfNkotVFp4NzQ5cUpmaEstLVVuOGZUZlFQU1FSZy1DdU1MZzRibVJremtiZXhzQ2ZZb2NIRWRZV1l4UlZDS2stOEVnai1VQ0xIM1hZUnpXanBuMDlkdUxUT0hqb0pr0gG0AUFVX3lxTFBzd0U4U25VYjJzOHhoXzdMdWtsS0VwNDJGOUtRbC1aMld1T0dNb1dfMmtIa0lKbGZjd0VzMEhRVkZ2MlJZU1FnWVktbU9Wa24zRHppY0ZBMVBzMFc3WHVlRjgwNFpKNzhrTzZudzBTRXlCV1pyV2JGVnZ3RmFxZVl4NDZBWVE3TWNlMGM4aDRDNUdvc0RNWmNSaEk1VVNiZXlxRlpITzdZV1NIUTBWakg5TS05Yw",
         "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ0RaUzVESUdTdkVuTVMyYU5xQlU0WnRJVE1mcXJCVjBQSVkxR1dlQUZIUjVzS0s4QlF2TzNDYldhY2hxTDVPN2hEWGJnRUJwTFBfZWpNcGVWXzJHQVJDU1ZiaWdjM0ZHUVlTa0c1ZzI1SUxGWF9fYTRGcGRXNGF1SmEtTDZvWGc5WFN3aDJfNFpZcHRCY0U5SU1OYUotWEtJOE85clNjNm96N1pmQ2RHNC1ZSmRndw",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeG92QnhkXzJiVnpzUzlYSndVWURNM2dzZHJSbmM5MVhzWUlUSlVWOVhqXzlvM0I5YjNQQXdMX2pUXzhBcU1ualRJcGJqdGFlVnB5MW5ZOU5VSmFUUUk4N0V5NXNsSDNoMDZQTXlKVXVDTjRHTUVFVXM3MkFCY2JQZ2NiaHI0MjBUNWZBSWxCVXpSVmE0b0d2dThaalVVNGVHZGYyN1JFVy13VGZWRTlOS0dIWTR6ZjBMaXc",
         "https://norteinforma.com.ar/exportaciones-agroindustriales-argentina-record-2026",
         "https://puntobiz.com.ar/economia/la-agroindustria-argentina-batio-un-record-de-exportaciones-en-2026-20261222164900",
         "https://www.radionacional.com.ar/record-historico-de-exportaciones-agroindustriales"
@@ -5173,7 +5787,8 @@
         "record-historico-de-exportaciones-agroindustriales",
         "la-agroindustria-argentina-batio-un-record-de-exportaciones-en-2026",
         "las-exportaciones-agroindustriales-argentinas-marcan-un-record-hasta-noviembre",
-        "exportaciones-agroindustriales-argentina-alcanzo-un-record-de-117-millones-de-to"
+        "exportaciones-agroindustriales-argentina-alcanzo-un-record-de-117-millones-de-to",
+        "record-de-exportacion-de-carne-argentina-superaria-los-us-5-000-millones-en-2026"
       ],
       "digestSkip": {
         "at": "2026-12-23T10:40:00-03:00",
@@ -5698,6 +6313,13 @@
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWDdCLTZfSWhMTk1KeGhrU2hCWnlLQ3FOQ0NkdGlPVVVmd2hweHNfOHVIaGh5TjNfOGM4Y2FGTjlKZ2V2a2ZLenJuZ0tKWVNUdVM1X1dHcDVHQWFvNm1xS3hBNVBISDQtTHFCTHBSQlVXdDZMSXY5Z0JXRlhPM3pVRVlnZkNrREN0WFk1ZTZyUHJkUGxqR3MzVWZsZ281SFJ0M2tnV3lqeDFaSDFRMEJJem9tVTVhVE11SFVjVnFXaWxPblNN0gHEAUFVX3lxTFBhd1F6VUgwdXBtMVJFRG5YRG9wNDhVWDVTemp0YTVOZzd0dEJCSlAxeVVJMzdXczNmUUpNWm5Ha25RMGtwZUpTcTVuZU1uSzA2N3A3a0JzaDQ4Yl9lczdJQ3NYTzhuUF9aa2lSMUUtdi1CRjNmeHZ2QXBBdDZfb09LMG12U2l2V3lWbmpHVlFfTnVIMFpTN0FvTFNXWk9kLW9zdE4tY2FWcXdlVGFyU245cVdnOE9DOVhTeDhrdGxCN2o1UFA?oc=5",
           "primary": true,
           "author": ""
+        },
+        {
+          "name": "Informe Digital",
+          "type": "También publicó esta noticia",
+          "url": "https://informedigital.com.ar/los-puntos-principales-del-acuerdo-comercial-con-estados-unidos-que-se-iban-a-debatir-en-el-senado/",
+          "alsoIn": true,
+          "title": "Los puntos principales del acuerdo comercial con Estados Unidos que se iban a debatir en el Senado"
         }
       ],
       "gnTried": "2026-12-23T19:36:05Z",
@@ -5715,7 +6337,14 @@
           "url": "https://www.lafm.com.co/internacional/acuerdo-comercial-estados-unidos-argentina-se-debatira-martes-22-diciembre-senado-420961",
           "title": "Senado argentino debatirá sobre el nuevo acuerdo comercial con EE.UU.: Estas son las diferencias con el colombiano"
         }
-      }
+      },
+      "aliasUrls": [
+        "https://informedigital.com.ar/los-puntos-principales-del-acuerdo-comercial-con-estados-unidos-que-se-iban-a-debatir-en-el-senado",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSzZ1SnZXR2FvWHZTcFBGVVZaOHFwYXhybnZZUkRWQ2VjcmxKY2NPX0Qzb1puNnJzbHJRaExnMHVZSU9SN0pxb2tZQWVtWEZFMVZ5V19jb3ZadXA0WjlDOGoyLU1LbVBmY0ZqSjBEU2VzdVpvTzk5YUFIM3JyV1B4LWtTRzBINnM0R2hINXdoZzRLUk1TVEVFUlc5a1V5dFNQOVJ5enFuWk5lTzltZEZfNEZiQlNOckxFdklYUDU4OEZnb3ZldVBxYg"
+      ],
+      "mergedIds": [
+        "los-puntos-principales-del-acuerdo-comercial-con-estados-unidos-que-se-iban-a-de"
+      ]
     },
     {
       "id": "los-fletes-de-los-superpetroleros-se-mantendran-previsiblemente-elevados-tras-di",
@@ -6019,6 +6648,45 @@
       }
     },
     {
+      "id": "acuerdo-con-estados-unidos-el-senado-trata-el-entendimiento-comercial-bajo-fuert",
+      "datetime": "2026-12-22T13:30:39Z",
+      "date": "2026-12-22",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Acuerdo con Estados Unidos: el Senado trata el entendimiento comercial bajo fuertes cruces por las asimetrías y el impacto en el Mercosur",
+      "summary": "La Cámara alta debate este martes el Acuerdo de Comercio e Inversión Recíprocos (ARTI) firmado entre la Argentina y la administración de Donald Tr",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Tratados y acuerdos",
+        "Mercosur",
+        "Estados Unidos"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "tags": [
+        "Mercosur",
+        "Estados Unidos"
+      ],
+      "visual": "treaty",
+      "impact": 1,
+      "affectsArgentina": true,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Mercosur",
+      "sources": [
+        {
+          "name": "Política y Medios",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://politicaymedios.com.ar/nota/25207/acuerdo-con-estados-unidos-el-senado-trata-el-entendimiento-comercial-bajo-fuertes-cruces-por-las-asimetrias-y-el-impacto-en-el-mercosur/",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVmJKZENDU21CRUpoS3p4MEdKQkdkNjRVNDM4SmxVYkVia2tjRkVNVnFpZ0pSanRBVUVTV2tOanJBVFZXNVczY1FQVkZ0bDBvTnVJSU55QmhuMFF1VmpQR2NJVFJDWXFfR1ozTGswbmlkVkIzam83akVjNEwzak1Vb3lpSXB6bFlpWk1URW1NX1p0YVVIMDBBcy0wczRfVThNd1MzbUw5QVl3cmFZU1RrNXJPMjZXc3lyRGRZU0ZCUldhdVFPaDkwMGdxVzVPUlNGQmJuWDI0Q2taQjlrWHRCVlE0cUw5ZDU4d2xmZGl6OU9rWnQwZ2YtQXR3aGotU2VUckg3NTBxajVkVjQ?oc=5"
+    },
+    {
       "id": "crisis-textil-tierra-del-fuego-ya-perdio-850-empleos-y-crece-la-preocupacion-por",
       "datetime": "2026-12-22T13:23:23Z",
       "date": "2026-12-22",
@@ -6252,6 +6920,42 @@
       }
     },
     {
+      "id": "que-dice-el-acuerdo-comercial-con-estados-unidos-que-sera-tratado-en-el-senado-y",
+      "datetime": "2026-12-22T10:09:00Z",
+      "date": "2026-12-22",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Qué dice el acuerdo comercial con Estados Unidos que será tratado en el Senado y cómo impactará en los negocios",
+      "summary": "",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Tratados y acuerdos",
+        "Estados Unidos"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "tags": [
+        "Estados Unidos"
+      ],
+      "visual": "treaty",
+      "impact": 1,
+      "affectsArgentina": false,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Exportaciones Argentina",
+      "sources": [
+        {
+          "name": "Forbes Argentina",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWjY5SlQ0b1R6aENuSkdJVjMwUTg5S1Z4d0JPMHc0X180MDlwZXVQdGcyampMZi1KMFZ1NlpaR2ZELV9pUjFKay1WMzJMNHhfVld6QkozcVZ2aGRlSUs0MHE5dFl0Q2M0MkZjcFhkT3pzbEU5SURaRW9wRHNOVlYyVTR0WUFyajF3andJM082WnQ2eXpBbHRxZFduLXBPLThlZ2pBSU1tamNrMU5WOEZlN1VDcG5LOENCb2Y0c1RUdGxJSWRXRUZ4eExGVGh1VUHSAdQBQVVfeXFMTW5FZ0J2c3haanZCUURFbHFRaTFpUjNFX1lEQkw1cnNUbG5BQjB5MVJkLVltMkNRVHV4SEZ4UGVFSkdxeXItdl9taGdnUWM2NjJjOS1TdkZHRjBPTG9fdlJqV1g3TUxwT0FNY0ZKM2I1WC1HNjRxODJzZ2FpejZxRUFQQS1MMm51N3pHUTZuOWs5Tk85UTVjbkd2V2ZQMThCR3ZfZTQ5Qk1PM0Q4ZTdpY3MxUjY3MVhveFYxZUZOTEtlbm1GUjR6UVo5UWZ6VXVMY1A3WXQ?oc=5",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z"
+    },
+    {
       "id": "mozambique-taib-group-y-mitrelli-udoyen-inauguran-terminal-estrategica-de-granos",
       "datetime": "2026-12-22T05:00:27Z",
       "date": "2026-12-22",
@@ -6415,6 +7119,40 @@
           "url": "https://www.mynewsdesk.com/cavotec/pressreleases/cavotec-signs-orders-worth-eur-1-2-million-for-e-rtg-cable-protection-systems-in-the-us-3490374"
         }
       }
+    },
+    {
+      "id": "pymes-y-comercio-exterior-asi-funciona-pagos-comx-la-alianza-de-bind-y-mastercar",
+      "datetime": "2026-12-22T03:34:00Z",
+      "date": "2026-12-22",
+      "firstSeen": "2026-12-24T01:28:49Z",
+      "title": "Pymes y comercio exterior: así funciona Pagos ComX, la alianza de BIND y Mastercard para simplificar los giros internacionales",
+      "summary": "En un mercado regional donde las micro pymes y las pymes representan el 98% del tejido productivo, pero enfrentan barreras históricas para girar divisas, dos compañías integraron tecnología local y red global en un único circuito",
+      "body": [],
+      "keyData": [],
+      "topics": [
+        "Argentina"
+      ],
+      "countries": [
+        "Argentina"
+      ],
+      "tags": [],
+      "visual": "globe",
+      "impact": 1,
+      "affectsArgentina": true,
+      "kind": "noticia",
+      "label": "Automática",
+      "feed": "Google Noticias · Comercio exterior Argentina",
+      "sources": [
+        {
+          "name": "La Nación",
+          "type": "Medio · vía Google Noticias",
+          "url": "https://www.lanacion.com.ar/economia/IA/pymes-y-comercio-exterior-asi-funciona-pagos-comx-la-alianza-de-bind-y-mastercard-para-simplificar-nid22122026/",
+          "primary": true,
+          "author": ""
+        }
+      ],
+      "gnTried": "2026-12-24T01:28:49Z",
+      "gnUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZU5DbzktTWh2azZySUtHYVZNOVNKUHJacWxjbTlxM0FncHA2RFdWQmZtanNGTVByR29PdFFQcU9sNUktbEt4dWZMMm95aXdWRHdDdENiUE4yUVNQdm5HY2RKbzYza1VDMzFBM0VzODRXeFRmZW0zbXltRHVPdjk0RmNSbDc4blRRY1Q1ekVaLXRkZU5XcmFMaWVZLVk0ZUpSUEtIUGN5Vms2WVlxLU9VZ2ZzXzlNcElZLVcxYkotZGhPTmJhcE5RbzlCUzNLM2ZCTU9Oc3dfbEw5UlRnRmNSdkQzR3A2UQ?oc=5"
     },
     {
       "id": "comercio-exterior-64-de-las-empresas-tienen-dificultades-para-cubrir-vacantes",
@@ -7042,6 +7780,7 @@
       "gnTried": "2026-12-22T07:32:53Z",
       "gnUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMVlLMm1pdk5vWkxjQ0FNUjJ6RUNPVnA1S0s3V005bEdNTXVvZEQ4R18wcEdiUjU5cHFDTDUzWFAzS2xqcEc3Q3Z0MTRsT3NuTzRZM19TSUgtWnk3a05KeDRzQ1RUdzBuSlk2VWxrazdndzRkZy1XUU9KSWxZTEsxeW8xbXNJNjNRY3pHRFVKYUFEcDNadXZrZDlRQWw2Q2dTUzVMOERqRGFKczlwbXMzVlJWZVQ2WTM4SWJlZQ?oc=5",
       "aliasUrls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2p1UWZ3dzNoOGJZa3YxcGZoTG1JZk9URHpnTTZDcnd5UW9lT3I4NHlEZllzcGxYaFYwa0ZuX3FqdWQycFdpdTFHWG5NZ3NCZ3RHN3dteXpfcTI5VEM0bjFKcUY0Si1WZnhhVGpDVUhIMUdDM19qNk1HbHFJZnYxeFRVWm15QWRqdUlTcWM1YWdsNlpxaTRtSnJ1U0lfUjdvU2FtU1lTS2R5ZG1sMkdQcEJ4S2tYQlA2WXp4bQ",
         "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcjVkZi1MelBMaG9Ta19ad3RNQkJmTUJzWk1aWVhjRTJ2VmMtV1o2RVNUaHNXVmxKajgxQWFtMXdiVnJXQ0NKZXh0bFVzWGw0Wm1XcmhCTWt1MU1RbGhZMFJNN1JiNkJMNTJyVEZETjg2dnFCSGFGRVotOFhpS3R0aTllVHc3V2o1aEVCakZldXBEbEs3ZERJQzY0bjJ6NmhCeUtnek5yTWVQb3ZBNkVWVnQ3ZUUzajE3YUhnbG12NElGdEZsYUxj",
         "https://portalportuario.cl/saasa-y-agunsa-se-asocian-para-potenciar-el-negocio-de-carga-aerea-en-aeropuerto-de-santiago",
         "https://www.revistaeconomia.com/saasa-y-agunsa-se-asocian-para-potenciar-el-negocio-de-carga-aerea-en-el-aeropuerto-de-santiago"
@@ -8385,6 +9124,13 @@
           "url": "https://mendozatoday.com.ar/politica/fernandez-sagasti-fundamento-por-que-es-inconstitucional-el-acuerdo-comercial-entre-argentina-y-eeuu/",
           "primary": true,
           "author": ""
+        },
+        {
+          "name": "Caras y Caretas",
+          "type": "También publicó esta noticia",
+          "url": "https://www.carasycaretas.com.uy/eeuu-y-china-extienden-acuerdo-comercial-julio-2027-n102205",
+          "alsoIn": true,
+          "title": "EEUU y China extienden acuerdo comercial hasta julio de 2027"
         }
       ],
       "gnTried": "2026-12-21T23:34:19Z",
@@ -8394,7 +9140,14 @@
         "reason": "no se encontró una versión legible",
         "retry": true,
         "tries": 3
-      }
+      },
+      "aliasUrls": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGtaUHozSExsS0JrU3VGQWZibEFaZ2VfYmNDaTN5MlpzMkprSWlpUi1WWU13dlR3NFZtQ0U3eW5ZbE9fdVk4clB3SjJWeDVMTEtoVEI0dmpNbVY2QVozWEVWWnJQRWU0YWJSY3VlVTA1RHZDbXFXWHhmMmd4SlpXV0FqX3FQc0dPbFlwNW1RUGVOS0hyR1RN0gGcAUFVX3lxTE9DUlYwVzg1eHRfa1U1ajZYWlpHb0w3TjlzVFFjRGlYWjhQdEo3OXBYb1lTemg3LVNVOEMzbjNQSGdUUUtHcUlXVXM5X0FLaVlhXzZGVzZ6R0tJa25heG9ZMDBXeHc4d002THVyMk5qZ2FWVWxKa0duT0V2a3ZTdG5zUzBYV256Y0lPVG1jZkl5RU5RTnR3REswbGNnNw",
+        "https://www.carasycaretas.com.uy/eeuu-y-china-extienden-acuerdo-comercial-julio-2027-n102205"
+      ],
+      "mergedIds": [
+        "eeuu-y-china-extienden-acuerdo-comercial-hasta-julio-de-2027"
+      ]
     },
     {
       "id": "crecidas-complican-las-importaciones-y-elevan-hasta-16-los-costos-de-flete-desde",
@@ -27242,7 +27995,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T16:44:52Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "El secretario del Tesoro de EE.UU., Scott Bessent, ratificó el swap de USD 20.000 millones con la Argentina, anticipó que visitará el país a comienzos de 2027 y dijo que exporta casi tanto petróleo como Venezuela, según iProfesional.",
         "body": [
@@ -27727,7 +28480,7 @@
           "title": "Uruguay apoya que Brasil negocie con Canadá y pide flexibilidad en el Mercosur"
         }
       ],
-      "gnTried": "2026-12-22T16:44:52Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "El canciller uruguayo, Mario Lubetkin, respaldó el 16 de diciembre que Brasil negocie un tratado de libre comercio con Canadá por fuera del Mercosur y pidió que el bloque permita a cada socio avanzar por su cuenta, según EFE en Infobae.",
         "body": [
@@ -28909,7 +29662,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T16:44:52Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "Fabricantes argentinos de maquinaria agrícola, autos y electrodomésticos reemplazan parte de su producción por productos importados, según un análisis de iProfesional, que atribuye el cambio a la apertura comercial, un mercado interno débil y el crédito caro.",
         "body": [
@@ -38758,7 +39511,7 @@
       "aliasUrls": [
         "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNDNJM3dudHpCT0hGRlptU3JEam9XYVpNeEV0SmprblQ1T3FiZl91d2J1emhtdTB3Ny1OVjd3MXBRV1B2YWFhTk1nWVczVmNkaEstSXZkX1IyZUhZc3NFWGhUdnp0OW9xXzBJRkpGa0JIZFFMSGhQak9CUTJEYnlTbks4NFJ6NVVUc2xNSTdLUjY2N0RIOGdnZV9xS1BoZXVKdTN6WFEycUFHRXp1dE5FQWhROHAyOFFYQXBv0gG7AUFVX3lxTE80M0kzd250ekJPSEZGWm1TckRqb1dhWk14RXRKamtuVDVPcWJmX3V3YnV6aG11MHc3LU5WN3cxcFFXUHZhYWFOTWdZVzNWY2RoSy1JdmRfUjJlSFlzc0VYaFR2enQ5b3FfMElGSkZrQkhkUUxIaFBqT0JRMkRieVNuSzg0Uno1VVRzbE1JN0tSNjY3REg4Z2dlX3FLUGhldUp1M3pYUTJxQUdFenV0TkVBaFE4cDI4UVhBcG8"
       ],
-      "gnTried": "2026-12-22T16:44:52Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "Las exportaciones de Paraguay sumaron USD 19.494,9 millones entre enero y noviembre, 24,2% más que un año antes, y la Argentina siguió como principal destino, según datos del Banco Central del Paraguay que publicó Última Hora.",
         "body": [
@@ -38949,7 +39702,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T16:44:52Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-12T21:55:00-03:00",
         "reason": "no se encontró una versión legible",
@@ -38988,7 +39741,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-12T18:46:07-03:00",
         "reason": "fuera de tema (accidente de tránsito)"
@@ -39702,7 +40455,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "Donald Trump amenazó con duplicar «de inmediato» los aranceles a México si ese país no frena las caravanas de migrantes que avanzan hacia la frontera, según un despacho de EFE publicado el 12 de noviembre por Revista SUMMA.",
         "body": [
@@ -39925,7 +40678,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-12T00:43:35-03:00",
         "reason": "no se encontró una versión legible",
@@ -41556,7 +42309,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-12T00:43:35-03:00",
         "reason": "no se encontró una versión legible",
@@ -41602,7 +42355,7 @@
           "title": "Una empresa árabe invirtió US$60 millones en un pequeño pueblo argentino para impulsar las exportaciones de alfalfa"
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "Fondomonte, controlada por el grupo saudí Almarai, invertirá US$ 60 millones en una planta de procesamiento de alfalfa en Tránsito, Córdoba, para exportar hasta 100.000 toneladas anuales, informa iProfesional.",
         "body": [
@@ -41800,7 +42553,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-11T12:55:00-03:00",
         "reason": "no se encontró una versión legible",
@@ -43109,7 +43862,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-10T21:50:00-03:00",
         "reason": "no se encontró una versión legible",
@@ -43286,7 +44039,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "El gobierno de Tamaulipas presentó el Puerto del Norte–Matamoros en el encuentro AAPA LATAM Guatemala 2026, que reunió del 1 al 4 de diciembre a más de 600 representantes de más de 30 países, informó La Razón de México.",
         "body": [
@@ -43568,7 +44321,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-10T03:49:39-03:00",
         "reason": "fuera de tema (política partidaria)"
@@ -43607,7 +44360,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-10T03:49:39-03:00",
         "reason": "fuera de tema (reforma electoral)"
@@ -43686,7 +44439,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "En una entrevista con Movant, de Infobae, la despachante de aduana Eliana Herrera explicó por qué la zona franca funciona como un «paréntesis» aduanero que permite al importador preservar liquidez y tener stock cerca.",
         "body": [
@@ -43736,7 +44489,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-10T03:49:39-03:00",
         "reason": "fuera de tema (viaje político al Grupo de Puebla; la mención a exportaciones es marginal)"
@@ -45887,7 +46640,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "Ricardo Marra, presidente de la Bolsa de Cereales de Buenos Aires, advirtió que el costo de llevar el grano por camino y tren hasta los puertos le quita rentabilidad al productor, según publicó El Cronista.",
         "body": [
@@ -46665,7 +47418,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-10T06:55:00-03:00",
         "reason": "no se encontró una versión legible",
@@ -48080,7 +48833,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-08T15:55:00-03:00",
         "reason": "no se encontró una versión legible",
@@ -48634,7 +49387,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "Los camiones que cruzaban a Chile por el Cristo Redentor enfrentaron el lunes 7 de diciembre esperas de una hora para entrar al complejo aduanero chileno Los Libertadores, contra 30 minutos del lado argentino, informó Diario UNO.",
         "body": [
@@ -49070,7 +49823,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "La Federación Nacional de Esmeraldas de Colombia (Fedesmeraldas) pidió a la Cancillería y al Gobierno gestiones para revisar el arancel adicional de 12,5% que Estados Unidos aplica a las esmeraldas colombianas, informó Semana.",
         "body": [
@@ -49261,7 +50014,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-07T18:52:01-03:00",
         "reason": "repite el mismo hecho que la nota de Agrositio (relevamiento insumo-producto del flete de granos)"
@@ -49300,7 +50053,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "La Asociación Colombiana de Camioneros (ACC) advirtió que la suba prevista del ACPM, el diésel, encarecería los fletes y el costo de vida, informó Vive el Meta en una nota basada en una entrevista con su presidente, Alfonso Medrano.",
         "body": [
@@ -49961,7 +50714,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-08T12:42:16-03:00",
         "reason": "no se encontró una versión legible",
@@ -50186,7 +50939,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-08T00:42:36-03:00",
         "reason": "no se encontró una versión legible",
@@ -50410,7 +51163,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-08T00:42:36-03:00",
         "reason": "no se encontró una versión legible",
@@ -51174,7 +51927,7 @@
           "title": "La industria láctea crece de la mano de las exportaciones, pero preocupa la caída del consumo interno"
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-07T15:46:19-03:00",
         "reason": "no se encontró una versión legible",
@@ -51743,7 +52496,7 @@
         "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUFJkU2h3ZVViUjJVVnRxMGFOeExhOExMTVVIS0VVbGx1QUtMcE5TdE5Va0I3NHR5ZS13bEs0QW5JTHFHVHdsRWF1UkdkY2IzWEJ2Z2tTbi1NbTE1QjBoU2Fpa1FzaVpFTnlhNHZ2WEdNYWRkejdQLUZZVUVhRkFvek9GWDY",
         "https://pescachubut.ar/pesca-argentina-record-exportador-costos-y-flota-china"
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "Las exportaciones pesqueras argentinas sumaron USD 2.081 millones entre enero y octubre de 2026, 14,9 % más que un año antes y un máximo de la década, pero el sector denuncia costos en alza y menor competitividad, informó Infobae.",
         "body": [
@@ -52125,7 +52878,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "El gobernador de Entre Ríos, Rogelio Frigerio, presentó el 3 de diciembre la Agencia de Desarrollo provincial, un organismo pensado para atraer inversiones, aumentar las exportaciones y acompañar a las empresas, con asesoramiento técnico del BID, según informó Elonce.",
         "body": [
@@ -52174,7 +52927,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "El paso internacional Cardenal Samoré, que une la Argentina con Chile, quedó cerrado para todo tipo de vehículos en la mañana del domingo 6 de diciembre por problemas operativos en el complejo aduanero chileno, informó Diario Andino.",
         "body": [
@@ -52952,7 +53705,7 @@
       "aliasUrls": [
         "https://news.google.com/rss/articles/CBMinwJBVV95cUxPakNSYjV4SDBaNlhNNmtEaV9mbEI5NVBrd01oX0k0dGVLUTlUeFZwamRCMTN4ZUxLR0RrM2NoMlpXUFU3d3dpdllVV2VaNDRnSU5YRkE5N3Q5ZVRZLVI0RGtuWUlJQ3YzVnNUQjNsNTFJTXo1bUprd0FqR0dkVHdhMnRWNURWTWRHU0RfRS01c0llZUdhSmNXNVhSNE0yLS1BbTd2MWZidm00b3U3NmxjdGxmU25MaEdya1YyWUlXbHpZdldkWjVTYXNsaGtzdnN0TzBDU3BQR1BzbmtkZjd2ekEyU3RqOG1xb21RdkhvVXdPUThHeWY5aERldzNGd2VlcWR5Uk5DV3IyTXhJRm5JN2VkX0IzVkhpOFl2bnhYc9IBpwJBVV95cUxNamU1WXNQemRJVVlIYjVpb1VwUXhBeGVGbElNbUtXU3JQWWMxeGo5cWdGYzVaeFNUWVpPZUM4UkRkdWpCcHoySElqWm9DaHI4aE1zSGFDbldVMWdRZnEzOElfeURvUWRsdlN3TDF3T2FDVUd4eUVvRHhwR0EtWHBxd29tVDIxS2NrRlpkc0hoSXlKVnJCVGVYT0dpdkFVZVpsSE9uWmNTRkxqTHozT3ROMEs3ZUdOX2FXTlZnYjdfTVlDNTI4WjVxcDlCbXdfbXFPWW0weFhRQ2pSdEczVXExMWNyOHo5WDJIRElBR055NVRCRkJCcjVhMjJteEoya2M3dUVHNVBmalBFT3QxTVFPdGFYcFh3cm1XV3hPaURfbTZYWHVVM2dv"
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digestSkip": {
         "at": "2026-12-06T18:43:14-03:00",
         "reason": "no se encontró una versión legible",
@@ -54070,7 +54823,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "Colombia firmó el Cuarto Protocolo de la Alianza del Pacífico, pensado para facilitar que sus mipymes accedan a los mercados de Chile, México y Perú, informó Semana el 4 de diciembre de 2026.",
         "body": [
@@ -54922,7 +55675,7 @@
           "author": ""
         }
       ],
-      "gnTried": "2026-12-22T21:57:07Z",
+      "gnTried": "2026-12-24T01:28:49Z",
       "digest": {
         "lead": "La solicitud de Panamá para sumarse a la Cámara Naviera Internacional (ICS) quedó estancada tras objeciones de la Asociación de Armadores de China, en medio de la disputa por los puertos de Balboa y Cristóbal, informó La Estrella de Panamá el 4 de diciembre.",
         "body": [
@@ -175853,573 +176606,6 @@
       ]
     },
     {
-      "id": "tarifas-de-flete-maritimo-intraasiatico-registran-alza-de-6-en-ultima-semana",
-      "datetime": "2026-10-24T13:00:16Z",
-      "date": "2026-10-24",
-      "firstSeen": "2026-10-25T17:51:33Z",
-      "title": "Tarifas de flete marítimo intraasiático registran alza de 6% en última semana",
-      "summary": "El Índice de Contenedores Intra-Asia de Drewry (IACI) subió 6% hasta los USD 1.459 por contenedor",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Logística",
-        "Transporte marítimo"
-      ],
-      "countries": [
-        "Global"
-      ],
-      "tags": [
-        "Fletes"
-      ],
-      "visual": "ship",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Logística y fletes",
-      "sources": [
-        {
-          "name": "PortalPortuario",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://portalportuario.cl/tarifas-de-flete-maritimo-intraasiatico-registran-alza-de-6-en-ultima-semana/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-25T17:51:33Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmJCVUFySkhkX19yVDNvcGdPQlI2YlJNcl9nLUNJMTk3R01uaXZQdXQ2MEJudHVRc2tSal9jVE90VjR1MXRWTTZEMlItNWlBcm9nOE9jQW9RZlRMdjFzTFZ2Z1lWRTJoS19qenFQRW9CNUs1UjRaWEIxV05UamN1Um1BY3Vndkc1ai0yZDAxeGxWM2ZPMC1SZkJ2Ti1SSUxscnpOVzRLRQ?oc=5",
-      "digest": {
-        "lead": "El índice de contenedores Intra-Asia de Drewry subió 6% en la última semana, hasta USD 1.459 por contenedor de 40 pies, y acumula un alza interanual de 188% desde comienzos de año, informó PortalPortuario.",
-        "body": [
-          "Las tarifas spot desde China se mantuvieron en general estables, salvo Shanghái–Busan, que subió 14% a USD 1.135, y Shanghái–Kaohsiung, que avanzó 8% a USD 1.313. La ruta Shanghái–Jebel Ali sigue en USD 8.451 por la situación en Medio Oriente. Entre los factores, la nota menciona el combustible caro, las tensiones entre Estados Unidos e Irán y un Brent cerca de USD 100 desde inicios de octubre.",
-          "Las esperas de buques aumentaron en Busan y Singapur y bajaron en Shanghái, Ningbo y Tanjung Pelepas; la Golden Week alivió la congestión al reducir volúmenes. Pacific International Lines lanzará el 5 de noviembre un servicio quincenal entre Singapur, Laem Chabang y Yakarta.",
-          "Drewry espera tarifas estables en las próximas semanas, aunque la llegada de nueva capacidad podría empujarlas."
-        ],
-        "at": "2026-10-25T15:50:00-03:00",
-        "basedOn": "https://portalportuario.cl/tarifas-de-flete-maritimo-intraasiatico-registran-alza-de-6-en-ultima-semana",
-        "words": 160
-      }
-    },
-    {
-      "id": "sociedad-urbana-villa-dolores-analizo-el-acuerdo-mercosur-union-europea-en-una-n",
-      "datetime": "2026-10-24T13:00:00Z",
-      "date": "2026-10-24",
-      "firstSeen": "2026-10-24T17:50:12Z",
-      "title": "Sociedad Urbana Villa Dolores analizó el acuerdo Mercosur-Unión Europea en una nueva edición de su ciclo Geopolítica",
-      "summary": "La subsecretaria de Relaciones Exteriores, Valeria Csukasi, y el economista Marcel Vaillant conversaron sobre el impacto del acuerdo comercial en un escenario internacional marcado por la competencia entre bloques",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Tratados y acuerdos",
-        "Geopolítica y comercio",
-        "Mercosur",
-        "Europa"
-      ],
-      "countries": [
-        "Unión Europea"
-      ],
-      "tags": [
-        "Mercosur"
-      ],
-      "visual": "treaty",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Mercosur",
-      "sources": [
-        {
-          "name": "BÚSQUEDA",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.busqueda.com.uy/sociales/sociedad-urbana-villa-dolores-analizo-el-acuerdo-mercosur-union-europea-una-nueva-edicion-su-ciclo-geopolitica-n5418620",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-24T17:50:12Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUFNLYnI0REV0dDQ1RjM2S0hYRlM4TWd2M3Q3TEM2bjk5eVZrYnlmdkR2bk9pT3BhdGpCWmo5Z1lhbVpCbEhPRWo1VURyNWl0SmJtODB0TlR5cXNsU0tjc1Z4R3JPcmdzZm03dm1wNHN5amd2OUgxbFBFYldUY0pqVjlYNk1OM0lzX194V180LUhSZG0xOU8tN1JKYWRERTBrWjhPWW1TMzVWREZLUTluazVYODMxbWhOQ2RUdGVha0ZUaDNQeXBZUHhSWVBDTEpiRDRQeHlkS29OMjJrVkZFa0hzamk1ZWVzcVMxUw?oc=5",
-      "digestSkip": {
-        "at": "2026-10-24T16:05:00-03:00",
-        "reason": "fuera de tema (crónica de evento social)"
-      }
-    },
-    {
-      "id": "elecciones-en-brasil-el-gobierno-apuesta-por-bolsonaro-para-impulsar-cambios-en",
-      "datetime": "2026-10-24T12:51:32Z",
-      "date": "2026-10-24",
-      "firstSeen": "2026-10-24T17:50:12Z",
-      "title": "Elecciones en Brasil: el Gobierno apuesta por Bolsonaro para impulsar cambios en el Mercosur",
-      "summary": "La Casa Rosada espera que una victoria de Flávio Bolsonaro frente a Lula permita acercar posiciones con Brasil y avanzar con la apertura comercial que promueve Javier Milei.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Argentina",
-        "Latinoamérica",
-        "Mercosur"
-      ],
-      "countries": [
-        "Argentina",
-        "Brasil"
-      ],
-      "tags": [
-        "Mercosur"
-      ],
-      "visual": "treaty",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Mercosur",
-      "sources": [
-        {
-          "name": "Diario Río Negro",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.rionegro.com.ar/politica/elecciones-en-brasil-el-gobierno-apuesta-por-bolsonaro-para-impulsar-cambios-en-el-mercosur-4770948/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-24T17:50:12Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ1llNW5PSFBZWklQamRYU1Rza2xhMGh3cy13dDhaRmZXbVdMSDgzbzUwblVsdzd5YktaQTNFWF8xV1NIeUJwZlRDOGdKZ2YyU0FPQUg2X0Jodlo5a3BNRlVLdVd2X21RN0lxYk1kTjQxLTFuQXpGa0lIM0JwUmNLUHp2LW9YZ0dyb045NjZMb3dSNWp6SzdCNGNpVElacmZmOW5rWG1NOTQwcnlxY01ROUxZaUlJRkI2X0pyNlYxVFF1bGU5RlJXdmVLbkpKWEtKckN30gHbAUFVX3lxTE9sM1pCalNyVDdXaDZpZTE5Nnp1aHJZQlNTTVl6aWpnUnFpZ3AzY0lzR09tdFdvYTZTSFlEX1ZEUEtMWlAzdWRSX1I5WkFIZVYyc0Z1U0FFR1JrYS10YjFvUEJ2RnZJelRmNTBHS2w1NE14T2t4aDY5QV9BS3dJOGVtdVNkTlM3VjU2Z1NmUVZVQmJfU2p6MEE0RTRxTHhLNXdCOTRhSVR1VFAwUE5rZ1hpZkFremdOZTE4M3VzYkZ0djBFNF9yc1kxV0RXQ1hURkRLNzVGOTkzWTVMSQ?oc=5",
-      "digestSkip": {
-        "at": "2026-10-24T16:05:00-03:00",
-        "reason": "el sitio no permite la lectura automática"
-      }
-    },
-    {
-      "id": "sudamerica-gana-espacio-en-el-mapa-naviero-mientras-china-diversifica-sus-export",
-      "datetime": "2026-10-24T12:10:59Z",
-      "date": "2026-10-24",
-      "firstSeen": "2026-10-24T13:53:53Z",
-      "title": "Sudamérica gana espacio en el mapa naviero mientras China diversifica sus exportaciones",
-      "summary": "",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Exportaciones",
-        "China",
-        "Asia"
-      ],
-      "countries": [
-        "China"
-      ],
-      "tags": [
-        "China"
-      ],
-      "visual": "customs",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Logística y fletes",
-      "sources": [
-        {
-          "name": "MasContainer",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://mascontainer.com/sudamerica-gana-espacio-en-el-mapa-naviero-mientras-china-diversifica-sus-exportaciones/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-24T13:53:53Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNlJIYVdjSXlZSDJKeVJ1bTc0eEFlMU5MRFpnSmZoOWxoMm1BcEZCSUpzY2hqS2gyMWVncEdwSUw5bE9CZVhCZ3hSNTF1SlNWSmtsYXIybFhxb0tYVjNJWW5YbUxrOXJURDJ2S2F2NDUwcExfbGhPMVkzUGIzdHBwcXdRYVlidlh4bmcwaTV6SVJIcDlUZWJGSFMzUktCUkRRZzBvLXl6bS1sa3NsRno5OXY0bw?oc=5",
-      "digestSkip": {
-        "at": "2026-10-24T13:30:00-03:00",
-        "reason": "repite el mismo hecho que la nota de Mundo Marítimo (capacidad naviera desplegada hacia América Latina)"
-      }
-    },
-    {
-      "id": "espana-adjudican-concesion-de-puerto-seco-vitoria-jundiz-a-ute-compuesta-por-aut",
-      "datetime": "2026-10-24T12:00:11Z",
-      "date": "2026-10-24",
-      "firstSeen": "2026-10-24T13:53:53Z",
-      "title": "España: Adjudican concesión de Puerto Seco Vitoria-Jundiz a UTE compuesta por autoridades portuarias de Bilbao y Pasaia",
-      "summary": "El Administrador de Infraestructuras Ferroviarias (Adif) adjudicó la concesión del Puerto Seco de Vitoria-Jundiz a la…",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Puertos",
-        "Europa"
-      ],
-      "countries": [
-        "España"
-      ],
-      "tags": [
-        "Puertos"
-      ],
-      "visual": "port",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "PortalPortuario",
-      "sources": [
-        {
-          "name": "PortalPortuario",
-          "type": "Medio especializado · Chile",
-          "url": "https://portalportuario.cl/espana-adjudican-concesion-de-puerto-seco-vitoria-jundiz-a-ute-compuesta-por-autoridades-portuarias-de-bilbao-y-pasaia/",
-          "primary": true,
-          "author": "Gabriel"
-        }
-      ],
-      "digest": {
-        "lead": "Adif adjudicó la concesión del puerto seco de Vitoria-Jundiz, en el País Vasco, a una UTE integrada por las autoridades portuarias de Bilbao y Pasaia, Medlog Spain Logistic e instituciones alavesas, según informó PortalPortuario.",
-        "body": [
-          "El contrato tiene una vigencia inicial de seis años y puede extenderse hasta veinte, de acuerdo con la Autoridad Portuaria de Bilbao. La UTE proyecta mover 300.000 unidades de transporte intermodal (UTI) en el primer sexenio: 15.000 el primer año, 45.000 el segundo y 60.000 por año entre el tercero y el sexto. Como referencia, la terminal manejó 4.723 UTI en 2025.",
-          "La instalación suma unos 55.000 metros cuadrados de explotación, con una losa de hormigón de 36.000 m² y tres vías en topera electrificadas en cabecera, sobre 7.000 m², destinadas a cargar y descargar trenes. Los adjudicatarios la presentan como un nodo clave para el transporte ferroviario de mercancías y el Corredor Atlántico; Jundiz integra además la Red Transeuropea de Transporte como punto de partida del tramo transfronterizo Vitoria-San Sebastián-Bayona-Burdeos."
-        ],
-        "at": "2026-10-24T13:30:00-03:00",
-        "basedOn": "https://portalportuario.cl/espana-adjudican-concesion-de-puerto-seco-vitoria-jundiz-a-ute-compuesta-por-autoridades-portuarias-de-bilbao-y-pasaia",
-        "words": 165
-      }
-    },
-    {
-      "id": "ccl-plantea-agenda-para-reducir-incertidumbre-aduanera-y-fortalecer-competitivid",
-      "datetime": "2026-10-24T11:01:59Z",
-      "date": "2026-10-24",
-      "firstSeen": "2026-10-24T13:53:53Z",
-      "title": "CCL plantea agenda para reducir incertidumbre aduanera y fortalecer competitividad de importadores",
-      "summary": "Especialistas de Perú, Argentina, Brasil y Colombia coincidieron en la necesidad de fortalecer la predictibilidad, la seguridad jurídica y el respeto a los derechos del importador para impulsar el comercio exterior y las inversiones.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Argentina",
-        "Importaciones",
-        "Aduanas",
-        "Latinoamérica"
-      ],
-      "countries": [
-        "Argentina",
-        "Brasil",
-        "Perú",
-        "Colombia"
-      ],
-      "tags": [],
-      "visual": "customs",
-      "impact": 2,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Comercio exterior Argentina",
-      "sources": [
-        {
-          "name": "La Cámara (CCL)",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://lacamara.pe/ccl-plantea-agenda-para-reducir-incertidumbre-aduanera-y-fortalecer-competitividad-de-importadores/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-24T13:53:53Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU19VSF9kbVZUUHhSS0FSSFFUWFVGQ0ZiWTYzZ2N3LThUX2lTVFRPLWxyTzBiTnpRRnpSWVU1bFlHcWVGajl2TFhyOEZVa20tN0lOLVFrRlZPVGdpcjl5SUlFN1JiU2hDUnNHUXNhMk9XWHFHbXZvYWFGZVFMS1huNFBKY2VySDJtbGd1TFZWUnd3aVJwQ0lGWlNZM09hLXpsMGN5bENxVVZNT0hkaFhYNmF0LVl3U09UeDhJ?oc=5",
-      "digest": {
-        "lead": "La Cámara de Comercio de Lima (CCL) reunió el 20 y 21 de octubre a especialistas de Perú, Argentina, Brasil y Colombia en su X Foro Internacional sobre Valoración Aduanera, centrado en los derechos del importador, según la revista La Cámara.",
-        "body": [
-          "El encuentro, organizado por el Gremio de Comercio Exterior (XCOM) de la CCL bajo el lema «Derechos del importador y agenda pendiente», repasó los cambios normativos, el control del valor en aduana, la predictibilidad y la seguridad jurídica. Entre los temas puntuales figuraron cómo acreditar el precio realmente pagado o por pagar y el uso de medios de pago en las importaciones.",
-          "Félix Yapur, segundo vicepresidente de la CCL, sostuvo que la subvaluación y el fraude deben enfrentarse con criterios técnicos consistentes, sin trasladar incertidumbre a las empresas formales. Oscar Vásquez, presidente del XCOM, agradeció la presencia de la superintendenta de la Sunat, Marilú Llerena, y destacó el diálogo permanente con la autoridad aduanera para canalizar las inquietudes de los importadores."
-        ],
-        "at": "2026-10-24T13:30:00-03:00",
-        "basedOn": "https://lacamara.pe/ccl-plantea-agenda-para-reducir-incertidumbre-aduanera-y-fortalecer-competitividad-de-importadores/",
-        "words": 162
-      }
-    },
-    {
-      "id": "canada-esta-notando-las-consecuencias-de-los-aranceles-de-trump-pero-esta-guerra",
-      "datetime": "2026-10-24T11:00:54Z",
-      "date": "2026-10-24",
-      "firstSeen": "2026-10-24T13:53:53Z",
-      "title": "Canadá está notando las consecuencias de los aranceles de Trump, pero esta guerra comercial no empezó de la noche a la mañana",
-      "summary": "Donald , presidente: El enfrentamiento comercial de Trump con Canadá se centra en los productos lácteos, la madera y el acceso al mercado, lo que reaviva tensiones que llevan décadas entre economías aliadas.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Aranceles",
-        "Geopolítica y comercio",
-        "Estados Unidos"
-      ],
-      "countries": [
-        "Estados Unidos",
-        "Canadá"
-      ],
-      "tags": [
-        "Aranceles",
-        "Estados Unidos"
-      ],
-      "visual": "customs",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Aranceles y comercio internacional",
-      "sources": [
-        {
-          "name": "Fox News",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://noticias.foxnews.com/politics/canada-feeling-pain-trumps-tariffs-trade-fight-didnt-start-overnight",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-24T13:53:53Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaC1LY0hHa2lmTDl2bmRQQ1k2YXZBRUNMdkhGaklBT094djlVb3lxUFhkaUlJYXI4T0ctRGJEcURDMlFQWjc4eTFVQkdMR1hPNThOdTJmczNGX2pUZTdKVVZLb3dXQlV2VUZac3hCbTFnc3JIM09TenNYMG1WQUhjbG51c2dEd0gzMDlWWjZjNlFoX2FaazdoeTVKV1ZrMzZHVHJCcXFyX1pzZ9IBrwFBVV95cUxNdFJjZ3d6R0xKV0FsMXRCdlM3enU4cVZSZVhZZkpMR200QV9rbFNNcWpFUjZLTk81czItd3hJRU44c3lCT1dkOFd5YXpCbWZ6R1NReGpIcW0tczhSLWc4X0t0TG5HVVlEd2NpWUV2ekxNVFhJVFRNRmc0MGxrYm84aUZSUHNCSkZuLVFta3NCZGd2b0FybVoyd1dpTkUtMzByUVYxb2s2NmNGV1BHRmFR?oc=5",
-      "digest": {
-        "lead": "La guerra comercial entre Estados Unidos y Canadá alcanza unos US$ 20.000 millones en bienes con aranceles elevados y ya pega en exportaciones y precios canadienses, según un análisis de Amanda Macias publicado por Fox News el 24 de octubre.",
-        "body": [
-          "La nota señala que las ventas externas de acero de Canadá cayeron aproximadamente a la mitad desde que rigen los aranceles y que, según el Banco de Canadá, las de madera estaban a comienzos de año un 20% por debajo de 2024. En agosto, los precios al consumidor subían 3% interanual, con alimentos en 2,8% y transporte en 7,5%; el banco central estima que los bienes alcanzados por represalias aumentaron unos 6% más que productos comparables.",
-          "El artículo recuerda que las disputas de fondo, como lácteos, madera blanda y acceso a mercados, vienen de lejos, aunque antes de 2025 más del 99% del comercio bilateral no pagaba aranceles. David Clement, del Consumer Choice Center, considera válidos los reclamos estadounidenses sobre lácteos; Scott Lincicome, del Cato Institute, afirma que la administración Trump se negó hasta ahora a cerrar un acuerdo."
-        ],
-        "at": "2026-10-24T13:30:00-03:00",
-        "basedOn": "https://www.foxnews.com/politics/canada-feeling-pain-trumps-tariffs-trade-fight-didnt-start-overnight",
-        "words": 179
-      }
-    },
-    {
-      "id": "buque-portacontenedores-ym-wayfinder-atraca-en-terminal-internacional-de-tan-can",
-      "datetime": "2026-10-24T10:06:31Z",
-      "date": "2026-10-24",
-      "firstSeen": "2026-10-25T01:56:55Z",
-      "title": "Buque portacontenedores YM WAYFINDER atraca en terminal internacional de Tan Cang-Cai Mep",
-      "summary": "",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Transporte marítimo",
-        "Puertos"
-      ],
-      "countries": [
-        "Global"
-      ],
-      "tags": [
-        "Contenedores"
-      ],
-      "visual": "port",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Logística y fletes",
-      "sources": [
-        {
-          "name": "Vietnam+ (VietnamPlus)",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://es.vietnamplus.vn/buque-portacontenedores-ym-wayfinder-atraca-en-terminal-internacional-de-tan-cang-cai-mep-post244049.vnp",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-25T01:56:55Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV2kxNF9zaE5zRkpHb0RCWnl5ZlRid19zaFoxMG1nMnRtckYyb1dQNGx2N2g1RjBhTVdLX25UdENoeEp5TmRwYXZoUmdXRTVOQ0hNTHRhNWpBcms5cWwwYWVNbmZEYzFPcUhxdkNfNHdaTUdkazZvM3g0OTJHcWJzNlJiTmxrN2hCcEt2UEhYRmRZRkk3MDVVeHZSb2JLUFBmXy1mb3RBT3YxWXo3aHVLUjRnbHBoQjlaQUgyWG8xMDRWanQyN2kyREFn?oc=5",
-      "digest": {
-        "lead": "El portacontenedores YM Wayfinder, de la naviera Yang Ming, atracó por primera vez en la Terminal Internacional Tan Cang-Cai Mep, en el sur de Vietnam, informó VietnamPlus con datos de la agencia VNA.",
-        "body": [
-          "El buque mide unos 365 metros de eslora, tiene un peso muerto de 159.374 toneladas y capacidad para cerca de 15.500 TEU. Cuenta con motores duales que pueden usar gas natural licuado o fuelóleo bajo en azufre. Opera en el servicio EC2 de Premier Alliance, que une Vietnam con América del Norte y hace escala en Cai Mep, Yantian, Ningbo, Shanghái, Busan, Manzanillo, Savannah, Charleston, Norfolk, Halifax y Singapur.",
-          "Según la nota, Yang Ming recibirá desde 2026 cinco buques de este tipo a GNL y encargó otros siete de unos 16.000 TEU para 2028-2029, preparados para usar amoníaco en el futuro. Kevin Wang, director de Operaciones y Logística de Yang Ming Vietnam, valoró la capacidad y la coordinación de la terminal, y el operador Tan Cang Sai Gon dijo que seguirá aplicando tecnologías amigables con el ambiente, en línea con la meta vietnamita de cero emisiones netas para 2050."
-        ],
-        "at": "2026-10-25T00:55:58-03:00",
-        "basedOn": "https://es.vietnamplus.vn/buque-portacontenedores-ym-wayfinder-atraca-en-terminal-internacional-de-tan-cang-cai-mep-post244049.vnp",
-        "words": 182
-      }
-    },
-    {
-      "id": "msc-conecta-su-naviera-con-el-puerto-de-paracas-la-primera-campana-de-uva-del-nu",
-      "datetime": "2026-10-24T10:00:00Z",
-      "date": "2026-10-24",
-      "firstSeen": "2026-10-25T01:56:55Z",
-      "title": "MSC conecta su naviera con el Puerto de Paracas: la primera campaña de uva del nuevo dueño",
-      "summary": "Un buque de la propia MSC, que controla TiL, inauguró la temporada 2026-2027 en el terminal de Pisco con carga de Siembra Alta y Sociedad Agrícola 3P.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Transporte marítimo",
-        "Puertos"
-      ],
-      "countries": [
-        "Global"
-      ],
-      "tags": [
-        "Puertos"
-      ],
-      "visual": "port",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Logística y fletes",
-      "sources": [
-        {
-          "name": "Gestión",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://gestion.pe/economia/empresas/puerto-de-paracas-en-manos-de-til-asi-arranco-su-primera-temporada-de-uva-noticia/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-25T01:56:55Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVUgwSmlGZHFBWGJUYTQzbE8wYUtWeGxVYmlESUg1SUVpX29sLUcwSVZqb09DWlNKNWRDMUNFTUtiaERRR0JldVFPRkwwNWliUEJKdU4xdW1wNzFrMXRWTDBBRGs5by1leEZ6V3dSWHNuTlEweVFUMUk0ODVyaVFORVN3VGZvRHFvNS1GaDlTUzNNZFdYeGp4aXgyV3ZDZXJfM21IU1NrMjRNa3c3WWw1TmhSYUxtblAycnQ0?oc=5",
-      "digest": {
-        "lead": "El Terminal Portuario Paracas, en Pisco (Ica, Perú), inició la temporada de exportación de uva 2026-2027, la primera desde que pasó a manos de Terminal Investment Limited (TiL), el brazo portuario de MSC, informó el diario Gestión.",
-        "body": [
-          "La recalada inaugural fue del MSC Müge, un portacontenedores nuevo del servicio Northwest Continent, que movilizó más de 200 contenedores con fruta, los primeros de Siembra Alta y Sociedad Agrícola 3P, y repuso 250 vacíos. El puerto anticipó una temporada «exigente». Según el Ministerio de Transportes, la terminal atiende cerca del 40% del mercado agroindustrial peruano.",
-          "Los anteriores dueños, Servinoga, Pattac y Tucumann, acordaron en diciembre de 2025 vender la concesión a TiL por cerca de USD 200 millones, según fuentes citadas por el medio, e Indecopi aprobó la operación en febrero sin condiciones. TiL pertenece en 70% a MSC, 20% a Global Infrastructure Partners y 10% al fondo GIC de Singapur.",
-          "En mayo, TiL presentó un plan de más de USD 33 millones para sumar dos grúas RTG y dos STS, con el fin de atender una demanda que podría llegar a 143.574 TEU anuales."
-        ],
-        "at": "2026-10-25T00:55:58-03:00",
-        "basedOn": "https://gestion.pe/economia/empresas/puerto-de-paracas-en-manos-de-til-asi-arranco-su-primera-temporada-de-uva-noticia/",
-        "words": 183
-      }
-    },
-    {
-      "id": "el-senor-trump-espera-alcanzar-un-acuerdo-comercial-con-canada-y-mexico",
-      "datetime": "2026-10-24T09:34:32Z",
-      "date": "2026-10-24",
-      "firstSeen": "2026-10-24T09:56:15Z",
-      "title": "El señor Trump espera alcanzar un acuerdo comercial con Canadá y México.",
-      "summary": "(HTV) - El 23 de octubre, el presidente estadounidense Donald Trump expresó optimismo sobre las perspectivas de las negociaciones comerciales en América del Norte, diciendo que Washington estaba cerca de llegar a un acuerdo con México, mientras que Canadá también estaba trabajando para encontrar un acuerdo con Estados…",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Tratados y acuerdos",
-        "Latinoamérica",
-        "Estados Unidos"
-      ],
-      "countries": [
-        "México",
-        "Estados Unidos",
-        "Canadá"
-      ],
-      "tags": [
-        "Estados Unidos"
-      ],
-      "visual": "treaty",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Aranceles y comercio internacional",
-      "sources": [
-        {
-          "name": "vietnam.vn",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.vietnam.vn/es/ong-trump-ky-vong-dat-thoa-thuan-thuong-mai-voi-canada-va-mexico",
-          "primary": true,
-          "author": ""
-        },
-        {
-          "name": "شبكة تواصل الإخبارية",
-          "type": "También publicó esta noticia",
-          "url": "https://twaslnews1.twaslnews.com/6505525/",
-          "alsoIn": true,
-          "title": "El señor Trump espera alcanzar un acuerdo comercial con Canadá y México."
-        },
-        {
-          "name": "سانا",
-          "type": "También publicó esta noticia",
-          "url": "https://sana.sy/es/world/2339879/",
-          "alsoIn": true,
-          "title": "Trump confía en alcanzar pronto un acuerdo comercial con Canadá"
-        }
-      ],
-      "gnTried": "2026-10-24T09:56:15Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1FXckU2VjVzaDUtNkN6OC1vNVhXUEZTRFNNNlRpbDgyYVZ1c3M5QS1oVUJOTmZNaU1FMGxSYnB5M0p4azVsZm5uZmI0SWhQUnM2bnZvVE5tT2VlUlVHZ1FxeVpqN1RFVEJtR3NsQm84RFFsVDdScjdpdWJ0bjJnVGIxTjFFSXpQNFVXVmZyQ0RRX3Bs?oc=5",
-      "aliasUrls": [
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBodU5KN2Y5TUN2cXFhQzhYNkwya1J5SmlJZkFJdDczb21tdWxuU1k0cXY2LVNhUWVLWVhKVUNNMXU3UjBuSXdvLQ",
-        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51Smk3RVJIRWQxNVRTaHE4UDAyVzJmX3g5MkNZd1Q5R2c2aS1HclJvQklOazhNZldrOG9uSTM3TEplNUU1blYtNFJ0aFJTMXRFd0h3",
-        "https://sana.sy/es/world/2339879",
-        "https://twaslnews1.twaslnews.com/6505525"
-      ],
-      "mergedIds": [
-        "el-senor-trump-espera-alcanzar-un-acuerdo-comercial-con-canada-y-mexico-2",
-        "trump-confia-en-alcanzar-pronto-un-acuerdo-comercial-con-canada"
-      ],
-      "digestSkip": {
-        "at": "2026-10-24T09:48:39-03:00",
-        "reason": "repite el mismo hecho que la nota de El Buen Tono (declaraciones de Trump del 23/10 sobre acuerdos con México y Canadá)"
-      }
-    },
-    {
-      "id": "los-escenarios-para-uruguay-ante-un-posible-cambio-de-gobierno-en-brasil-flexibi",
-      "datetime": "2026-10-24T03:10:15Z",
-      "date": "2026-10-24",
-      "firstSeen": "2026-10-24T09:56:15Z",
-      "title": "Los escenarios para Uruguay ante un posible cambio de gobierno en Brasil: flexibilización del Mercosur, Focem y vínculo con Estados Unidos",
-      "summary": "Orsi afirmó que Uruguay “tiene que tener la mejor relación” con Brasil “cualquiera sea el resultado”, y el canciller Lubetkin dijo que no cree que un cambio de signo político en ese país “afecte para nada al Mercosur”",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Latinoamérica",
-        "Mercosur",
-        "Estados Unidos"
-      ],
-      "countries": [
-        "Brasil",
-        "Uruguay",
-        "Estados Unidos"
-      ],
-      "tags": [
-        "Mercosur",
-        "Estados Unidos"
-      ],
-      "visual": "treaty",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Mercosur",
-      "sources": [
-        {
-          "name": "la diaria",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://ladiaria.com.uy/politica/articulo/2026/10/los-escenarios-para-uruguay-ante-un-posible-cambio-de-gobierno-en-brasil-flexibilizacion-del-mercosur-focem-y-vinculo-con-eeuu/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-24T09:56:15Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQdU1LZHpSUkthRlBjTkdiWDkzeGxJbmRmaWk5czhPQ2ZIX1hONUhVM25GYW9BVC1XOG5lUzJ5V250SEViTXJrcFl5eE1qejVmU1VjY2I0WVMyck00TFRtMkF3S2lVWUlraUEwS29KNDVxT05EbE50LV9acmJ3UTlTQ1RJMnFxWGNSUkFPWG16RTRRS3JvcFZNUzEzZlNyYmZRZFlvdHJ2TkItUGsxR3VQR24yREZfTG1faTE4d0pJWWNYWlpSY0F0UE1WTFhKVlVvNGdxY21HcXFtRVhXSW92bHpUdEpwUnljVTQxLWZNYUk5S1J5VTRSNktnTDZNQ2FCQjJmOG9BQTTSAZgCQVVfeXFMT0JfdmZPbkRIdHJNczVZMDg0QkN4R3dRdkN3b01sZDUxZVI4QlBvMS0tQ2ZKNFE5OUVxSXhIdkt5d2hCc0VSQndRZEYtXzl3RFhONjlRV1pVdGhnbXVHdzdzSDIzWktObXdvSDFwbnZlNm1wOW5DdXdVQnBCbjFqaF82cW9zZHVhbFJ6MFloTUUyanlLRjNDdzhZTW8ySXFIZXU2aVZCUDlPdnpHVTktZVlMeHFYVDRKNEUyVllJck1wcU9TVUxGek55OWxfMmJXNS1OMUJVaV9BSlpZWU90dDBGdHJtcmpsb2otZElpdlF4T21yTlJ3VkZJTDF3bVd1dno3TXZXYzYtOVlybTM0NmdGTWxIX1U2Zw?oc=5",
-      "digestSkip": {
-        "at": "2026-10-24T13:30:00-03:00",
-        "reason": "muro de pago: solo se ve el comienzo del artículo"
-      }
-    },
-    {
-      "id": "las-exportaciones-record-no-son-todo-para-la-economia",
-      "datetime": "2026-10-24T03:01:32Z",
-      "date": "2026-10-24",
-      "firstSeen": "2026-10-24T09:56:15Z",
-      "title": "Las exportaciones récord no son todo para la economía",
-      "summary": "El flujo histórico de divisas generado por el campo y por el sector energético convive con fuertes dificultades sociales y desocupación en centros urbanos.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Exportaciones"
-      ],
-      "countries": [
-        "Argentina"
-      ],
-      "tags": [],
-      "visual": "customs",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Exportaciones Argentina",
-      "sources": [
-        {
-          "name": "La Voz del Interior",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.lavoz.com.ar/opinion/editorial/exportaciones-record-economia_0_tDmuK041Oj.html",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-24T09:56:15Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX04wMTkzY21oWFBOTGpBWXFZanBhTEp1b1dOQzNVc3lEZFhzTHpDWnhnN1hNZXJZSVFITW96bnZ2Qk9KY25RNnNwVGJwUEJOZkhJTGlMSVR6ZEI4dXBOVnNwTXVrYVljU2poNE41YUhxekxZNVFlT3ctRXh6WGZaYjU3WEtlcDFlLUVJbkFUT0dYYXgw?oc=5",
-      "digestSkip": {
-        "at": "2026-10-24T16:05:00-03:00",
-        "reason": "no se pudo abrir la fuente (la herramienta de lectura no permitió acceder a la página)"
-      }
-    },
-    {
       "id": "quirno-acuerdo-mercosur-ue-argentina-60-por-ciento-preferencias-2800-millones",
       "date": "2026-10-24",
       "kind": "noticia",
@@ -176753,307 +176939,6 @@
         "ypf-proyecta-un-diciembre-historico-en-exportaciones-de-petroleo-y-argentina-ent",
         "ypf-preve-que-argentina-se-convierta-en-exportadora-neta-de-energia-a-partir-de"
       ]
-    },
-    {
-      "id": "portcastello-se-consolida-como-puerto-espanol-que-mas-crece-en-mercancia-general",
-      "datetime": "2026-10-24T02:30:10Z",
-      "date": "2026-10-23",
-      "firstSeen": "2026-10-24T09:56:15Z",
-      "title": "PortCastelló se consolida como puerto español que más crece en mercancía general",
-      "summary": "PortCastelló cerró el tercer trimestre del año rozando los 15 millones de toneladas movidas, lo que…",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Puertos"
-      ],
-      "countries": [
-        "Global"
-      ],
-      "tags": [
-        "Puertos"
-      ],
-      "visual": "port",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "PortalPortuario",
-      "sources": [
-        {
-          "name": "PortalPortuario",
-          "type": "Medio especializado · Chile",
-          "url": "https://portalportuario.cl/portcastello-se-consolida-como-puerto-espanol-que-mas-crece-en-mercancia-general/",
-          "primary": true,
-          "author": "Diego Hermosilla"
-        }
-      ],
-      "digestSkip": {
-        "at": "2026-10-24T09:48:39-03:00",
-        "reason": "repite el mismo hecho que la nota de PortalPortuario (movimiento de PortCastelló enero-septiembre)"
-      }
-    },
-    {
-      "id": "valenciaport-impulsa-sus-exportaciones-en-septiembre-y-aumenta-en-5-48-el-movimi",
-      "datetime": "2026-10-24T02:00:23Z",
-      "date": "2026-10-23",
-      "firstSeen": "2026-10-24T02:01:04Z",
-      "title": "Valenciaport impulsa sus exportaciones en septiembre y aumenta en 5,48 % el movimiento de contenedores",
-      "summary": "Las exportaciones de Valenciaport han crecido 5,68 % durante el pasado mes de septiembre, mientras que…",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Exportaciones",
-        "Transporte marítimo",
-        "Europa"
-      ],
-      "countries": [
-        "España"
-      ],
-      "tags": [],
-      "visual": "container",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "PortalPortuario",
-      "sources": [
-        {
-          "name": "PortalPortuario",
-          "type": "Medio especializado · Chile",
-          "url": "https://portalportuario.cl/valenciaport-impulsa-sus-exportaciones-en-septiembre-y-aumenta-en-548-el-movimiento-de-contenedores/",
-          "primary": true,
-          "author": "cmeza"
-        }
-      ],
-      "digest": {
-        "lead": "El puerto de Valencia movió 498.837 TEU en septiembre, 5,48% más que un año antes, con subas de 5,68% en exportaciones y de 11,68% en importaciones, según datos de su autoridad portuaria que publicó PortalPortuario.",
-        "body": [
-          "En toneladas, el mes cerró con 6,6 millones, un alza de 2,05%. El acumulado de enero a septiembre, en cambio, sigue en baja: 59,2 millones de toneladas (−2,13%) y 4,2 millones de TEU (−0,91%). Por tipo de carga crecieron los graneles sólidos (+4,58%), los líquidos (+0,85%) y la carga general no contenerizada (+2,40%), mientras que la contenerizada retrocedió 3,80%.",
-          "China sigue como primer mercado por contenedores en los nueve meses, con 714.691 TEU y un salto de 15,07%. Detrás aparecen Estados Unidos (246.237 TEU, −14,71%), Argelia (225.257, −7,22%) y Turquía (142.081, −18,98%).",
-          "El informe también registra 404.543 vehículos movidos como mercancía entre enero y septiembre (+8,77%) y una caída de 12,45% en pasajeros, hasta 1.152.887."
-        ],
-        "at": "2026-10-24T10:30:00-03:00",
-        "basedOn": "https://portalportuario.cl/valenciaport-impulsa-sus-exportaciones-en-septiembre-y-aumenta-en-548-el-movimiento-de-contenedores",
-        "words": 150
-      }
-    },
-    {
-      "id": "astillero-hengli-heavy-industries-se-adjudica-contratos-para-construir-52-portac",
-      "datetime": "2026-10-24T01:30:31Z",
-      "date": "2026-10-23",
-      "firstSeen": "2026-10-24T02:01:04Z",
-      "title": "Astillero Hengli Heavy Industries se adjudica contratos para construir 52 portacontenedores con propulsión dual",
-      "summary": "El astillero Hengli Heavy Industries llegó a un acuerdo con distintas navieras para la construcción de…",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Tratados y acuerdos",
-        "Transporte marítimo"
-      ],
-      "countries": [
-        "Global"
-      ],
-      "tags": [
-        "Contenedores"
-      ],
-      "visual": "container",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "PortalPortuario",
-      "sources": [
-        {
-          "name": "PortalPortuario",
-          "type": "Medio especializado · Chile",
-          "url": "https://portalportuario.cl/astillero-hengli-heavy-industries-se-adjudica-contratos-para-construir-52-portacontenedores-con-propulsion-dual/",
-          "primary": true,
-          "author": "Gabriel"
-        }
-      ],
-      "aliasUrls": [
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVEFjSC1rdjhkekpmcU9DbWltd0x1WEVFRlpENmhWaDZJdHk3T0xOTXpnSkNoajhpS0wxZnJ3SGVlR0drYXNjR29WYUx2S0xRMVNERGcydGNjNnNmdVEydWc2QW04NU15VEFMd094SWFlTUExY1pMLU1lSnZNcUw1Sk9VRDNORjZhcUFOVERUNDRadFZtUjk3N2VpRFNJQmQ1bW1POEFPU215MFNyZ0hfbHRpMllBOXVXcDU2aG9GRWd6ZkZsakVvU2RIaDZPM2dZa0lYd2ZB"
-      ],
-      "digest": {
-        "lead": "El astillero chino Hengli Heavy Industries cerró contratos con varias navieras para construir 52 portacontenedores de gran porte con propulsión dual a gas natural licuado (GNL), informó PortalPortuario el 23 de octubre.",
-        "body": [
-          "El pedido se reparte en tres tamaños: 20 buques de 19.000 TEU, 12 de 22.000 TEU y 20 de 24.000 TEU. Según el comunicado que cita el medio, los motores principales y los tanques de GNL serán desarrollados y fabricados por el propio astillero, y la serie cumplirá las normas ambientales internacionales más recientes, con menores emisiones de carbono por contenedor transportado.",
-          "La nota no identifica a las navieras compradoras ni informa el valor de los contratos o los plazos de entrega. Como antecedente, el medio recuerda que la semana anterior Hengli había botado dos portacontenedores de 21.000 TEU propulsados a GNL."
-        ],
-        "at": "2026-10-24T10:30:00-03:00",
-        "basedOn": "https://portalportuario.cl/astillero-hengli-heavy-industries-se-adjudica-contratos-para-construir-52-portacontenedores-con-propulsion-dual",
-        "words": 134
-      }
-    },
-    {
-      "id": "cosco-shipping-offshore-bautiza-su-segundo-buque-gasero-tipo-vlcg",
-      "datetime": "2026-10-24T00:00:40Z",
-      "date": "2026-10-23",
-      "firstSeen": "2026-10-24T02:01:04Z",
-      "title": "Cosco Shipping Offshore bautiza su segundo buque gasero tipo VLCG",
-      "summary": "Cosco Shipping Offshore realizó la ceremonia de bautizo de su segundo buque de la serie de…",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Transporte marítimo"
-      ],
-      "countries": [
-        "Global"
-      ],
-      "tags": [],
-      "visual": "ship",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "PortalPortuario",
-      "sources": [
-        {
-          "name": "PortalPortuario",
-          "type": "Medio especializado · Chile",
-          "url": "https://portalportuario.cl/cosco-shipping-offshore-bautiza-su-segundo-buque-gasero-tipo-vlcg/",
-          "primary": true,
-          "author": "Gabriel"
-        }
-      ],
-      "digest": {
-        "lead": "Cosco Shipping Offshore bautizó el Chang'anyuan, el segundo buque de su serie de grandes gaseros (VLGC), con propulsión dual a gas licuado de petróleo y capacidad para transportar amoníaco, informó PortalPortuario.",
-        "body": [
-          "La nave tiene 229,9 metros de eslora y 32,25 metros de manga, y lleva tanques de carga independientes tipo A, con clasificación de la Sociedad de Clasificación de China y de Lloyd's Register. Usa GLP como combustible, lo que según la empresa reduce las emisiones de carbono y de óxidos de azufre, y puede cargar una amplia gama de gases licuados.",
-          "La compañía presenta el buque como parte de la transición hacia una operación más limpia y como respuesta a la demanda mundial de transporte de amoníaco. De acuerdo con lo que recoge el medio, la incorporación reforzará la flota china de gas licuado y su competitividad en los mercados de GLP y gases químicos, en línea con la estrategia de «doble carbono» del país. La nota no precisa fechas de entrega ni el destino comercial de la nave."
-        ],
-        "at": "2026-10-24T10:30:00-03:00",
-        "basedOn": "https://portalportuario.cl/cosco-shipping-offshore-bautiza-su-segundo-buque-gasero-tipo-vlcg",
-        "words": 170
-      }
-    },
-    {
-      "id": "que-marca-la-diferencia-en-la-logistica-de-america-latina",
-      "datetime": "2026-10-23T23:52:34Z",
-      "date": "2026-10-23",
-      "firstSeen": "2026-10-24T02:01:04Z",
-      "title": "¿Qué marca la diferencia en la logística de América Latina?",
-      "summary": "",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Logística"
-      ],
-      "countries": [
-        "Argentina"
-      ],
-      "tags": [],
-      "visual": "globe",
-      "impact": 1,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Comercio exterior Argentina",
-      "sources": [
-        {
-          "name": "MasContainer",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://mascontainer.com/que-marca-la-diferencia-en-la-logistica-de-america-latina/",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-24T02:01:04Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNnBjSVFIYXZGR2pzLUNLMTE3YzdfTW1lXzlKMGYwdUtwQXh0LTBSczRWTko3STBpVS00UUZ2aVVNNXp2S1Y3dmRnTmtvaW1tVkZpWldNOXBVeFRQQ3htS05yTXhMREZPSzE4WkZoMDZSUk83VUw3NGZfSmd0SlJ1SGo4R244SGliT0U0?oc=5",
-      "digest": {
-        "lead": "Un análisis publicado por MasContainer el 23 de octubre sostiene que la productividad logística es uno de los principales desafíos de América Latina y el Caribe, y que la ventaja competitiva surge de combinar tecnología, talento, infraestructura y colaboración.",
-        "body": [
-          "El texto, de tono analítico, señala que las brechas de infraestructura, las diferencias de eficiencia operativa y los costos de transporte siguen limitando la competitividad regional, aunque reconoce avances en digitalización y modernización portuaria. Para respaldarlo cita a la CEPAL, que identifica desde hace años la infraestructura, la conectividad y la facilitación del comercio como obstáculos estructurales.",
-          "También menciona un estudio del BID sobre transformación digital del transporte: siete de cada diez organizaciones encuestadas tenían una estrategia digital, pero el uso de inteligencia artificial y robótica todavía es incipiente. Y recuerda que el Índice de Desempeño Logístico del Banco Mundial pone el foco en la confiabilidad, la infraestructura y la rapidez para mover mercancías.",
-          "La conclusión del medio es que no hay una receta única para toda la región y que la capacidad de adaptación pesa tanto como la inversión."
-        ],
-        "at": "2026-10-24T10:30:00-03:00",
-        "basedOn": "https://mascontainer.com/que-marca-la-diferencia-en-la-logistica-de-america-latina/",
-        "words": 179
-      }
-    },
-    {
-      "id": "academico-plantea-que-recuperacion-de-productividad-portuaria-en-chile-requiere",
-      "datetime": "2026-10-23T23:43:21Z",
-      "date": "2026-10-23",
-      "firstSeen": "2026-10-24T02:01:04Z",
-      "title": "Académico plantea que recuperación de productividad portuaria en Chile requiere inversión y mayor coordinación logística",
-      "summary": "El consejero del Consejo de Políticas de Infraestructura (CPI) y académico de la Pontificia Universidad Católica…",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Logística",
-        "Puertos",
-        "Latinoamérica"
-      ],
-      "countries": [
-        "Chile"
-      ],
-      "tags": [],
-      "visual": "globe",
-      "impact": 1,
-      "affectsArgentina": false,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "PortalPortuario",
-      "sources": [
-        {
-          "name": "PortalPortuario",
-          "type": "Medio especializado · Chile",
-          "url": "https://portalportuario.cl/academico-plantea-que-recuperacion-de-productividad-portuaria-en-chile-requiere-inversion-y-mayor-coordinacion-logistica/",
-          "primary": true,
-          "author": "admin"
-        }
-      ],
-      "digest": {
-        "lead": "Álvaro Peña, consejero del Consejo de Políticas de Infraestructura y académico de la PUCV, planteó que recuperar la productividad de los puertos chilenos exige inversión, mantenimiento y mejor coordinación de la cadena logística, según PortalPortuario.",
-        "body": [
-          "Peña respondió a Maximiliano Alcorta, gerente regional de MSC para la costa oeste, quien había reportado una caída del rendimiento de los terminales de 74 a 56 movimientos por hora. El académico calificó el dato como «una señal relevante», pero advirtió que debe compararse en condiciones equivalentes: tipo y tamaño de la carga, porte de la nave, grúas asignadas y forma de contar las horas.",
-          "Según su análisis, un buque puede ser atendido con equipos eficientes y aun así quedarse más tiempo por descoordinaciones entre muelle, patios, transporte terrestre y servicios de control. Por eso propone medir la permanencia total de las naves, esperas incluidas, registrar las detenciones por causa y duración, separar las demoras evitables de las justificadas por seguridad y alinear los horarios de los servicios críticos con la programación de los buques.",
-          "Para Peña, mejorar ese indicador daría más certeza a exportadores, importadores y transportistas."
-        ],
-        "at": "2026-10-24T10:30:00-03:00",
-        "basedOn": "https://portalportuario.cl/academico-plantea-que-recuperacion-de-productividad-portuaria-en-chile-requiere-inversion-y-mayor-coordinacion-logistica",
-        "words": 183
-      }
-    },
-    {
-      "id": "herrera-ahuad-califico-al-sem-como-una-aduana-paralela-y-sostuvo-que-perjudica-a",
-      "datetime": "2026-10-23T23:20:19Z",
-      "date": "2026-10-23",
-      "firstSeen": "2026-10-25T13:54:45Z",
-      "title": "Herrera Ahuad calificó al SEM como una “aduana paralela” y sostuvo que perjudica a comerciantes y consumidores",
-      "summary": "El diputado Herrera Ahuad busca reformar el Sistema de Estacionamiento Medido (SEM) en Posadas con un enfoque que beneficie al consumo.",
-      "body": [],
-      "keyData": [],
-      "topics": [
-        "Aduanas"
-      ],
-      "countries": [
-        "Argentina"
-      ],
-      "tags": [],
-      "visual": "customs",
-      "impact": 2,
-      "affectsArgentina": true,
-      "kind": "noticia",
-      "label": "Automática",
-      "feed": "Google Noticias · Aduana e importaciones Argentina",
-      "sources": [
-        {
-          "name": "Canal Doce Misiones",
-          "type": "Medio · vía Google Noticias",
-          "url": "https://www.canal12misiones.com/noticias-de-misiones/politica-politica/herrera-ahuad-sem-proyecto-posadas",
-          "primary": true,
-          "author": ""
-        }
-      ],
-      "gnTried": "2026-10-25T13:54:45Z",
-      "gnUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUmVaQnVRZmU0eVJ1WkpxRWNRcmxvQ0xjNEZDaXlwbmRfd1J2SXc5RFNlelZIZGRSZGs2enBoV25ubGJSQnBHQkJkQ2U0cnZmV21vYmJqVFFjanpEV1NDblJQeGlIS3lIcEVLaDNnZFJ5R3RMMlVQSlJzNFFLZFhYV3cxaXNxX0UxSWRDcEliempzZw?oc=5",
-      "digestSkip": {
-        "at": "2026-10-25T15:50:00-03:00",
-        "reason": "fuera de tema (estacionamiento medido municipal de Posadas)"
-      }
     },
     {
       "id": "maiz-exportaciones-record-marzo-octubre-34-2-millones-toneladas-bcr-ucrania-brasil",
@@ -189593,7 +189478,7 @@
     }
   ],
   "ingestion": {
-    "ranAt": "2026-12-23T19:36:05Z",
+    "ranAt": "2026-12-24T01:28:49Z",
     "sources": [
       {
         "source": "OMC · Organización Mundial del Comercio",
@@ -189618,7 +189503,7 @@
         "url": "https://portalportuario.cl/feed/",
         "ok": true,
         "items": 15,
-        "added": 10,
+        "added": 8,
         "updated": 0,
         "skipped": 5
       },
@@ -189626,19 +189511,19 @@
         "source": "Google Noticias · Comercio exterior Argentina",
         "url": "https://news.google.com/rss/search?q=%22comercio+exterior%22+Argentina+when:2d&hl=es-419&gl=AR&ceid=AR:es-419",
         "ok": true,
-        "items": 60,
+        "items": 59,
         "added": 4,
         "updated": 0,
-        "skipped": 43
+        "skipped": 40
       },
       {
         "source": "Google Noticias · Aduana e importaciones Argentina",
         "url": "https://news.google.com/rss/search?q=(aduana+OR+importaciones+OR+ARCA)+Argentina+when:2d&hl=es-419&gl=AR&ceid=AR:es-419",
         "ok": true,
-        "items": 62,
-        "added": 4,
+        "items": 61,
+        "added": 2,
         "updated": 0,
-        "skipped": 43
+        "skipped": 45
       },
       {
         "source": "Google Noticias · Exportaciones Argentina",
@@ -189647,16 +189532,16 @@
         "items": 74,
         "added": 4,
         "updated": 0,
-        "skipped": 45
+        "skipped": 47
       },
       {
         "source": "Google Noticias · Mercosur",
         "url": "https://news.google.com/rss/search?q=Mercosur+(acuerdo+OR+comercio+OR+arancel)+when:2d&hl=es-419&gl=AR&ceid=AR:es-419",
         "ok": true,
-        "items": 60,
+        "items": 58,
         "added": 4,
-        "updated": 1,
-        "skipped": 39
+        "updated": 0,
+        "skipped": 36
       },
       {
         "source": "Google Noticias · Aranceles y comercio internacional",
@@ -189665,16 +189550,16 @@
         "items": 100,
         "added": 4,
         "updated": 0,
-        "skipped": 84
+        "skipped": 88
       },
       {
         "source": "Google Noticias · Logística y fletes",
         "url": "https://news.google.com/rss/search?q=(fletes+OR+navieras+OR+%22transporte+mar%C3%ADtimo%22+OR+%22carga+a%C3%A9rea%22+OR+portacontenedores)+when:2d&hl=es-419&gl=AR&ceid=AR:es-419",
         "ok": true,
-        "items": 100,
+        "items": 94,
         "added": 4,
         "updated": 0,
-        "skipped": 78
+        "skipped": 70
       }
     ],
     "curatedDuplicates": [
@@ -189714,9 +189599,9 @@
         "curated": "senado-sin-quorum-arti-eeuu-22-diciembre-2026-sesion-caida-ucr-libertad-de-accion-conviccion-federal"
       },
       {
-        "title": "Sin quórum en el Senado, se postergó el acuerdo comercial con EEUU",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWW52WENHSUJmODVkUW9ZY3o4Y2NqNXZqekdTZDVQbFpsZG1XMV9qRUJDRExZc2MwMC1wcVRfT1haVGU0ak5idE1lbG8yU0prU09ma1g2UGxza1ZxbjNiM0F5YWZkazFkU1QwdVFIcUdBT0c4ZnhzaWhQMV9YQTc0bUJmN0R0bzRZOXJlLUZ3YUVCcHRHSVRNd2dNZlI1T2ZHR3lzR1NvYmlGRnprVzI4UnA2cnFvWXdBVGotRA?oc=5",
-        "curated": "senado-sin-quorum-arti-eeuu-22-diciembre-2026-sesion-caida-ucr-libertad-de-accion-conviccion-federal"
+        "title": "Intercambio con Brasil: notable baja de las importaciones y nuevo crecimiento de las exportaciones",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeHJzNUlfaXZtbnUyVVpiMkxhSXQyWW5PYmFKRHhIazhDTTIwcHJ2X2NSTzVXWlJzaU9qNW5yNWNpUUZtSGFmYmJ1cHdmb1BfOE1Zc3RkY2MwamFxWWt6RXEwUWlvbmZ6ejZOTWVSVTlIdWtpMDdhcW5HZVBBeDVHOWJ4alJ0SXRFVy1ONjZQMUxzNm1QUTJiMmpXM2otSkJOUk92SkVuNjRoY3dtRTdDcm5uMVhUdFdpeXdlemxYZ0xzR3ZwWEJ1TTFHUzQyRHNid0IxRXRrandJakhSNDU1WnRR?oc=5",
+        "curated": "deficit-argentina-brasil-septiembre-2026-51-millones"
       },
       {
         "title": "Cumbre del Mercosur: ¿qué está en juego con las tensiones políticas y comerciales dentro del bloque?",
@@ -189739,27 +189624,32 @@
         "curated": "ley-27838-boletin-oficial-acuerdo-mercosur-aelc-efta-publicada-21-diciembre-2026-falta-deposito-noruega"
       },
       {
-        "title": "Acuerdo comercial con Estados Unidos. El impacto para Entre Ríos",
-        "url": "https://www.examedia.com.ar/portada/post/88481933",
+        "title": "Fracasó el intento en el Senado para tratar el cuestionad­o acuerdo comercial con EE.UU.",
+        "url": "https://www.pressreader.com/argentina/perfil-miercoles/20261223/281578067799915",
         "curated": "senado-sin-quorum-arti-eeuu-22-diciembre-2026-sesion-caida-ucr-libertad-de-accion-conviccion-federal"
       },
       {
-        "title": "Londres amenaza con bloquear un acuerdo comercial millonario, para presionar al Gobierno argentino",
-        "url": "https://tendenciadenoticias.com.ar/tendencias/londres-amenaza-con-bloquear-un-acuerdo-comercial-millonario-para-presionar-al-gobierno-argentino",
-        "curated": "reino-unido-evalua-veto-argentina-cptpp-guardian-whitehall-ley-defensa-soberania-138-110-sea-lion-diciembre-2026"
+        "title": "Acuerdo comercial Mercosur EFTA: qué implica para la minería",
+        "url": "https://aceroyroca.com/2026/12/23/noticias-acuerdo-comercial-mercosur-efta-mineria-argentina/",
+        "curated": "ley-27838-boletin-oficial-acuerdo-mercosur-aelc-efta-publicada-21-diciembre-2026-falta-deposito-noruega"
       },
       {
-        "title": "Exportaciones de carne: Argentina superó los u$s4.700 millones y va por otro récord",
-        "url": "https://flipr.com.ar/nacionales/economia/iprofesional/exportaciones-de-carne-argentina-supero-los-us4-700-millones-y-va-por-otro-record/",
-        "curated": "carne-vacuna-exportaciones-noviembre-2026-63028-toneladas-443-millones-enero-noviembre-4768-millones-cuota-eeuu-96-por-ciento"
+        "title": "Impulsada por las exportaciones, la cuenta corriente volvió a registrar superávit en el tercer trimestre",
+        "url": "https://www.ellitoral.com/economia/cuentacorriente-indec-superavit-balanzadepagos-exportaciones-importaciones-deudaexterna-fmi_0_tLBPxmouak.html",
+        "curated": "indec-balanza-de-pagos-tercer-trimestre-2026-cuenta-corriente-superavit-790-millones-deuda-externa-330147"
+      },
+      {
+        "title": "Argentina aprobó un acuerdo comercial con Suiza que abre nuevas oportunidades para las exportaciones mineras",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ2RMNGctNmRuRFhTZ3A5dUZOdzBqbVZJY1lrV0NYYzVWbmVYa19tTWlFMDVpMkJZbmdFcVFWdnNpMi1PSXpiU2lWY3Y0YS1LWUJIdW5HUnJvaTNxb1JmZHZwZHBtdXBLaXVXU2I0aHRhRklGSEpSc1dvMmt6d3FRSkVDT1VBWElZSGU5b1MzejExVXBfa3VEOXpFVVhXcXEtaVRfRWd4dGRYVmFuaTZpVDlaOHJuc2s0OXlaTlZGTUpMUlkyRmU4cXNaOWtKVDU5clVrRkhlQ3rSAd8BQVVfeXFMUDNTalJ5Zm0ya1ptUEJya2pNSnM1U0ZkQ2RaVDB6YXFnT3JOVjB1RTBDMUc5Uldkb1BrUy0yWENQVk9VWmFERUQ2a1RVeF9QU084d3VPcThQQ2p2b0RoOEp4QWltXzlMSkxoU1l0X1lIRks4VVpjbXpodWJmMU5Ja2NBLTJxNFAyWHNpa2w0WndfTUNNeWphZkhMMl9KLXdXdnJWTmEtcTZDQUJNMzlnNXo4Tm9WRllSQjVqbWk0QS1ERFkwVG5CWUs4cnhJT1l1cEhyamYwQl9XT1JiYVdoWQ?oc=5",
+        "curated": "ley-27838-boletin-oficial-acuerdo-mercosur-aelc-efta-publicada-21-diciembre-2026-falta-deposito-noruega"
       }
     ],
     "excluded": 0,
     "grouped": [
       {
-        "main": "las-exportaciones-anuales-de-santa-fe-superan-los-usd-21-000-millones-en-noviemb",
+        "main": "fernandez-sagasti-fundamento-por-que-es-inconstitucional-el-acuerdo-comercial-en",
         "merged": [
-          "las-exportaciones-anuales-de-cordoba-superan-los-usd-10-000-millones-en-noviembr"
+          "eeuu-y-china-extienden-acuerdo-comercial-hasta-julio-de-2027"
         ]
       },
       {
@@ -189769,24 +189659,36 @@
         ]
       },
       {
-        "main": "las-exportaciones-agroindustriales-alcanzaron-un-record-historico-y-superaron-lo",
+        "main": "senado-argentino-debatira-sobre-el-nuevo-acuerdo-comercial-con-ee-uu-estas-son-l",
         "merged": [
-          "exportaciones-agroindustriales-argentina-alcanzo-un-record-de-117-millones-de-to"
+          "los-puntos-principales-del-acuerdo-comercial-con-estados-unidos-que-se-iban-a-de"
         ]
       },
       {
-        "main": "portonave-lidera-importaciones-en-sur-de-brasil-por-cuarto-mes-consecutivo",
+        "main": "las-exportaciones-agroindustriales-alcanzaron-un-record-historico-y-superaron-lo",
         "merged": [
-          "portonave-lidera-importacoes-no-sul-do-brasil-pelo-quarto-mes-consecutivo"
+          "record-de-exportacion-de-carne-argentina-superaria-los-us-5-000-millones-en-2026"
+        ]
+      },
+      {
+        "main": "agencia-de-recaudacion-y-control-aduanero-aduana-posadas-3",
+        "merged": [
+          "agencia-de-recaudacion-y-control-aduanero-aduana-paso-de-los-libres"
+        ]
+      },
+      {
+        "main": "milei-y-la-agonia-del-mercosur",
+        "merged": [
+          "pensamiento-critico-milei-y-la-agonia-del-mercosur"
         ]
       }
     ],
     "googleNews": {
-      "pending": 98,
-      "resolved": 18,
-      "withSummary": 12,
+      "pending": 100,
+      "resolved": 17,
+      "withSummary": 15,
       "withPhoto": 0,
-      "failed": 42,
+      "failed": 43,
       "duplicates": 1
     },
     "noRead": 0
